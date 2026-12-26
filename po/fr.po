@@ -1,0 +1,615 @@
+# French translations for PACKAGE package.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 16:36+0100\n"
+"PO-Revision-Date: 2026-12-26 16:23+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:23
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:24
+#, python-brace-format
+msgid "Installing {pkg} ({n} of {total})"
+msgstr "Installation de {pkg} ({n} sur {total})"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:25
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:26
+#, python-brace-format
+msgid "Updating {pkg} ({n} of {total})"
+msgstr "Mise à jour de {pkg} ({n} sur {total})"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:27
+#, python-brace-format
+msgid "Removing {pkg} ({n} of {total})"
+msgstr "Retrait de {pkg} ({n} sur {total})"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:42
+#, python-brace-format
+msgid "Downloading {pkg}…"
+msgstr "Téléchargement de {pkg}…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:44
+msgid "Building the kernel modules, this can take a few minutes…"
+msgstr ""
+"Compilation des modules du noyau en cours ; cela peut prendre quelques "
+"minutes…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:46
+msgid "Finishing up…"
+msgstr "Finalisation…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:103
+msgid "Details"
+msgstr "Détails"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:104
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:114
+msgid "Hide"
+msgstr "Masquer"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:114
+msgid "Show"
+msgstr "Afficher"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:132
+msgid "This runs, in order:"
+msgstr "Ceci s’exécute, dans l’ordre :"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:133
+msgid "Waiting for your password…"
+msgstr "En attente de votre mot de passe…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:152
+msgid "Done."
+msgstr "Terminé."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:154
+msgid "Cancelled: nothing was changed."
+msgstr "Annulé : rien n’a été modifié."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:156
+msgid "The password was not accepted: nothing was changed."
+msgstr "Le mot de passe n’a pas été accepté : rien n’a été modifié."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:158
+msgid "A virtual machine is still running. Shut it down first, then try again."
+msgstr ""
+"Une machine virtuelle est encore en cours d’exécution. Arrêtez-la d’abord, "
+"puis réessayez."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:160
+msgid "Stopped: see the details below."
+msgstr "Arrêté : voir les détails ci-dessous."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:6
+msgid ""
+"A part of your processor that lets it run a second computer inside this one "
+"at almost full speed. Intel calls it VT-x, AMD calls it SVM or AMD-V."
+msgstr ""
+"Une fonctionnalité de votre processeur qui lui permet d’exécuter un second "
+"ordinateur à l’intérieur de celui-ci, presque à pleine vitesse. Intel "
+"l’appelle VT-x, AMD l’appelle SVM ou AMD-V."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:8
+msgid "Always, for virtual machines."
+msgstr "Toujours, pour les machines virtuelles."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:9
+msgid ""
+"Virtual machines do not start, or are very slow. You turn it on in the BIOS "
+"settings of your computer."
+msgstr ""
+"Les machines virtuelles ne démarrent pas ou sont très lentes. Activez cette "
+"option dans les paramètres du BIOS de votre ordinateur."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:12
+msgid ""
+"libvirt, the program in the background that starts and stops your virtual "
+"machines."
+msgstr ""
+"libvirt, le programme en arrière-plan qui démarre et arrête vos machines "
+"virtuelles."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:13
+msgid "For virt-manager. It only wakes up when you use it."
+msgstr "Pour virt-manager. Il ne se lance que lorsque vous l’utilisez."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:14
+msgid "virt-manager says that it cannot connect."
+msgstr "virt-manager indique qu’il ne peut pas se connecter."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:17
+msgid ""
+"A small private network between this computer and your virtual machines, "
+"which also gives them internet."
+msgstr ""
+"Un petit réseau privé entre cet ordinateur et vos machines virtuelles, qui "
+"leur donne aussi accès à Internet."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:18
+msgid "When a virtual machine must reach the internet."
+msgstr "Quand une machine virtuelle doit accéder à Internet."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:19
+msgid "New virtual machines have no internet, or do not start."
+msgstr ""
+"Les nouvelles machines virtuelles n’ont pas accès à Internet ou ne démarrent "
+"pas."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:22
+msgid "A list of users who may manage virtual machines on this computer."
+msgstr ""
+"Une liste des utilisateurs autorisés à gérer les machines virtuelles sur cet "
+"ordinateur."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:23
+msgid ""
+"To work without typing your password each time, and in VirtualBox to use USB "
+"devices."
+msgstr ""
+"Pour ne pas avoir à saisir votre mot de passe à chaque fois et pour utiliser "
+"des périphériques USB dans VirtualBox."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:24
+msgid ""
+"You are asked for your password more often, and USB devices do not appear in "
+"VirtualBox."
+msgstr ""
+"Votre mot de passe vous est demandé plus souvent, et les périphériques USB "
+"n’apparaissent pas dans VirtualBox."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:27
+msgid ""
+"Small parts that VirtualBox adds to the Linux kernel. They are built on your "
+"computer, for each kernel."
+msgstr ""
+"De petits éléments que VirtualBox ajoute au noyau Linux. Ils sont compilés "
+"sur votre ordinateur pour chaque noyau."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:28
+msgid "Always, for VirtualBox."
+msgstr "Toujours, pour VirtualBox."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:29
+msgid "VirtualBox opens, but no virtual machine starts."
+msgstr "VirtualBox s’ouvre, mais aucune machine virtuelle ne démarre."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:32
+msgid ""
+"The building plans of your kernel. VirtualBox needs them to build its kernel "
+"modules."
+msgstr ""
+"Les en-têtes de votre noyau, dont VirtualBox a besoin pour compiler ses "
+"modules."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:33
+msgid "For every kernel you start this computer with."
+msgstr "Pour chaque noyau avec lequel vous démarrez cet ordinateur."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_explain.py:34
+msgid "VirtualBox stops working on the kernel without headers."
+msgstr ""
+"VirtualBox cesse de fonctionner avec le noyau qui n’a pas ses en-têtes."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:19
+msgid "best value — almost all goes to the project"
+msgstr "le meilleur choix : presque tout va au projet"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:20
+msgid "buy a coffee — one-off tip"
+msgstr "offrez un café : un pourboire unique"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:21
+msgid "membership tiers + perks"
+msgstr "niveaux d'adhésion avec avantages"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:22
+msgid "YouTube membership"
+msgstr "Adhésion à la chaîne YouTube"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:22
+msgid "join on YouTube"
+msgstr "devenez membre sur YouTube"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:23
+msgid "direct one-off"
+msgstr "don direct, une seule fois"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:65
+#, python-brace-format
+msgid "System ({language})"
+msgstr "Système ({language})"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:68
+msgid "Language"
+msgstr "Langue"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:73
+msgid "Restart now"
+msgstr "Redémarrer maintenant"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:80
+msgid "Saved. The app shows the new language when it starts again."
+msgstr ""
+"Enregistré. L’application affichera la nouvelle langue à son prochain "
+"démarrage."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:95
+#, python-brace-format
+msgid "Support {product}"
+msgstr "Soutenir {product}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:111
+#, python-brace-format
+msgid ""
+"Our tools are built by one person, for the community — and kept free. If "
+"{product} saves you time, a little support keeps the work going. Thank you "
+"for being here."
+msgstr ""
+"Nos outils sont créés par une seule personne pour la communauté et restent "
+"gratuits. Si {product} vous fait gagner du temps, un petit soutien permet de "
+"poursuivre le travail. Merci d’être là."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:130
+msgid "Close"
+msgstr "Fermer"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:150
+msgid "♥ Support"
+msgstr "♥ Soutenir"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:151
+msgid "Support Kiro's development"
+msgstr "Soutenir le développement de Kiro"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:154
+msgid "Quit"
+msgstr "Quitter"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_info.py:35
+msgid "And if you skip it?"
+msgstr "Et si vous vous en passez ?"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_info.py:35
+msgid "What is it?"
+msgstr "Qu'est-ce que c'est ?"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_info.py:35
+msgid "When do you need it?"
+msgstr "Quand en avez-vous besoin ?"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_info.py:43
+#: usr/share/virtual-machine-tweak-tool/vmt_info.py:45
+msgid "What is this?"
+msgstr "C'est quoi ?"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:23
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
+msgid "On"
+msgstr "Activé"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:25
+msgid "On, but Linux does not use it yet. Restart the computer."
+msgstr "Activée, mais Linux ne l’utilise pas encore. Redémarrez l’ordinateur."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:26
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:28
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:32
+msgid "Processor virtualization"
+msgstr "Virtualisation du processeur"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:29
+msgid ""
+"This system is itself a virtual machine, and its host does not pass "
+"virtualization on."
+msgstr ""
+"Ce système est lui-même une machine virtuelle, et son hôte ne lui fournit "
+"pas la virtualisation."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:33
+msgid ""
+"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
+msgstr ""
+"Désactivée. Activez-la dans les paramètres du BIOS : cherchez VT-x, SVM ou "
+"Virtualization."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:38
+msgid "Your user's rights"
+msgstr "Droits de votre compte"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:40
+#, python-brace-format
+msgid "Your user is not in the group {group} yet"
+msgstr "Votre compte ne fait pas encore partie du groupe {group}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:42
+msgid "Set. Log out and in again to use them."
+msgstr "Configuré. Déconnectez-vous, puis reconnectez-vous pour en profiter."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:43
+#, python-brace-format
+msgid "Your user is in the group {group}"
+msgstr "Votre compte fait partie du groupe {group}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:48
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
+#, python-brace-format
+msgid "Missing: {pkgs}"
+msgstr "Manquant : {pkgs}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:49
+msgid "Installed"
+msgstr "Installé"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:55
+msgid "Packages"
+msgstr "Paquets"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:61
+msgid "Off"
+msgstr "Désactivé"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
+msgid "Virtual machine service"
+msgstr "Service des machines virtuelles"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:61
+msgid "Set. It starts by itself when you open virt-manager."
+msgstr "C’est fait. Il démarre automatiquement quand vous ouvrez virt-manager."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
+msgid "Network for virtual machines"
+msgstr "Réseau des machines virtuelles"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:70
+msgid "Not installed"
+msgstr "Non installé"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:70
+msgid "VirtualBox"
+msgstr "VirtualBox"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:72
+msgid "Kernel headers"
+msgstr "En-têtes du noyau"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
+msgid "Installed for every kernel"
+msgstr "Installés pour chaque noyau"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:76
+msgid "Loaded"
+msgstr "Chargés"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:78
+msgid "The kernel was updated. Restart the computer."
+msgstr "Le noyau a été mis à jour. Redémarrez l’ordinateur."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:80
+msgid ""
+"Built, but not loaded. Press Set up. If that does not help, Secure Boot may "
+"block them."
+msgstr ""
+"Compilés, mais pas chargés. Cliquez sur Configurer. Si cela ne suffit pas, "
+"Secure Boot les bloque peut-être."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:82
+msgid "Not there for the kernel you use now"
+msgstr "Absents pour le noyau utilisé actuellement"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:83
+msgid "VirtualBox kernel modules"
+msgstr "Modules du noyau de VirtualBox"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:99
+msgid "Set up"
+msgstr "Configurer"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:103
+msgid "Remove"
+msgstr "Supprimer"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:105
+msgid "Check again"
+msgstr "Vérifier de nouveau"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:113
+msgid "Set up also updates your whole system first, as Arch Linux requires."
+msgstr ""
+"La configuration met aussi d’abord à jour tout le système, comme l’exige "
+"Arch Linux."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:127
+msgid "Checking…"
+msgstr "Vérification…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:136
+msgid "Not ready yet"
+msgstr "Pas encore prêt"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:136
+msgid "Ready to use"
+msgstr "Prêt à l’emploi"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:146
+msgid ""
+"Remove takes away only what this app added. Your virtual machines and their "
+"disks stay."
+msgstr ""
+"La suppression enlève uniquement ce que cette application a ajouté. Vos "
+"machines virtuelles et leurs disques sont conservés."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:149
+msgid "This was installed before you used this app, so Remove leaves it alone."
+msgstr ""
+"Cet élément était déjà installé avant que vous utilisiez cette application. "
+"Il ne sera donc pas supprimé."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:178
+msgid "Open virt-manager"
+msgstr "Ouvrir virt-manager"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:185
+msgid "Open VirtualBox"
+msgstr "Ouvrir VirtualBox"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:191
+msgid "This computer"
+msgstr "Cet ordinateur"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:192
+msgid "A real computer, not a virtual machine"
+msgstr "Un ordinateur réel, pas une machine virtuelle"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:192
+msgid "A virtual machine"
+msgstr "Une machine virtuelle"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:193
+msgid "Kernel in use"
+msgstr "Noyau utilisé"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:194
+#, python-brace-format
+msgid "{kernel}. It was updated: restart the computer."
+msgstr "{kernel}. Il a été mis à jour : redémarrez l’ordinateur."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:196
+msgid "Installed kernels"
+msgstr "Noyaux installés"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:211
+msgid "Where things are"
+msgstr "Emplacement des éléments"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:216
+msgid "Disks of virt-manager"
+msgstr "Disques de virt-manager"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:217
+msgid "Logs of virt-manager's machines"
+msgstr "Journaux des machines de virt-manager"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:218
+msgid "Machines and logs of VirtualBox"
+msgstr "Machines et journaux de VirtualBox"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:219
+msgid "What this app added"
+msgstr "Éléments ajoutés par cette application"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:12
+msgid "Updating the system and installing the packages…"
+msgstr "Mise à jour du système et installation des paquets…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:13
+msgid "Setting the virtual machine service…"
+msgstr "Configuration du service des machines virtuelles…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:14
+msgid "Starting the network for your virtual machines…"
+msgstr "Démarrage du réseau de vos machines virtuelles…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:15
+msgid "Setting your user's rights…"
+msgstr "Configuration des droits de votre compte…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:16
+msgid "Loading the VirtualBox kernel modules…"
+msgstr "Chargement des modules du noyau de VirtualBox…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:17
+msgid "Removing the packages…"
+msgstr "Suppression des paquets…"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:35
+#, python-brace-format
+msgid "Update the whole system, then install: {pkgs}"
+msgstr "Mettre à jour tout le système, puis installer : {pkgs}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:36
+msgid "Update the whole system"
+msgstr "Mettre à jour tout le système"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:43
+msgid "Turn on the virtual machine service (libvirt)"
+msgstr "Activer le service des machines virtuelles (libvirt)"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:45
+msgid "Turn on the network for your virtual machines, now and at every start"
+msgstr ""
+"Activer le réseau de vos machines virtuelles maintenant et à chaque démarrage"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:47
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:58
+#, python-brace-format
+msgid "Add your user to the group {group}"
+msgstr "Ajouter votre compte au groupe {group}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:59
+msgid "Load the VirtualBox kernel modules"
+msgstr "Charger les modules du noyau de VirtualBox"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:76
+#, python-brace-format
+msgid "Take your user out of the group {group}"
+msgstr "Retirer votre compte du groupe {group}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:77
+#, python-brace-format
+msgid "Remove: {pkgs}"
+msgstr "Retirer : {pkgs}"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_plans.py:85
+msgid "Turn off the virtual machine service and its network"
+msgstr "Désactiver le service des machines virtuelles et son réseau"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:20
+msgid "Fast virtual machines with the virtualization built into Linux."
+msgstr ""
+"Des machines virtuelles rapides grâce à la virtualisation intégrée à Linux."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:22
+msgid "Virtual machines with Oracle VirtualBox, the same as on Windows."
+msgstr "Des machines virtuelles avec Oracle VirtualBox, comme sur Windows."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+msgid "Status"
+msgstr "État"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+msgid "What this computer has, and where things are."
+msgstr "Les éléments disponibles sur cet ordinateur et leur emplacement."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:63
+msgid "Search"
+msgstr "Rechercher"
+
+#: po/virtual-machine-tweak-tool.desktop.in:2
+msgid "Virtual Machine Tweak Tool"
+msgstr "Virtual Machine Tweak Tool"
+
+#: po/virtual-machine-tweak-tool.desktop.in:3
+msgid "Virtual machine setup"
+msgstr "Configuration des machines virtuelles"
+
+#: po/virtual-machine-tweak-tool.desktop.in:4
+msgid "Set up QEMU with virt-manager, or VirtualBox, in one go"
+msgstr "Configurez QEMU avec virt-manager, ou VirtualBox, en une seule fois"
+
+#: po/virtual-machine-tweak-tool.desktop.in:10
+msgid "virtual machine;qemu;kvm;virt-manager;virtualbox;libvirt;"
+msgstr "machine virtuelle;qemu;kvm;virt-manager;virtualbox;libvirt;"

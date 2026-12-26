@@ -55,8 +55,11 @@ def qemu_rows(status):
     yield _missing_row(_("Packages"), status.qemu_missing)
     yield (_("Virtual machine service"), status.service, _("On") if status.service else _("Off"),
            vmt_explain.SERVICE)
-    yield (_("Network for virtual machines"), status.network, _("On") if status.network else _("Off"),
-           vmt_explain.NETWORK)
+    if status.network:
+        detail = _("On")
+    else:
+        detail = _("Set. It starts by itself when you open virt-manager.") if status.network_waiting else _("Off")
+    yield _("Network for virtual machines"), status.network_ok, detail, vmt_explain.NETWORK
     yield _group_row(status, "libvirt")
 
 

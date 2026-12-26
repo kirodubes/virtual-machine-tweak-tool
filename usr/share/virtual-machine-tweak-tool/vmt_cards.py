@@ -14,8 +14,9 @@ from vmt_i18n import N_, _
 from vmt_info import info_button
 from vmt_spinner import Spinner
 
-# pkexec: 126 = the password window was closed, 127 = not allowed or wrong password
-CANCELLED = (126, 127)
+# pkexec's own exit codes
+PROMPT_CLOSED = 126
+NOT_ALLOWED = 127
 _PACMAN_ACTION = re.compile(r"^\((\d+)/(\d+)\) (installing|upgrading|reinstalling|removing|downgrading) (\S+)")
 _PACMAN_DOWNLOAD = re.compile(r"^\s*(\S+?)-[^-\s]+-[^-\s]+-(?:x86_64|any)\s+downloading")
 _ACTIONS = {
@@ -149,8 +150,10 @@ class RunPanel(Gtk.Box):
         self.busy = False
         if code == 0:
             text = _("Done.")
-        elif code in CANCELLED:
+        elif code == PROMPT_CLOSED:
             text = _("Cancelled: nothing was changed.")
+        elif code == NOT_ALLOWED:
+            text = _("The password was not accepted: nothing was changed.")
         elif self._stop_reason == "running":
             text = _("A virtual machine is still running. Shut it down first, then try again.")
         else:

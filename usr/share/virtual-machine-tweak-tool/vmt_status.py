@@ -14,6 +14,8 @@ STATE = Path("/var/lib/virtual-machine-tweak-tool/state")
 QEMU_PACKAGES = ("qemu-desktop", "libvirt", "virt-manager", "virt-viewer", "edk2-ovmf", "swtpm", "dnsmasq")
 # qemu-full and qemu-base bring the same program
 QEMU_PROVIDERS = ("qemu-desktop", "qemu-full", "qemu-base")
+# readable by everyone; the network itself is only up once something woke the service
+AUTOSTART = Path("/etc/libvirt/qemu/networks/autostart/default.xml")
 SOCKETS = ("libvirtd.socket", "libvirtd.service", "virtqemud.socket")
 
 
@@ -38,6 +40,7 @@ class Status:
     packages: dict = field(default_factory=dict)
     service: bool = False
     network: bool = False
+    network_waiting: bool = False
     groups_saved: set = field(default_factory=set)
     groups_active: set = field(default_factory=set)
     vbox_loaded: bool = False
@@ -47,6 +50,11 @@ class Status:
     def restart_needed(self):
         """True when the running kernel was updated or removed: its modules are gone from disk."""
         return bool(self.kernels) and self.running_kernel not in [k.release for k in self.kernels]
+
+    @property
+    def network_ok(self):
+        """Up, or set to come up as soon as the sleeping service is used."""
+        return self.network or self.network_waiting
 
     @property
     def qemu_missing(self):
@@ -59,7 +67,7 @@ class Status:
     @property
     def qemu_ready(self):
         """Everything set up; the group may still wait for the next login."""
-        return not self.qemu_missing and self.service and self.network and "libvirt" in self.groups_saved
+        return not self.qemu_missing and self.service and self.network_ok and "libvirt" in self.groups_saved
 
     @property
     def vbox_modules_package(self):
@@ -151,6 +159,7 @@ def _active_groups():
 
 def check():
     """Build a Status from this system."""
+    awake = "active" in _run("systemctl", "is-active", "libvirtd.service", "virtnetworkd.service").split()
     flags = cpu_flags(_read("/proc/cpuinfo"))
     enabled = _run("systemctl", "is-enabled", *SOCKETS).split()
     return Status(
@@ -162,6 +171,7 @@ def check():
         packages=parse_packages(_run("pacman", "-Q")),
         service="enabled" in enabled,
         network=network_active(),
+        network_waiting=not awake and AUTOSTART.is_symlink(),
         groups_saved=_saved_groups(),
         groups_active=_active_groups(),
         vbox_loaded=re.search(r"^vboxdrv ", _read("/proc/modules"), re.M) is not None,

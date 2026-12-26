@@ -73,6 +73,10 @@ class StatusTests(unittest.TestCase):
         for change in ({"service": False}, {"network": False}, {"groups_saved": set()}, {"packages": {}}):
             self.assertFalse(st.Status(**{**ready.__dict__, **change}).qemu_ready)
 
+    def test_sleeping_service_after_a_restart_is_ready(self):
+        asleep = st.Status(packages=ALL_QEMU, service=True, network_waiting=True, groups_saved={"libvirt"})
+        self.assertTrue(asleep.qemu_ready)
+
 
 class PlanTests(unittest.TestCase):
     def test_setup_lists_only_what_is_missing(self):

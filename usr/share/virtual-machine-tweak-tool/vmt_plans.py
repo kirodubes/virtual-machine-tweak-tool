@@ -41,7 +41,7 @@ def setup_qemu(status):
     steps = [_install_text(status.qemu_missing)]
     if not status.service:
         steps.append(_("Turn on the virtual machine service (libvirt)"))
-    if not status.network:
+    if not status.network_ok:
         steps.append(_("Turn on the network for your virtual machines, now and at every start"))
     if "libvirt" not in status.groups_saved:
         steps.append(_("Add your user to the group {group}").format(group="libvirt"))

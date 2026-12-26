@@ -1,2 +1,2 @@
 [codespell]
-skip = *.po,*.pot
+skip = *.po,*.pot,*.desktop
