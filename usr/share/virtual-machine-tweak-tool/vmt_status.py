@@ -147,7 +147,8 @@ def _saved_groups():
     return {g.gr_name for g in grp.getgrall() if user in g.gr_mem}
 
 
-def _active_groups():
+def active_groups():
+    """The groups that count in this session."""
     names = set()
     for gid in os.getgroups():
         try:
@@ -173,7 +174,7 @@ def check():
         network=network_active(),
         network_waiting=not awake and AUTOSTART.is_symlink(),
         groups_saved=_saved_groups(),
-        groups_active=_active_groups(),
+        groups_active=active_groups(),
         vbox_loaded=re.search(r"^vboxdrv ", _read("/proc/modules"), re.M) is not None,
         state=read_state(),
     )

@@ -51,3 +51,9 @@
 - **What Changed:** the text of the password window is translated in the 13 languages, like the rest of the app (14 with English).
 - **Technical Details:** the sentence comes from our premium apps. A test now checks that every language has the app, the menu entry and this window.
 - **Files Modified:** `be.kiroproject.virtual-machine-tweak-tool.policy`, `tests/test_vmt.py`, `CHANGELOG.md`
+
+### Hands over to Premium
+
+- **What Changed:** with Virtual Machine Tweak Tool Premium installed, the command and the menu entry open Premium; `--free` opens this app.
+- **Technical Details:** the same way as gaming-tweak-tool. `vmt_status.active_groups` is public now, Premium uses it.
+- **Files Modified:** `usr/bin/virtual-machine-tweak-tool`, `vmt_status.py`, `CLAUDE.md`, `CHANGELOG.md`
