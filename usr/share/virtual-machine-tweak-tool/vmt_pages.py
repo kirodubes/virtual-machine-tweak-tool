@@ -12,6 +12,7 @@ import vmt_cards
 import vmt_explain
 import vmt_plans
 import vmt_status
+import vmt_vbox_messages
 from vmt_i18n import _
 
 # One plan at a time over all pages: pacman cannot run twice
@@ -88,10 +89,10 @@ def virtualbox_rows(status):
 class StackPage(Gtk.Box):
     """One way to run virtual machines: its checks, and Set up, Open and Remove."""
 
-    def __init__(self, rows, ready, setup, remove, installed, command, open_label):
+    def __init__(self, rows, ready, setup, remove, installed, command, open_label, when_ready=None):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         self._rows, self._ready, self._plans = rows, ready, (setup, remove)
-        self._installed, self._command = installed, command
+        self._installed, self._command, self._when_ready = installed, command, when_ready
         self._status = None
         self._summary = Gtk.Label(xalign=0, wrap=True)
         self._summary.add_css_class("vmt-summary")
@@ -130,7 +131,13 @@ class StackPage(Gtk.Box):
         """Run the checks off the GTK thread, then redraw."""
         if self._status is None:
             self._summary.set_text(_("Checking…"))
-        threading.Thread(target=lambda: vmt_cards.to_window(self._show, vmt_status.check()), daemon=True).start()
+        threading.Thread(target=self._check, daemon=True).start()
+
+    def _check(self):
+        status = vmt_status.check()
+        vmt_cards.to_window(self._show, status)
+        if self._when_ready and self._ready(status):
+            self._when_ready()
 
     def _show(self, status):
         self._status = status
@@ -188,7 +195,7 @@ def virtualbox_page():
     """The VirtualBox page."""
     return StackPage(virtualbox_rows, lambda s: s.vbox_ready and s.cpu_virtualization, vmt_plans.setup_virtualbox,
                      vmt_plans.remove_virtualbox, lambda s: "virtualbox" in s.packages, "VirtualBox",
-                     _("Open VirtualBox"))
+                     _("Open VirtualBox"), vmt_vbox_messages.tips_off_once)
 
 
 def status_rows(status):

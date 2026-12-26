@@ -154,7 +154,7 @@ def feature_points():
         "isos": [
             _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
             _("Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, with good settings filled in."),
-            _("Downloads the newest Kiro and Arch Linux for you, with pause and resume, and checks that the file is complete and undamaged."),
+            _("Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, with pause and resume, and checks that the file is complete and undamaged."),
             _("It knows what each Kiro and KiroTux edition needs."),
         ],
         "machines": [

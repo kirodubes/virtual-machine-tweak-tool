@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 20:26+0100\n"
+"POT-Creation-Date: 2026-12-26 21:14+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -281,113 +281,113 @@ msgstr "いつ必要ですか？"
 msgid "What is this?"
 msgstr "これは何？"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:23
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:60
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:24
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:61
 msgid "On"
 msgstr "オン"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:25
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:26
 msgid "On, but Linux does not use it yet. Restart the computer."
 msgstr ""
 "有効ですが、Linuxではまだ使われていません。コンピューターを再起動してくださ"
 "い。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:26
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:28
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:32
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:27
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:29
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:33
 msgid "Processor virtualization"
 msgstr "プロセッサーの仮想化"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:29
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:30
 msgid ""
 "This system is itself a virtual machine, and its host does not pass "
 "virtualization on."
 msgstr ""
 "このシステムは仮想マシンで、ホストから仮想化機能が引き継がれていません。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:33
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:34
 msgid ""
 "Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
 msgstr ""
 "無効です。BIOS設定で有効にしてください。「VT-x」「SVM」または"
 "「Virtualization」を探してください。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:38
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:39
 msgid "Your user's rights"
 msgstr "ユーザーの権限"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:40
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:41
 #, python-brace-format
 msgid "Your user is not in the group {group} yet"
 msgstr "ユーザーはまだグループ{group}に追加されていません"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:43
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:44
 msgid "Set. Log out and in again to use them."
 msgstr ""
 "設定済みです。反映するには、ログアウトしてから再度ログインしてください。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:44
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:45
 #, python-brace-format
 msgid "Your user is in the group {group}"
 msgstr "ユーザーはグループ{group}に所属しています"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:49
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:50
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:75
 #, python-brace-format
 msgid "Missing: {pkgs}"
 msgstr "不足：{pkgs}"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:50
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:51
 msgid "Installed"
 msgstr "インストール済み"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
 msgid "Packages"
 msgstr "パッケージ"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:63
 msgid "Off"
 msgstr "無効"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
 msgid "Virtual machine service"
 msgstr "仮想マシンサービス"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:63
 msgid "Set. It starts by itself when you open virt-manager."
 msgstr "設定済みです。virt-managerを開くと自動的に起動します。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:63
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:64
 msgid "Network for virtual machines"
 msgstr "仮想マシン用ネットワーク"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:71
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:72
 msgid "Not installed"
 msgstr "未インストール"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:71
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:72
 msgid "VirtualBox"
 msgstr "VirtualBox"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
 msgid "Kernel headers"
 msgstr "カーネルヘッダー"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:75
 msgid "Installed for every kernel"
 msgstr "すべてのカーネルにインストール済み"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:77
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:78
 msgid "Loaded"
 msgstr "読み込み済み"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:79
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:80
 msgid "The kernel was updated. Restart the computer."
 msgstr "カーネルが更新されました。コンピューターを再起動してください。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:81
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:82
 msgid ""
 "Built, but not loaded. Press Set up. If that does not help, Secure Boot may "
 "block them."
@@ -396,27 +396,27 @@ msgstr ""
 "れでも解決しない場合は、Secure Bootによってブロックされている可能性がありま"
 "す。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:83
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:84
 msgid "Not there for the kernel you use now"
 msgstr "現在使用中のカーネル用のものがありません"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:84
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:85
 msgid "VirtualBox kernel modules"
 msgstr "VirtualBoxカーネルモジュール"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:100
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:101
 msgid "Set up"
 msgstr "セットアップ"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:104
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:105
 msgid "Remove"
 msgstr "削除"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:106
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:107
 msgid "Check again"
 msgstr "再確認"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:113
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:114
 msgid ""
 "Run machines in QEMU or in VirtualBox, not in both at the same time: one of "
 "them can suddenly stop."
@@ -424,24 +424,24 @@ msgstr ""
 "QEMUまたはVirtualBoxのどちらか一方で仮想マシンを実行してください。同時に実行"
 "すると、どちらかが突然停止することがあります。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:117
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:118
 msgid "Set up also updates your whole system first, as Arch Linux requires."
 msgstr ""
 "Arch Linuxの要件により、セットアップでは最初にシステム全体も更新します。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:132
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:133
 msgid "Checking…"
 msgstr "確認中…"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:141
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:148
 msgid "Not ready yet"
 msgstr "まだ準備できていません"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:141
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:148
 msgid "Ready to use"
 msgstr "使用できます"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:151
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:158
 msgid ""
 "Remove takes away only what this app added. Your virtual machines and their "
 "disks stay."
@@ -449,61 +449,61 @@ msgstr ""
 "削除するのは、このアプリが追加したものだけです。仮想マシンとそのディスクは残"
 "ります。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:154
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:161
 msgid "This was installed before you used this app, so Remove leaves it alone."
 msgstr ""
 "このアプリを使う前からインストールされていたため、削除しても変更されません。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:184
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:191
 msgid "Open virt-manager"
 msgstr "virt-managerを開く"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:191
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:198
 msgid "Open VirtualBox"
 msgstr "VirtualBoxを開く"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:197
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:204
 msgid "This computer"
 msgstr "このコンピューター"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:198
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:205
 msgid "A real computer, not a virtual machine"
 msgstr "仮想マシンではない実機"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:198
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:205
 msgid "A virtual machine"
 msgstr "仮想マシン"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:199
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:206
 msgid "Kernel in use"
 msgstr "使用中のカーネル"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:200
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:207
 #, python-brace-format
 msgid "{kernel}. It was updated: restart the computer."
 msgstr "{kernel}。更新されています。コンピューターを再起動してください。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:202
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:209
 msgid "Installed kernels"
 msgstr "インストール済みのカーネル"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:217
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:224
 msgid "Where things are"
 msgstr "保存場所"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:222
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:229
 msgid "Disks of virt-manager"
 msgstr "virt-managerのディスク"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:223
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:230
 msgid "Logs of virt-manager's machines"
 msgstr "virt-managerの仮想マシンのログ"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:224
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:231
 msgid "Machines and logs of VirtualBox"
 msgstr "VirtualBoxの仮想マシンとログ"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:225
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:232
 msgid "What this app added"
 msgstr "このアプリが追加したもの"
 
@@ -625,11 +625,11 @@ msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
 msgid ""
-"Downloads the newest Kiro and Arch Linux for you, with pause and resume, and "
-"checks that the file is complete and undamaged."
+"Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, "
+"with pause and resume, and checks that the file is complete and undamaged."
 msgstr ""
-"最新のKiroとArch Linuxをダウンロードします。一時停止や再開ができ、ファイルが"
-"完全で破損していないことも確認します。"
+"Kiro、Arch Linux、EndeavourOS、Linux Mintの最新版をダウンロードします。一時停"
+"止と再開ができ、ファイルが完全で破損していないことも確認します。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
 msgid "It knows what each Kiro and KiroTux edition needs."
