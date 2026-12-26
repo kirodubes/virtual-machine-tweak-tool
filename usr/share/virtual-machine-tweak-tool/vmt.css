@@ -1,0 +1,29 @@
+label#title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+label.info-label {
+    color: alpha(currentColor, 0.65);
+    font-size: 11px;
+}
+
+.support-button {
+    color: #e0567a;
+}
+
+.support-button:hover {
+    background-color: alpha(#e0567a, 0.18);
+}
+
+.vmt-summary { font-size: 1.4em; font-weight: bold; }
+.vmt-ok { color: #2ec27e; }
+.vmt-missing { color: #e5a50a; }
+.vmt-row { padding: 6px 0; }
+.vmt-mark { font-weight: bold; font-size: 1.2em; min-width: 1.2em; }
+.vmt-page-title { font-size: 1.3em; font-weight: bold; }
+.vmt-section { margin-top: 12px; font-size: 1.1em; }
+/* the i that explains a name: faint until you point at it */
+.vmt-info { opacity: 0.45; }
+.vmt-info:hover, .vmt-info:focus-within { opacity: 1; }
+.vmt-info > button { padding: 0 3px; min-height: 0; min-width: 0; }

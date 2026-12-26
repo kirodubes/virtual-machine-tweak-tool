@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Virtual Machine Tweak Tool
+GenericName=Virtual machine setup
+Comment=Set up QEMU with virt-manager, or VirtualBox, in one go
+Exec=virtual-machine-tweak-tool
+Icon=virtual-machine-tweak-tool
+Terminal=false
+Type=Application
+Categories=Settings;System;X-Kiro-Apps;
+Keywords=virtual machine;qemu;kvm;virt-manager;virtualbox;libvirt;

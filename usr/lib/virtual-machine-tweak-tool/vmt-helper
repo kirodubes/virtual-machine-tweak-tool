@@ -1,0 +1,296 @@
+#!/bin/bash
+set -euo pipefail
+#####################################################################
+# Author    : Erik Dubois
+# Website   : https://kiroproject.be
+#####################################################################
+#
+#   DO NOT JUST RUN THIS. EXAMINE AND JUDGE. RUN AT YOUR OWN RISK.
+#
+#   Purpose:
+#   - Root helper for Virtual Machine Tweak Tool, started through pkexec.
+#   - Four subcommands, no arguments: setup-qemu, remove-qemu,
+#     setup-virtualbox, remove-virtualbox.
+#   - Records what it added in /var/lib/virtual-machine-tweak-tool/state;
+#     the remove commands undo only that, and never touch VMs or disks.
+#
+#   Why: the GTK window runs as the user; only these steps need root,
+#   and one command per button means one password prompt.
+#
+#####################################################################
+# shellcheck disable=SC2034  # part of the standard template
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+#####################################################################
+# Colors
+#####################################################################
+if command -v tput >/dev/null 2>&1 && [[ -t 1 ]]; then
+    RED="$(tput setaf 1)"
+    GREEN="$(tput setaf 2)"
+    YELLOW="$(tput setaf 3)"
+    BLUE="$(tput setaf 4)"
+    CYAN="$(tput setaf 6)"
+    RESET="$(tput sgr0)"
+else
+    RED="" GREEN="" YELLOW="" BLUE="" CYAN="" RESET=""
+fi
+#####################################################################
+# Logging
+#####################################################################
+log_section() { echo; echo "${GREEN}############################################################################${RESET}"; echo "$1"; echo "${GREEN}############################################################################${RESET}"; echo; }
+log_info()    { echo; echo "${BLUE}############################################################################${RESET}"; echo "$1"; echo "${BLUE}############################################################################${RESET}"; echo; }
+log_warn()    { echo; echo "${YELLOW}############################################################################${RESET}"; echo "$1"; echo "${YELLOW}############################################################################${RESET}"; echo; }
+log_error()   { echo; echo "${RED}############################################################################${RESET}"; echo "$1"; echo "${RED}############################################################################${RESET}"; echo; }
+log_success() { echo; echo "${GREEN}############################################################################${RESET}"; echo "$1"; echo "${GREEN}############################################################################${RESET}"; echo; }
+#####################################################################
+# Error handling
+#####################################################################
+on_error() {
+    echo "${RED}ERROR on line $1: $2${RESET}" >&2
+    # The GUI reads this output live: only pause when a person runs it in a terminal
+    if [[ -t 1 ]]; then sleep 10; fi
+}
+trap 'on_error "$LINENO" "$BASH_COMMAND"' ERR
+#####################################################################
+# Functions
+#####################################################################
+# virsh and pacman output is read below
+export LC_ALL=C
+
+STATE_DIR="/var/lib/virtual-machine-tweak-tool"
+STATE_FILE="${STATE_DIR}/state"
+MODULES_DIR="/usr/lib/modules"
+QEMU_PKGS=(qemu-desktop libvirt virt-manager virt-viewer edk2-ovmf swtpm dnsmasq pipewire-jack)
+VBOX_PKGS=(virtualbox virtualbox-host-dkms)
+VIRSH=(virsh -c qemu:///system)
+
+# The window shows a translated line for each of these markers
+step() { echo "vmt-step: $1"; }
+
+state_has() { grep -qxF "$1" "${STATE_FILE}" 2>/dev/null; }
+
+state_add() {
+    mkdir -p "${STATE_DIR}"
+    touch "${STATE_FILE}"
+    state_has "$1" || echo "$1" >> "${STATE_FILE}"
+}
+
+state_del() {
+    [[ -f "${STATE_FILE}" ]] || return 0
+    grep -vxF "$1" "${STATE_FILE}" > "${STATE_FILE}.new" || true
+    mv "${STATE_FILE}.new" "${STATE_FILE}"
+}
+
+installed() { pacman -Qq "$1" >/dev/null 2>&1; }
+
+calling_user() {
+    local uid="${PKEXEC_UID:-${SUDO_UID:-}}"
+    [[ -n "${uid}" && "${uid}" != 0 ]] || { log_error "No calling user found"; exit 2; }
+    id -nu "${uid}"
+}
+
+kernel_headers() {
+    # a folder without vmlinuz is a leftover of a removed kernel
+    local base
+    for base in "${MODULES_DIR}"/*/pkgbase; do
+        [[ -f "${base}" && -f "${base%/pkgbase}/vmlinuz" ]] || continue
+        echo "$(<"${base}")-headers"
+    done | sort -u
+}
+
+install_pkgs() {
+    local before pkg
+    before="$(pacman -Qq)"
+    pacman -Syu --needed --noconfirm "$@"
+    for pkg in "$@"; do
+        grep -qxF "${pkg}" <<< "${before}" || state_add "pkg:${pkg}"
+    done
+}
+
+remove_added() {
+    # Only what this app installed. -Rs, not -Rns: changed settings stay as .pacsave
+    local pkg left=() kept progress
+    for pkg in "$@"; do
+        state_has "pkg:${pkg}" || continue
+        if installed "${pkg}"; then left+=("${pkg}"); else state_del "pkg:${pkg}"; fi
+    done
+    [[ ${#left[@]} -gt 0 ]] || { log_info "No packages to remove"; return 0; }
+    if pacman -Rs --noconfirm "${left[@]}"; then
+        for pkg in "${left[@]}"; do state_del "pkg:${pkg}"; done
+        return 0
+    fi
+    # Something else still needs one of them: remove what can go, pass after pass
+    while :; do
+        kept=() progress=0
+        for pkg in "${left[@]}"; do
+            if ! installed "${pkg}" || pacman -Rs --noconfirm "${pkg}" >/dev/null 2>&1; then
+                state_del "pkg:${pkg}"; progress=1
+            else
+                kept+=("${pkg}")
+            fi
+        done
+        left=("${kept[@]}")
+        [[ ${progress} -eq 1 && ${#left[@]} -gt 0 ]] || break
+    done
+    for pkg in "${left[@]}"; do log_warn "Kept ${pkg}: something else still needs it"; done
+}
+
+group_add() {
+    local user
+    user="$(calling_user)"
+    if id -nG "${user}" | tr ' ' '\n' | grep -xF "$1" >/dev/null; then
+        log_info "${user} is already in the group $1"; return 0
+    fi
+    usermod -aG "$1" "${user}"
+    state_add "group:$1:${user}"
+    log_info "${user} added to the group $1 (counts from the next login)"
+}
+
+group_undo() {
+    local line user
+    while IFS= read -r line; do
+        user="${line##*:}"
+        gpasswd -d "${user}" "$1" || true
+        state_del "${line}"
+    done < <(grep "^group:$1:" "${STATE_FILE}" 2>/dev/null || true)
+}
+
+libvirt_on() {
+    if systemctl is-enabled --quiet libvirtd.socket 2>/dev/null \
+        || systemctl is-enabled --quiet libvirtd.service 2>/dev/null \
+        || systemctl is-enabled --quiet virtqemud.socket 2>/dev/null; then
+        log_info "The libvirt service is already on"
+    else
+        systemctl enable libvirtd.socket
+        state_add "socket"
+    fi
+    systemctl is-active --quiet virtqemud.socket || systemctl start libvirtd.socket
+}
+
+free_subnet() {
+    # inside a VM the host's own default network already uses 192.168.122.x
+    local n
+    for n in 122 123 124 125 126; do
+        if [[ -z "$(ip -4 route show "192.168.${n}.0/24")" ]]; then echo "${n}"; return 0; fi
+    done
+    log_error "No free network range found for the virtual machines"; return 1
+}
+
+firewall_ready() {
+    systemctl is-active --quiet firewalld || return 0
+    # libvirt adds its zone as a file; a running firewalld only sees it after a reload
+    if ! firewall-cmd --get-zones | tr ' ' '\n' | grep -x libvirt >/dev/null; then
+        firewall-cmd --reload
+    fi
+}
+
+network_on() {
+    local xml subnet
+    firewall_ready
+    if ! "${VIRSH[@]}" net-info default >/dev/null 2>&1; then
+        "${VIRSH[@]}" net-define /usr/share/libvirt/networks/default.xml
+    fi
+    if ! "${VIRSH[@]}" net-info default | grep -E '^Active: +yes' >/dev/null; then
+        subnet="$(free_subnet)"
+        if [[ "${subnet}" != 122 ]] && "${VIRSH[@]}" net-dumpxml default | grep -F "192.168.122." >/dev/null; then
+            xml="$(mktemp)"
+            "${VIRSH[@]}" net-dumpxml default | sed "s/192\.168\.122\./192.168.${subnet}./g" > "${xml}"
+            "${VIRSH[@]}" net-define "${xml}"
+            rm -f "${xml}"
+        fi
+        "${VIRSH[@]}" net-start default
+    fi
+    if ! "${VIRSH[@]}" net-info default | grep -E '^Autostart: +yes' >/dev/null; then
+        "${VIRSH[@]}" net-autostart default
+        state_add "autostart"
+    fi
+    # Both have been seen missing with the network up: VMs then get no address, or no internet
+    if systemctl is-active --quiet firewalld && ! firewall-cmd --get-zone-of-interface=virbr0 >/dev/null 2>&1; then
+        firewall-cmd --zone=libvirt --change-interface=virbr0
+    fi
+    [[ "$(cat /proc/sys/net/ipv4/ip_forward)" == 1 ]] || sysctl -w net.ipv4.ip_forward=1
+}
+
+setup_qemu() {
+    local pkgs=("${QEMU_PKGS[@]}")
+    # QEMU's sound needs a JACK library: named here so pacman does not pick jack2, which fights with PipeWire
+    if ! installed pipewire || installed jack2; then pkgs=("${pkgs[@]/pipewire-jack}"); fi
+    mapfile -t pkgs < <(printf '%s\n' "${pkgs[@]}" | grep .)
+    step packages; install_pkgs "${pkgs[@]}"
+    step service;  libvirt_on
+    step network;  network_on
+    step group;    group_add libvirt
+}
+
+remove_qemu() {
+    if [[ -n "$(pgrep '^qemu-system' || true)" ]]; then
+        echo "vmt-stop: running"; exit 4
+    fi
+    step service
+    if state_has autostart; then
+        "${VIRSH[@]}" net-destroy default || true
+        "${VIRSH[@]}" net-autostart default --disable || true
+        state_del "autostart"
+    fi
+    if state_has socket; then
+        systemctl disable --now libvirtd.socket libvirtd-ro.socket libvirtd-admin.socket libvirtd.service || true
+        state_del "socket"
+    fi
+    step group;  group_undo libvirt
+    step remove; remove_added "${QEMU_PKGS[@]}"
+}
+
+setup_virtualbox() {
+    local pkgs=(virtualbox) headers pkg
+    # another package can already provide the kernel modules
+    [[ -n "$(pacman -Qq | grep '^virtualbox-host-' || true)" ]] || pkgs+=(virtualbox-host-dkms)
+    pacman -Sy
+    mapfile -t headers < <(kernel_headers)
+    for pkg in "${headers[@]}"; do
+        if installed "${pkg}" || pacman -Si "${pkg}" >/dev/null 2>&1; then
+            pkgs+=("${pkg}")
+        else
+            log_warn "${pkg} is not in your repositories: VirtualBox will not run on that kernel"
+        fi
+    done
+    step packages; install_pkgs "${pkgs[@]}"
+    step group;    group_add vboxusers
+    step modules
+    if [[ ! -d "${MODULES_DIR}/$(uname -r)" ]]; then
+        log_warn "The kernel was updated: restart the computer, then VirtualBox is ready"
+    elif ! modprobe -a vboxdrv vboxnetflt vboxnetadp; then
+        log_warn "The VirtualBox kernel modules did not load"
+    fi
+}
+
+remove_virtualbox() {
+    local headers
+    if [[ -n "$(pgrep '^(VirtualBoxVM|VBoxHeadless|VirtualBox)$' || true)" ]]; then
+        echo "vmt-stop: running"; exit 4
+    fi
+    step group; group_undo vboxusers
+    step remove
+    if state_has pkg:virtualbox-host-dkms; then modprobe -ra vboxnetadp vboxnetflt vboxdrv || true; fi
+    remove_added "${VBOX_PKGS[@]}"
+    # Other drivers (nvidia-open-dkms) are built with the headers too, and pacman does not know that
+    if installed dkms; then
+        log_info "dkms is still used: the kernel headers stay"
+    else
+        mapfile -t headers < <(grep -oP '^pkg:\K.*-headers$' "${STATE_FILE}" 2>/dev/null || true)
+        [[ ${#headers[@]} -eq 0 ]] || remove_added "${headers[@]}"
+    fi
+}
+
+main() {
+    [[ $# -eq 1 ]] || { log_error "One command expected"; exit 2; }
+    [[ ${EUID} -eq 0 ]] || { log_error "This helper needs root"; exit 2; }
+    case "$1" in
+        setup-qemu)        setup_qemu ;;
+        remove-qemu)       remove_qemu ;;
+        setup-virtualbox)  setup_virtualbox ;;
+        remove-virtualbox) remove_virtualbox ;;
+        *) log_error "Unknown command: $1"; exit 2 ;;
+    esac
+    log_success "$(basename "$0") done"
+}
+
+main "$@"

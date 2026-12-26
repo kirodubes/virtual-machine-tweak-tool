@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Kiro</vendor>
+  <vendor_url>https://kiroproject.be</vendor_url>
+  <action id="be.kiroproject.virtual-machine-tweak-tool.helper">
+    <description>Set up virtual machines with Virtual Machine Tweak Tool</description>
+    <message>Virtual Machine Tweak Tool needs your password to change the system</message>
+    <icon_name>virtual-machine-tweak-tool</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/virtual-machine-tweak-tool/vmt-helper</annotate>
+  </action>
+</policyconfig>

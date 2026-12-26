@@ -1,0 +1,232 @@
+"""The three pages: QEMU + virt-manager, VirtualBox and Status."""
+
+import subprocess
+import threading
+
+import gi
+
+gi.require_version("Gtk", "4.0")
+from gi.repository import GLib, Gtk
+
+import vmt_cards
+import vmt_explain
+import vmt_plans
+import vmt_status
+from vmt_i18n import _
+
+# One plan at a time over all pages: pacman cannot run twice
+_panels = []
+
+
+def _processor_rows(status):
+    if status.cpu_virtualization:
+        detail = _("On")
+        if not status.kvm:
+            detail = _("On, but Linux does not use it yet. Restart the computer.")
+        yield _("Processor virtualization"), status.kvm, detail, vmt_explain.VIRTUALIZATION
+    elif status.inside_vm:
+        yield (_("Processor virtualization"), False,
+               _("This system is itself a virtual machine, and its host does not pass virtualization on."),
+               vmt_explain.VIRTUALIZATION)
+    else:
+        yield (_("Processor virtualization"), False,
+               _("Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."),
+               vmt_explain.VIRTUALIZATION)
+
+
+def _group_row(status, group):
+    title = _("Your user's rights")
+    if group not in status.groups_saved:
+        return title, False, _("Your user is not in the group {group} yet").format(group=group), vmt_explain.GROUP
+    if group not in status.groups_active:
+        return title, False, _("Set. Log out and in again to use them."), vmt_explain.GROUP
+    return title, True, _("Your user is in the group {group}").format(group=group), vmt_explain.GROUP
+
+
+def _missing_row(title, missing):
+    if missing:
+        return title, False, _("Missing: {pkgs}").format(pkgs=", ".join(missing)), None
+    return title, True, _("Installed"), None
+
+
+def qemu_rows(status):
+    """(name, ok, detail, answers) for each check of the QEMU page."""
+    yield from _processor_rows(status)
+    yield _missing_row(_("Packages"), status.qemu_missing)
+    yield (_("Virtual machine service"), status.service, _("On") if status.service else _("Off"),
+           vmt_explain.SERVICE)
+    yield (_("Network for virtual machines"), status.network, _("On") if status.network else _("Off"),
+           vmt_explain.NETWORK)
+    yield _group_row(status, "libvirt")
+
+
+def virtualbox_rows(status):
+    """(name, ok, detail, answers) for each check of the VirtualBox page."""
+    yield from _processor_rows(status)
+    installed = "virtualbox" in status.packages
+    yield _("VirtualBox"), installed, status.packages.get("virtualbox", _("Not installed")), None
+    missing = status.headers_missing
+    yield (_("Kernel headers"), not missing,
+           _("Missing: {pkgs}").format(pkgs=", ".join(missing)) if missing else _("Installed for every kernel"),
+           vmt_explain.HEADERS)
+    if status.vbox_loaded:
+        detail = _("Loaded")
+    elif installed and status.restart_needed:
+        detail = _("The kernel was updated. Restart the computer.")
+    elif any(k.vbox_module for k in status.kernels if k.release == status.running_kernel):
+        detail = _("Built, but not loaded. Press Set up. If that does not help, Secure Boot may block them.")
+    else:
+        detail = _("Not there for the kernel you use now")
+    yield _("VirtualBox kernel modules"), status.vbox_loaded, detail, vmt_explain.MODULES
+    yield _group_row(status, "vboxusers")
+
+
+class StackPage(Gtk.Box):
+    """One way to run virtual machines: its checks, and Set up, Open and Remove."""
+
+    def __init__(self, rows, ready, setup, remove, installed, command, open_label):
+        super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        self._rows, self._ready, self._plans = rows, ready, (setup, remove)
+        self._installed, self._command = installed, command
+        self._status = None
+        self._summary = Gtk.Label(xalign=0, wrap=True)
+        self._summary.add_css_class("vmt-summary")
+        self._list = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
+        buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        self._setup = Gtk.Button(label=_("Set up"))
+        self._setup.connect("clicked", lambda _widget: self._run(setup))
+        self._open = Gtk.Button(label=open_label)
+        self._open.connect("clicked", self._on_open)
+        self._remove = Gtk.Button(label=_("Remove"))
+        self._remove.connect("clicked", lambda _widget: self._run(remove))
+        self._again = Gtk.Button(label=_("Check again"))
+        self._again.connect("clicked", lambda _widget: self.refresh())
+        for button in (self._setup, self._open, self._remove, self._again):
+            buttons.append(button)
+        self._remove_note = vmt_cards.muted("")
+        self._panel = vmt_cards.RunPanel(self._on_done)
+        _panels.append(self._panel)
+        for widget in (self._summary, self._list, buttons,
+                       vmt_cards.muted(_("Set up also updates your whole system first, as Arch Linux requires.")),
+                       self._remove_note, self._panel):
+            self.append(widget)
+        self._buttons_off()
+        # Another page may have changed the system, or be changing it now
+        self.connect("map", lambda _widget: self.refresh())
+
+    def _buttons_off(self):
+        for button in (self._setup, self._open, self._remove):
+            button.set_sensitive(False)
+
+    def refresh(self):
+        """Run the checks off the GTK thread, then redraw."""
+        if self._status is None:
+            self._summary.set_text(_("Checking…"))
+        threading.Thread(target=lambda: GLib.idle_add(self._show, vmt_status.check()), daemon=True).start()
+
+    def _show(self, status):
+        self._status = status
+        vmt_cards.clear(self._list)
+        for row in self._rows(status):
+            self._list.append(vmt_cards.check_row(*row))
+        ready = self._ready(status)
+        self._summary.set_text(_("Ready to use") if ready else _("Not ready yet"))
+        self._summary.remove_css_class("vmt-missing" if ready else "vmt-ok")
+        self._summary.add_css_class("vmt-ok" if ready else "vmt-missing")
+        # The main action follows the state: set up first, open once ready
+        main, other = (self._open, self._setup) if ready else (self._setup, self._open)
+        main.add_css_class("suggested-action")
+        other.remove_css_class("suggested-action")
+        removable = self._plans[1](status) is not None
+        if removable:
+            self._remove_note.set_text(
+                _("Remove takes away only what this app added. Your virtual machines and their disks stay."))
+        elif self._installed(status):
+            self._remove_note.set_text(
+                _("This was installed before you used this app, so Remove leaves it alone."))
+        else:
+            self._remove_note.set_text("")
+        self._remove_note.set_visible(bool(self._remove_note.get_text()))
+        busy = any(panel.busy for panel in _panels)
+        self._setup.set_sensitive(not busy and not ready)
+        self._open.set_sensitive(self._installed(status))
+        self._remove.set_sensitive(not busy and removable)
+        return False
+
+    def _run(self, make_plan):
+        plan = make_plan(self._status)
+        if plan is None or any(panel.busy for panel in _panels):
+            return
+        self._buttons_off()
+        self._panel.run(plan)
+
+    def _on_done(self):
+        self.refresh()
+
+    def _on_open(self, _widget):
+        # Own session: it keeps running when this app closes
+        subprocess.Popen([self._command], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                         start_new_session=True)
+
+
+def qemu_page():
+    """The QEMU + virt-manager page."""
+    return StackPage(qemu_rows, lambda s: s.qemu_ready and s.kvm, vmt_plans.setup_qemu, vmt_plans.remove_qemu,
+                     lambda s: "virt-manager" in s.packages, "virt-manager", _("Open virt-manager"))
+
+
+def virtualbox_page():
+    """The VirtualBox page."""
+    return StackPage(virtualbox_rows, lambda s: s.vbox_ready and s.cpu_virtualization, vmt_plans.setup_virtualbox,
+                     vmt_plans.remove_virtualbox, lambda s: "virtualbox" in s.packages, "VirtualBox",
+                     _("Open VirtualBox"))
+
+
+def status_rows(status):
+    """(name, ok, detail, answers) for the Status page."""
+    yield from _processor_rows(status)
+    yield (_("This computer"), True,
+           _("A virtual machine") if status.inside_vm else _("A real computer, not a virtual machine"), None)
+    yield _("Kernel in use"), not status.restart_needed, (
+        _("{kernel}. It was updated: restart the computer.") if status.restart_needed else "{kernel}"
+    ).format(kernel=status.running_kernel), None
+    yield (_("Installed kernels"), bool(status.kernels),
+           ", ".join(f"{k.package} {k.release}" for k in status.kernels), None)
+    for name in ("qemu-desktop", "qemu-full", "libvirt", "virt-manager", "virtualbox"):
+        if name in status.packages:
+            yield name, True, status.packages[name], None
+
+
+class StatusPage(Gtk.Box):
+    """The computer, the versions, and where things are."""
+
+    def __init__(self):
+        super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        self._list = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
+        self.append(self._list)
+        heading = Gtk.Label(xalign=0)
+        heading.set_markup("<b>" + GLib.markup_escape_text(_("Where things are")) + "</b>")
+        heading.add_css_class("vmt-section")
+        self.append(heading)
+        grid = Gtk.Grid(column_spacing=18, row_spacing=6)
+        places = (
+            (_("Disks of virt-manager"), "/var/lib/libvirt/images"),
+            (_("Logs of virt-manager's machines"), "/var/log/libvirt/qemu"),
+            (_("Machines and logs of VirtualBox"), "~/VirtualBox VMs"),
+            (_("What this app added"), str(vmt_status.STATE)),
+        )
+        for n, (name, path) in enumerate(places):
+            grid.attach(vmt_cards.muted(name), 0, n, 1, 1)
+            grid.attach(Gtk.Label(label=path, xalign=0, selectable=True, wrap=True), 1, n, 1, 1)
+        self.append(grid)
+        self.connect("map", lambda _widget: self.refresh())
+
+    def refresh(self):
+        """Run the checks off the GTK thread, then redraw."""
+        threading.Thread(target=lambda: GLib.idle_add(self._show, vmt_status.check()), daemon=True).start()
+
+    def _show(self, status):
+        vmt_cards.clear(self._list)
+        for row in status_rows(status):
+            self._list.append(vmt_cards.check_row(*row))
+        return False
