@@ -157,6 +157,11 @@ def feature_points():
             _("Downloads the newest Kiro and Arch Linux for you, with pause and resume, and checks that the file is complete and undamaged."),
             _("It knows what each Kiro and KiroTux edition needs."),
         ],
+        "machines": [
+            _("Start, open, shut down, reset or resume a virtual machine, with a tab for QEMU and one for VirtualBox."),
+            _("Warns you before a start when there is too little free memory, or when a machine of the other program is running."),
+            _("Follows what happens elsewhere: a machine you start in virt-manager or VirtualBox shows up by itself."),
+        ],
         "maintenance": [
             _("Every virtual machine of QEMU and VirtualBox in one list, with the space it takes on your disk."),
             _("Remove the ones you tick, or all of them, in one go. A machine that still runs is switched off first."),

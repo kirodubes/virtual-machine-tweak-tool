@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 19:57+0100\n"
+"POT-Creation-Date: 2026-12-26 20:26+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -643,13 +643,37 @@ msgstr "Știe de ce are nevoie fiecare ediție Kiro și KiroTux."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
+"Start, open, shut down, reset or resume a virtual machine, with a tab for "
+"QEMU and one for VirtualBox."
+msgstr ""
+"Pornește, deschide, oprește, resetează sau reia o mașină virtuală, cu o filă "
+"pentru QEMU și una pentru VirtualBox."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+msgid ""
+"Warns you before a start when there is too little free memory, or when a "
+"machine of the other program is running."
+msgstr ""
+"Te avertizează înainte de pornire dacă ai prea puțină memorie liberă sau "
+"dacă rulează o mașină virtuală în celălalt program."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+msgid ""
+"Follows what happens elsewhere: a machine you start in virt-manager or "
+"VirtualBox shows up by itself."
+msgstr ""
+"Urmărește ce se întâmplă în alte părți: o mașină virtuală pe care o pornești "
+"în virt-manager sau VirtualBox apare automat."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
 msgstr ""
 "Toate mașinile virtuale QEMU și VirtualBox într-o singură listă, împreună cu "
 "spațiul ocupat pe disc."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -657,7 +681,7 @@ msgstr ""
 "Șterge-le pe cele bifate sau pe toate dintr-o dată. O mașină care încă "
 "rulează este oprită mai întâi."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid ""
 "Shut down a running machine with one click, or turn it off when it does not "
 "react."
@@ -665,13 +689,13 @@ msgstr ""
 "Oprește o mașină virtuală pornită dintr-un singur clic sau forțează oprirea "
 "dacă nu răspunde."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Fișierele ISO rămân, la fel și discul de care mai are nevoie o altă mașină."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -679,11 +703,11 @@ msgstr ""
 "Găsește fișierele de disc pe care nu le mai folosește nicio mașină virtuală, "
 "împreună cu folderul, data și dimensiunea lor."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid "Remove the ones you tick, or all of them, in one go."
 msgstr "Șterge-le pe cele bifate sau pe toate dintr-o dată."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid "Takes storage folders that are gone off the list of virt-manager."
 msgstr ""
 "Elimină din lista virt-manager folderele de stocare care nu mai există."
@@ -716,6 +740,14 @@ msgstr ""
 "o mașină virtuală nouă."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Machines"
+msgstr "Mașini virtuale"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Start your virtual machines, open them, shut them down or reset them."
+msgstr "Pornește mașinile virtuale, deschide-le, oprește-le sau resetează-le."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid ""
 "All your virtual machines in one list. Remove some, or all of them, in one "
 "go."
@@ -723,22 +755,22 @@ msgstr ""
 "Toate mașinile tale virtuale într-o singură listă. Elimină unele sau pe "
 "toate dintr-o dată."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid "Maintenance"
 msgstr "Întreținere"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
 msgid ""
 "Disk files that no virtual machine uses any more. They only take up space."
 msgstr ""
 "Fișiere de disc pe care nu le mai folosește nicio mașină virtuală. Ocupă "
 "doar spațiu."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
 msgid "Leftovers"
 msgstr "Fișiere rămase"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:76
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:78
 msgid "Search"
 msgstr "Căutare"
 

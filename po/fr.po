@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 19:57+0100\n"
+"POT-Creation-Date: 2026-12-26 20:26+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -652,13 +652,37 @@ msgstr "Il connaît les besoins de chaque édition de Kiro et de KiroTux."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
+"Start, open, shut down, reset or resume a virtual machine, with a tab for "
+"QEMU and one for VirtualBox."
+msgstr ""
+"Démarrer, ouvrir, arrêter, réinitialiser ou reprendre une machine virtuelle, "
+"avec un onglet pour QEMU et un autre pour VirtualBox."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+msgid ""
+"Warns you before a start when there is too little free memory, or when a "
+"machine of the other program is running."
+msgstr ""
+"Vous avertit avant le démarrage si la mémoire disponible est insuffisante ou "
+"si une machine de l’autre programme est en cours d’exécution."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+msgid ""
+"Follows what happens elsewhere: a machine you start in virt-manager or "
+"VirtualBox shows up by itself."
+msgstr ""
+"Suit ce qui se passe ailleurs : une machine démarrée dans virt-manager ou "
+"VirtualBox apparaît automatiquement."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
 msgstr ""
 "Toutes les machines virtuelles QEMU et VirtualBox réunies dans une seule "
 "liste, avec l’espace qu’elles occupent sur votre disque."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -666,7 +690,7 @@ msgstr ""
 "Supprimez celles que vous cochez, ou toutes à la fois. Toute machine encore "
 "en cours d’exécution est d’abord arrêtée."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid ""
 "Shut down a running machine with one click, or turn it off when it does not "
 "react."
@@ -674,14 +698,14 @@ msgstr ""
 "Éteignez une machine en cours d’exécution en un clic, ou forcez son arrêt si "
 "elle ne répond pas."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Vos fichiers ISO sont conservés, tout comme les disques encore utilisés par "
 "une autre machine."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -689,11 +713,11 @@ msgstr ""
 "Repère les fichiers disque qui ne sont plus utilisés par aucune machine "
 "virtuelle, ainsi que leur dossier, leur date et leur taille."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid "Remove the ones you tick, or all of them, in one go."
 msgstr "Supprimez celles que vous cochez, ou toutes à la fois."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid "Takes storage folders that are gone off the list of virt-manager."
 msgstr ""
 "Retire de la liste de virt-manager les dossiers de stockage qui n’existent "
@@ -728,6 +752,16 @@ msgstr ""
 "une nouvelle machine virtuelle."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Machines"
+msgstr "Machines"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Start your virtual machines, open them, shut them down or reset them."
+msgstr ""
+"Démarrez vos machines virtuelles, ouvrez-les, arrêtez-les ou réinitialisez-"
+"les."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid ""
 "All your virtual machines in one list. Remove some, or all of them, in one "
 "go."
@@ -735,22 +769,22 @@ msgstr ""
 "Toutes vos machines virtuelles dans une seule liste. Supprimez-en quelques-"
 "unes ou toutes en une fois."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid "Maintenance"
 msgstr "Maintenance"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
 msgid ""
 "Disk files that no virtual machine uses any more. They only take up space."
 msgstr ""
 "Fichiers de disque qui ne sont plus utilisés par aucune machine virtuelle. "
 "Ils ne font qu’occuper de l’espace."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
 msgid "Leftovers"
 msgstr "Fichiers inutilisés"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:76
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:78
 msgid "Search"
 msgstr "Rechercher"
 
