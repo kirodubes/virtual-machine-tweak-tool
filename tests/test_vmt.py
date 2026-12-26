@@ -105,6 +105,21 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(used, set(pl.STEP_TEXTS))
 
 
+class LanguageTests(unittest.TestCase):
+    def test_every_language_has_everything(self):
+        languages = (ROOT / "po/LINGUAS").read_text().split()
+        self.assertEqual(len(languages), 13)
+        policy = next((ROOT / "usr/share/polkit-1/actions").iterdir()).read_text()
+        desktop = (ROOT / "usr/share/applications/virtual-machine-tweak-tool.desktop").read_text()
+        for language in languages:
+            self.assertIn(f'<message xml:lang="{language}">', policy)
+            self.assertIn(f"\nComment[{language}]=", desktop)
+            self.assertTrue((ROOT / f"usr/share/locale/{language}/LC_MESSAGES/virtual-machine-tweak-tool.mo").exists())
+            stats = subprocess.run(["msgfmt", "--statistics", "-o", "/dev/null", ROOT / f"po/{language}.po"],
+                                   capture_output=True, text=True, check=False, env={**os.environ, "LC_ALL": "C"}).stderr
+            self.assertNotRegex(stats, "fuzzy|untranslated")
+
+
 class HelperTests(unittest.TestCase):
     def test_package_lists_match_the_app(self):
         _code, out, _state = _helper('printf "%s\\n" "${QEMU_PKGS[@]}"')

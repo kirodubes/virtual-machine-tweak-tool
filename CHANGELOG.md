@@ -45,3 +45,9 @@
 - **Technical Details:** `vmt-helper` writes `dep:` lines in the state file; before `pacman -Rs` it marks older ones as explicitly installed, and back after it.
 - **Tested on picard:** both set up and removed: every package, its install reason and the groups as before.
 - **Files Modified:** `vmt-helper`, `tests/test_vmt.py`, `CHANGELOG.md`
+
+### The password window speaks your language
+
+- **What Changed:** the text of the password window is translated in the 13 languages, like the rest of the app (14 with English).
+- **Technical Details:** the sentence comes from our premium apps. A test now checks that every language has the app, the menu entry and this window.
+- **Files Modified:** `be.kiroproject.virtual-machine-tweak-tool.policy`, `tests/test_vmt.py`, `CHANGELOG.md`

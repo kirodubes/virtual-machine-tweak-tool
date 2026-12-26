@@ -7,6 +7,19 @@
   <action id="be.kiroproject.virtual-machine-tweak-tool.helper">
     <description>Set up virtual machines with Virtual Machine Tweak Tool</description>
     <message>Virtual Machine Tweak Tool needs your password to change the system</message>
+    <message xml:lang="nl">Virtual Machine Tweak Tool heeft je wachtwoord nodig om het systeem te wijzigen</message>
+    <message xml:lang="de">Virtual Machine Tweak Tool braucht dein Passwort, um das System zu ändern</message>
+    <message xml:lang="fr">Virtual Machine Tweak Tool a besoin de votre mot de passe pour modifier le système</message>
+    <message xml:lang="es">Virtual Machine Tweak Tool necesita tu contraseña para cambiar el sistema</message>
+    <message xml:lang="it">Virtual Machine Tweak Tool ha bisogno della tua password per modificare il sistema</message>
+    <message xml:lang="pt_BR">O Virtual Machine Tweak Tool precisa da sua senha para mudar o sistema</message>
+    <message xml:lang="pl">Virtual Machine Tweak Tool potrzebuje hasła, aby zmienić system</message>
+    <message xml:lang="ro">Virtual Machine Tweak Tool are nevoie de parola ta pentru a schimba sistemul</message>
+    <message xml:lang="ru">Virtual Machine Tweak Tool нужен ваш пароль, чтобы изменить систему</message>
+    <message xml:lang="tr">Virtual Machine Tweak Tool, sistemi değiştirmek için parolanıza ihtiyaç duyuyor</message>
+    <message xml:lang="hu">A Virtual Machine Tweak Tool alkalmazásnak szüksége van a jelszavadra a rendszer módosításához</message>
+    <message xml:lang="ja">Virtual Machine Tweak Tool がシステムを変更するためにパスワードを必要としています</message>
+    <message xml:lang="zh_CN">Virtual Machine Tweak Tool 需要您的密码来更改系统</message>
     <icon_name>virtual-machine-tweak-tool</icon_name>
     <defaults>
       <allow_any>auth_admin</allow_any>
