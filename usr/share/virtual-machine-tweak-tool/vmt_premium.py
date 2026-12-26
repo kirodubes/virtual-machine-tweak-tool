@@ -154,11 +154,13 @@ def feature_points():
         "isos": [
             _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
             _("Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, with good settings filled in."),
+            _("Downloads the newest Kiro and Arch Linux for you, with pause and resume, and checks that the file is complete and undamaged."),
             _("It knows what each Kiro and KiroTux edition needs."),
         ],
         "maintenance": [
             _("Every virtual machine of QEMU and VirtualBox in one list, with the space it takes on your disk."),
             _("Remove the ones you tick, or all of them, in one go. A machine that still runs is switched off first."),
+            _("Shut down a running machine with one click, or turn it off when it does not react."),
             _("Your ISO files stay, and so does a disk that another machine still needs."),
         ],
         "leftovers": [

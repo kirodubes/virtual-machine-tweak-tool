@@ -74,3 +74,8 @@
 
 - **What Changed:** one more greyed page: ISOs of Virtual Machine Tweak Tool Premium, with its picture. All pictures show Premium's new menu.
 - **Files Modified:** `vmt_premium.py`, `vmt_shell.py`, `previews/premium/*`, `po/`, `usr/share/locale/`, `CHANGELOG.md`
+
+### Premium pages: new pictures and texts
+
+- **What Changed:** the greyed pages show what Premium 26.12-05 adds: downloads with a green light, Shut down, icons in the lists.
+- **Files Modified:** `vmt_premium.py`, `previews/premium/`, `po/`

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 18:48+0100\n"
+"POT-Creation-Date: 2026-12-26 19:57+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -598,38 +598,52 @@ msgstr ""
 "置。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid ""
+"Downloads the newest Kiro and Arch Linux for you, with pause and resume, and "
+"checks that the file is complete and undamaged."
+msgstr ""
+"为你下载最新版 Kiro 和 Arch Linux，支持暂停和续传，并检查文件是否完整且未损"
+"坏。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
 msgid "It knows what each Kiro and KiroTux edition needs."
 msgstr "它了解每个 Kiro 和 KiroTux 版本需要什么。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
 msgstr ""
 "在一个列表中查看 QEMU 和 VirtualBox 的所有虚拟机，以及它们占用的磁盘空间。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
 msgstr "一次性删除勾选的虚拟机，或全部删除。仍在运行的虚拟机会先关闭。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+msgid ""
+"Shut down a running machine with one click, or turn it off when it does not "
+"react."
+msgstr "一键关闭正在运行的虚拟机；如果它没有响应，也可以强制关机。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr "ISO 文件会保留；其他虚拟机仍需要的磁盘也会保留。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
 msgstr "查找不再被任何虚拟机使用的磁盘文件，并显示它们的文件夹、日期和大小。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid "Remove the ones you tick, or all of them, in one go."
 msgstr "一次性删除勾选的虚拟机，或全部删除。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid "Takes storage folders that are gone off the list of virt-manager."
 msgstr "将已不存在的存储文件夹从 virt-manager 列表中移除。"
 

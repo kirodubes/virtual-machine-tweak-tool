@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 18:48+0100\n"
+"POT-Creation-Date: 2026-12-26 19:57+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -631,10 +631,18 @@ msgstr ""
 "használatával, megfelelő beállításokkal."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid ""
+"Downloads the newest Kiro and Arch Linux for you, with pause and resume, and "
+"checks that the file is complete and undamaged."
+msgstr ""
+"Neked tölti le a Kiro és az Arch Linux legújabb verzióját, szüneteltethető "
+"és folytatható letöltéssel, és ellenőrzi, hogy a fájl teljes és sértetlen-e."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
 msgid "It knows what each Kiro and KiroTux edition needs."
 msgstr "Ismeri az egyes Kiro- és KiroTux-kiadások igényeit."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -642,7 +650,7 @@ msgstr ""
 "A QEMU és a VirtualBox összes virtuális gépe egyetlen listában, a lemezen "
 "elfoglalt hellyel."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -650,14 +658,22 @@ msgstr ""
 "Egyszerre eltávolíthatod a bejelölt gépeket, akár az összeset is. A még futó "
 "gépet előbb leállítja."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+msgid ""
+"Shut down a running machine with one click, or turn it off when it does not "
+"react."
+msgstr ""
+"Egy kattintással leállíthatsz egy futó virtuális gépet, vagy kikapcsolhatod, "
+"ha nem reagál."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Az ISO-fájljaid megmaradnak, ahogy az a lemez is, amelyre egy másik gépnek "
 "még szüksége van."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -665,11 +681,11 @@ msgstr ""
 "Megkeresi azokat a lemezfájlokat, amelyeket már egyik virtuális gép sem "
 "használ, és megmutatja a mappájukat, a dátumukat és a méretüket."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid "Remove the ones you tick, or all of them, in one go."
 msgstr "Egyszerre eltávolíthatod a bejelölt gépeket, akár az összeset is."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid "Takes storage folders that are gone off the list of virt-manager."
 msgstr "Eltávolítja a virt-manager listájáról a már nem létező tárolómappákat."
 
