@@ -64,3 +64,8 @@
   and a button to Ko-fi.
 - **Technical Details:** `vmt_premium.py`, words and pictures only; the pictures show invented machines. Same way as gaming-tweak-tool.
 - **Files Modified:** `vmt_premium.py` (new), `vmt_shell.py`, `vmt.css`, `previews/premium/*` (new), `po/`, `usr/share/locale/`, `CLAUDE.md`, `CHANGELOG.md`
+
+### New pictures of the Premium pages
+
+- **What Changed:** the pictures show the new menu order of Premium: Maintenance and Leftovers come after VirtualBox.
+- **Files Modified:** `previews/premium/*`, `CHANGELOG.md`
