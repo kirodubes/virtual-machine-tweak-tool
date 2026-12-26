@@ -108,12 +108,16 @@ class StackPage(Gtk.Box):
         for button in (self._setup, self._open, self._remove, self._again):
             buttons.append(button)
         self._remove_note = vmt_cards.muted("")
+        # Seen on picard: "KVM: entry failed, hardware error" stopped the QEMU machine, once in eleven tries
+        self._both_note = vmt_cards.muted(
+            _("Run machines in QEMU or in VirtualBox, not in both at the same time: one of them can suddenly stop."))
         self._panel = vmt_cards.RunPanel(self._on_done)
         _panels.append(self._panel)
         for widget in (self._summary, self._list, buttons,
                        vmt_cards.muted(_("Set up also updates your whole system first, as Arch Linux requires.")),
-                       self._remove_note, self._panel):
+                       self._both_note, self._remove_note, self._panel):
             self.append(widget)
+        self._both_note.set_visible(False)
         self._buttons_off()
         # Another page may have changed the system, or be changing it now
         self.connect("map", lambda _widget: self.refresh())
@@ -126,7 +130,7 @@ class StackPage(Gtk.Box):
         """Run the checks off the GTK thread, then redraw."""
         if self._status is None:
             self._summary.set_text(_("Checking…"))
-        threading.Thread(target=lambda: GLib.idle_add(self._show, vmt_status.check()), daemon=True).start()
+        threading.Thread(target=lambda: vmt_cards.to_window(self._show, vmt_status.check()), daemon=True).start()
 
     def _show(self, status):
         self._status = status
@@ -151,6 +155,7 @@ class StackPage(Gtk.Box):
         else:
             self._remove_note.set_text("")
         self._remove_note.set_visible(bool(self._remove_note.get_text()))
+        self._both_note.set_visible("virtualbox" in status.packages and "libvirt" in status.packages)
         busy = any(panel.busy for panel in _panels)
         self._setup.set_sensitive(not busy and not ready)
         self._open.set_sensitive(self._installed(status))
@@ -227,7 +232,7 @@ class StatusPage(Gtk.Box):
 
     def refresh(self):
         """Run the checks off the GTK thread, then redraw."""
-        threading.Thread(target=lambda: GLib.idle_add(self._show, vmt_status.check()), daemon=True).start()
+        threading.Thread(target=lambda: vmt_cards.to_window(self._show, vmt_status.check()), daemon=True).start()
 
     def _show(self, status):
         vmt_cards.clear(self._list)

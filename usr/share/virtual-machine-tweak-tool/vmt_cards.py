@@ -28,6 +28,13 @@ _ACTIONS = {
 }
 
 
+def to_window(function, *args):
+    """Call function in the GTK thread, soon."""
+    # Not idle_add's own priority: drawing goes before it, so with the spinner turning on a busy computer the
+    # page stayed on "Waiting for your password" for seconds after the work was done (picard, 2026-12-26)
+    GLib.idle_add(function, *args, priority=GLib.PRIORITY_DEFAULT)
+
+
 def activity_for(line):
     """A short "what is happening now" text for one line of helper or pacman output, or None."""
     if line.startswith("vmt-step: "):
@@ -96,7 +103,8 @@ class RunPanel(Gtk.Box):
         row.append(self._spinner)
         row.append(self._activity)
         self.append(row)
-        self._output = Gtk.TextView(editable=False, monospace=True, cursor_visible=False)
+        self._output = Gtk.TextView(editable=False, monospace=True, cursor_visible=False,
+                                    wrap_mode=Gtk.WrapMode.WORD_CHAR)
         self._scroll = Gtk.ScrolledWindow(min_content_height=200, child=self._output)
         bar = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
         label = Gtk.Label(xalign=0, hexpand=True)
@@ -140,11 +148,12 @@ class RunPanel(Gtk.Box):
             if line.startswith("vmt-stop: "):
                 self._stop_reason = line.split(": ", 1)[1].strip()
                 continue
-            GLib.idle_add(self._append, line)
             text = activity_for(line)
+            # the reader sees the step's own text, not the marker
+            to_window(self._append, f"\n==> {text}\n" if text and line.startswith("vmt-step: ") else line)
             if text:
-                GLib.idle_add(self._set_activity, text)
-        GLib.idle_add(self._finish, proc.wait())
+                to_window(self._set_activity, text)
+        to_window(self._finish, proc.wait())
 
     def _finish(self, code):
         self.busy = False

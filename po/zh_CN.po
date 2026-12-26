@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 16:36+0100\n"
+"POT-Creation-Date: 2026-12-26 17:16+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -33,57 +33,57 @@ msgstr "正在更新 {pkg}（{n}/{total}）"
 msgid "Removing {pkg} ({n} of {total})"
 msgstr "正在移除 {pkg}（{n}/{total}）"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:42
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:49
 #, python-brace-format
 msgid "Downloading {pkg}…"
 msgstr "正在下载 {pkg}…"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:44
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:51
 msgid "Building the kernel modules, this can take a few minutes…"
 msgstr "正在构建内核模块，可能需要几分钟……"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:46
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:53
 msgid "Finishing up…"
 msgstr "即将完成…"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:103
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:111
 msgid "Details"
 msgstr "详情"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:104
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:114
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:112
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:122
 msgid "Hide"
 msgstr "隐藏"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:114
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:122
 msgid "Show"
 msgstr "显示"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:132
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:140
 msgid "This runs, in order:"
 msgstr "将按顺序执行："
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:133
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:141
 msgid "Waiting for your password…"
 msgstr "正在等待输入密码……"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:152
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:161
 msgid "Done."
 msgstr "完成。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:154
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:163
 msgid "Cancelled: nothing was changed."
 msgstr "已取消：未做任何更改。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:156
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:165
 msgid "The password was not accepted: nothing was changed."
 msgstr "密码未通过验证，未做任何更改。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:158
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:167
 msgid "A virtual machine is still running. Shut it down first, then try again."
 msgstr "有虚拟机仍在运行。请先将其关机，然后重试。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:169
 msgid "Stopped: see the details below."
 msgstr "已停止：请查看下方详情。"
 
@@ -269,8 +269,8 @@ msgid "What is this?"
 msgstr "这是什么？"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:23
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:60
 msgid "On"
 msgstr "开启"
 
@@ -304,173 +304,180 @@ msgstr "你的用户权限"
 msgid "Your user is not in the group {group} yet"
 msgstr "你的用户尚未加入 {group} 组"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:42
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:43
 msgid "Set. Log out and in again to use them."
 msgstr "已设置。请注销后重新登录以使用这些权限。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:43
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:44
 #, python-brace-format
 msgid "Your user is in the group {group}"
 msgstr "你的用户已加入 {group} 组"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:48
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:49
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
 #, python-brace-format
 msgid "Missing: {pkgs}"
 msgstr "缺少：{pkgs}"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:49
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:50
 msgid "Installed"
 msgstr "已安装"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:55
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
 msgid "Packages"
 msgstr "软件包"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:61
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
 msgid "Off"
 msgstr "已关闭"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:56
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
 msgid "Virtual machine service"
 msgstr "虚拟机服务"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:61
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
 msgid "Set. It starts by itself when you open virt-manager."
 msgstr "已设置。打开 virt-manager 时，它会自动启动。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:63
 msgid "Network for virtual machines"
 msgstr "虚拟机网络"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:70
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:71
 msgid "Not installed"
 msgstr "未安装"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:70
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:71
 msgid "VirtualBox"
 msgstr "VirtualBox"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:72
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
 msgid "Kernel headers"
 msgstr "内核头文件"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
 msgid "Installed for every kernel"
 msgstr "已为每个内核安装"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:76
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:77
 msgid "Loaded"
 msgstr "已加载"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:78
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:79
 msgid "The kernel was updated. Restart the computer."
 msgstr "内核已更新。请重启电脑。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:80
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:81
 msgid ""
 "Built, but not loaded. Press Set up. If that does not help, Secure Boot may "
 "block them."
 msgstr ""
 "已构建，但尚未加载。请点击“设置”。如果仍未解决，Secure Boot 可能阻止了它们。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:82
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:83
 msgid "Not there for the kernel you use now"
 msgstr "当前使用的内核没有这些组件"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:83
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:84
 msgid "VirtualBox kernel modules"
 msgstr "VirtualBox 内核模块"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:99
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:100
 msgid "Set up"
 msgstr "设置"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:103
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:104
 msgid "Remove"
 msgstr "移除"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:105
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:106
 msgid "Check again"
 msgstr "重新检查"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:113
+msgid ""
+"Run machines in QEMU or in VirtualBox, not in both at the same time: one of "
+"them can suddenly stop."
+msgstr ""
+"请勿同时在 QEMU 和 VirtualBox 中运行虚拟机：其中一个可能会突然停止运行。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:117
 msgid "Set up also updates your whole system first, as Arch Linux requires."
 msgstr "根据 Arch Linux 的要求，设置前也会先更新整个系统。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:127
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:132
 msgid "Checking…"
 msgstr "正在检查…"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:136
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:141
 msgid "Not ready yet"
 msgstr "尚未就绪"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:136
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:141
 msgid "Ready to use"
 msgstr "已就绪"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:146
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:151
 msgid ""
 "Remove takes away only what this app added. Your virtual machines and their "
 "disks stay."
 msgstr "移除操作只会删除此应用添加的内容。你的虚拟机和磁盘会保留。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:149
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:154
 msgid "This was installed before you used this app, so Remove leaves it alone."
 msgstr "这是你使用此应用前安装的内容，因此移除操作不会更改它。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:178
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:184
 msgid "Open virt-manager"
 msgstr "打开 virt-manager"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:185
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:191
 msgid "Open VirtualBox"
 msgstr "打开 VirtualBox"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:191
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:197
 msgid "This computer"
 msgstr "这台电脑"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:192
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:198
 msgid "A real computer, not a virtual machine"
 msgstr "真实电脑，不是虚拟机"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:192
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:198
 msgid "A virtual machine"
 msgstr "虚拟机"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:193
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:199
 msgid "Kernel in use"
 msgstr "当前使用的内核"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:194
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:200
 #, python-brace-format
 msgid "{kernel}. It was updated: restart the computer."
 msgstr "{kernel}。内核已更新：请重启电脑。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:196
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:202
 msgid "Installed kernels"
 msgstr "已安装的内核"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:211
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:217
 msgid "Where things are"
 msgstr "文件位置"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:216
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:222
 msgid "Disks of virt-manager"
 msgstr "virt-manager 的虚拟磁盘"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:217
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:223
 msgid "Logs of virt-manager's machines"
 msgstr "virt-manager 虚拟机的日志"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:218
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:224
 msgid "Machines and logs of VirtualBox"
 msgstr "VirtualBox 的虚拟机和日志"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:219
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:225
 msgid "What this app added"
 msgstr "此应用添加的内容"
 

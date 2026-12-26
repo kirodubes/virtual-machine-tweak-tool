@@ -104,25 +104,51 @@ install_pkgs() {
     for pkg in "$@"; do
         grep -qxF "${pkg}" <<< "${before}" || state_add "pkg:${pkg}"
     done
+    # What came along with them: only these may go again with Remove
+    while IFS= read -r pkg; do
+        state_has "pkg:${pkg}" || state_add "dep:${pkg}"
+    done < <(comm -13 <(sort <<< "${before}") <(pacman -Qq | sort))
+}
+
+remove_pkgs() {
+    # -Rs also takes dependencies nobody needs any more, and those can be older than this app (dkms on Kiro):
+    # call them explicitly installed for the moment, so pacman leaves them. Not -Rns: changed settings stay as .pacsave
+    local pkg keep=() code=0
+    while IFS= read -r pkg; do
+        state_has "pkg:${pkg}" || state_has "dep:${pkg}" || keep+=("${pkg}")
+    done < <(pacman -Rsp --print-format %n "$@" 2>/dev/null || true)
+    [[ ${#keep[@]} -eq 0 ]] || pacman -Dq --asexplicit "${keep[@]}"
+    pacman -Rs --noconfirm "$@" || code=$?
+    [[ ${#keep[@]} -eq 0 ]] || pacman -Dq --asdeps "${keep[@]}"
+    return "${code}"
+}
+
+forget_deps() {
+    # Gone, or nothing of this app is left that needed them
+    local line
+    while IFS= read -r line; do
+        if ! installed "${line#dep:}" || ! grep -q '^pkg:' "${STATE_FILE}"; then state_del "${line}"; fi
+    done < <(grep '^dep:' "${STATE_FILE}" 2>/dev/null || true)
 }
 
 remove_added() {
-    # Only what this app installed. -Rs, not -Rns: changed settings stay as .pacsave
+    # Only what this app installed
     local pkg left=() kept progress
     for pkg in "$@"; do
         state_has "pkg:${pkg}" || continue
         if installed "${pkg}"; then left+=("${pkg}"); else state_del "pkg:${pkg}"; fi
     done
     [[ ${#left[@]} -gt 0 ]] || { log_info "No packages to remove"; return 0; }
-    if pacman -Rs --noconfirm "${left[@]}"; then
+    if remove_pkgs "${left[@]}"; then
         for pkg in "${left[@]}"; do state_del "pkg:${pkg}"; done
+        forget_deps
         return 0
     fi
     # Something else still needs one of them: remove what can go, pass after pass
     while :; do
         kept=() progress=0
         for pkg in "${left[@]}"; do
-            if ! installed "${pkg}" || pacman -Rs --noconfirm "${pkg}" >/dev/null 2>&1; then
+            if ! installed "${pkg}" || remove_pkgs "${pkg}" >/dev/null 2>&1; then
                 state_del "pkg:${pkg}"; progress=1
             else
                 kept+=("${pkg}")
@@ -132,6 +158,7 @@ remove_added() {
         [[ ${progress} -eq 1 && ${#left[@]} -gt 0 ]] || break
     done
     for pkg in "${left[@]}"; do log_warn "Kept ${pkg}: something else still needs it"; done
+    forget_deps
 }
 
 group_add() {

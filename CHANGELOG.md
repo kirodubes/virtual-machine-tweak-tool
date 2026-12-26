@@ -20,3 +20,28 @@
   while the page already said "Ready to use".
 - **Technical Details:** `tests/panel_check.py` now also checks that a page refreshes itself after Set up.
 - **Files Modified:** `vmt_pages.py`, `tests/panel_check.py`, `CHANGELOG.md`
+
+### The page no longer lags behind on a busy computer
+
+- **What Changed:** after a step, or after closing the password window, the page could keep showing "Waiting for your password" for seconds. It now
+  follows at once. Long lines in Details wrap instead of running out of sight.
+- **Technical Details:** found on picard. `GLib.idle_add` runs after drawing, and the turning spinner draws all the time: with every processor thread busy
+  a message waited up to 6.4 s. `vmt_cards.to_window` sends them with normal priority: 0.00 s in the same test.
+- **Files Modified:** `vmt_cards.py`, `vmt_pages.py`, `CHANGELOG.md`
+
+### Not QEMU and VirtualBox at the same time
+
+- **What Changed:** with both installed, both pages say to run machines in one of them at a time. Details shows the steps as normal text.
+- **Technical Details:** on picard (kernel 7.4) a QEMU machine stopped with "KVM: entry failed, hardware error" while a VirtualBox machine started, once
+  in eleven tries.
+- **Tested on picard (Kiro XFCE, French):** both set up through the window and the password prompt, on linux-cachyos and linux-lts. Start-up: window after
+  0.3 s (0.6 s cold), checks after 0.4 s.
+- **Files Modified:** `vmt_pages.py`, `vmt_cards.py`, `po/`, `CHANGELOG.md`
+
+### Remove no longer takes older dependencies along
+
+- **What Changed:** Remove could also take away a package that was there before the app, when it was marked as a dependency nobody needs: on Kiro that
+  was `dkms`. The app now records which dependencies came along with Set up and removes only those.
+- **Technical Details:** `vmt-helper` writes `dep:` lines in the state file; before `pacman -Rs` it marks older ones as explicitly installed, and back after it.
+- **Tested on picard:** both set up and removed: every package, its install reason and the groups as before.
+- **Files Modified:** `vmt-helper`, `tests/test_vmt.py`, `CHANGELOG.md`

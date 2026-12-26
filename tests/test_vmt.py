@@ -124,8 +124,17 @@ class HelperTests(unittest.TestCase):
         self.assertEqual((code, state), (0, "socket\n"))
 
     def test_install_records_only_new_packages(self):
-        stub = 'pacman() { [[ "$1" == -Qq ]] && printf "old\\n"; return 0; }\ninstall_pkgs old new'
-        self.assertEqual(_helper(stub)[2], "pkg:new\n")
+        stub = ('pacman() { if [[ "$1" == -Syu ]]; then touch "$STATE_DIR/done"; elif [[ -e "$STATE_DIR/done" ]]; '
+                'then printf "lib\\nnew\\nold\\n"; else echo old; fi; }\ninstall_pkgs old new')
+        self.assertEqual(_helper(stub)[2], "pkg:new\ndep:lib\n")
+
+    def test_remove_protects_older_dependencies(self):
+        stub = ('pacman() { case "$1" in -Rsp) printf "virtualbox\\nlib\\ndkms\\n";; -Qq) [[ "$2" != lib ]];; '
+                '*) echo "RUN $*";; esac; }\nremove_added virtualbox')
+        code, out, state = _helper(stub, state="pkg:virtualbox\ndep:lib\n")
+        self.assertEqual((code, state), (0, ""))
+        runs = [line for line in out.splitlines() if line.startswith("RUN")]
+        self.assertEqual(runs, ["RUN -Dq --asexplicit dkms", "RUN -Rs --noconfirm virtualbox", "RUN -Dq --asdeps dkms"])
 
     def test_remove_touches_only_recorded_packages(self):
         stub = 'pacman() { [[ "$1" == -Rs ]] && echo "RS $*"; return 0; }\nremove_added libvirt dnsmasq'
