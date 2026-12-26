@@ -35,7 +35,7 @@ sudo pacman -Syu virtual-machine-tweak-tool
 On another Arch system, add the nemesis_repo first: [its page](https://github.com/erikdubois/nemesis_repo#readme) shows how, signature check included. Then install it the
 same way.
 
-Start it from your menu, or run `virtual-machine-tweak-tool`.
+Start it from your menu, with **Super + Ctrl + Shift + V** on a Kiro desktop, or run `virtual-machine-tweak-tool`.
 
 ## License
 
