@@ -30,6 +30,8 @@ def _pages():
          "virtualbox oracle vbox virtual machine dkms kernel modules headers", vmt_pages.virtualbox_page),
         ("status", _("Status"), _("What this computer has, and where things are."),
          "status version kernel processor bios logs folders", vmt_pages.StatusPage),
+        ("isos", _("ISOs"), _("Your ISO files in one list. Pick one, and it starts in a new virtual machine."),
+         "iso isos install create new machine kiro kirotux kib builder folder start premium", premium("isos")),
         ("maintenance", _("Maintenance"), _("All your virtual machines in one list. Remove some, or all of them, in one go."),
          "maintenance remove delete clean all machines virtualbox qemu disk space premium", premium("maintenance")),
         ("leftovers", _("Leftovers"), _("Disk files that no virtual machine uses any more. They only take up space."),

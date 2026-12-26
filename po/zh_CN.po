@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 18:19+0100\n"
+"POT-Creation-Date: 2026-12-26 18:48+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -583,33 +583,53 @@ msgstr "在Ko-fi获取Premium"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
 msgid ""
+"All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
+"made with Kiro ISO Builder, and any other."
+msgstr ""
+"所有 ISO 文件都集中在一个列表中：Kiro、你的 KiroTux 版本、用 Kiro ISO "
+"Builder 制作的文件，以及其他 ISO 文件。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+msgid ""
+"Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
+"with good settings filled in."
+msgstr ""
+"选一个，它就会在新的虚拟机中启动，使用 QEMU 或 VirtualBox，并自动填好合适的设"
+"置。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid "It knows what each Kiro and KiroTux edition needs."
+msgstr "它了解每个 Kiro 和 KiroTux 版本需要什么。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
 msgstr ""
 "在一个列表中查看 QEMU 和 VirtualBox 的所有虚拟机，以及它们占用的磁盘空间。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
 msgstr "一次性删除勾选的虚拟机，或全部删除。仍在运行的虚拟机会先关闭。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr "ISO 文件会保留；其他虚拟机仍需要的磁盘也会保留。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
 msgstr "查找不再被任何虚拟机使用的磁盘文件，并显示它们的文件夹、日期和大小。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid "Remove the ones you tick, or all of them, in one go."
 msgstr "一次性删除勾选的虚拟机，或全部删除。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
 msgid "Takes storage folders that are gone off the list of virt-manager."
 msgstr "将已不存在的存储文件夹从 virt-manager 列表中移除。"
 
@@ -630,25 +650,34 @@ msgid "What this computer has, and where things are."
 msgstr "查看这台电脑的配置和文件位置。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid "ISOs"
+msgstr "ISO 文件"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid ""
+"Your ISO files in one list. Pick one, and it starts in a new virtual machine."
+msgstr "所有 ISO 文件都在这里。选一个，就会在新的虚拟机中启动。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
 msgid ""
 "All your virtual machines in one list. Remove some, or all of them, in one "
 "go."
 msgstr "在一个列表中查看所有虚拟机。可一次删除部分或全部。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
 msgid "Maintenance"
 msgstr "维护"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid ""
 "Disk files that no virtual machine uses any more. They only take up space."
 msgstr "不再被任何虚拟机使用的磁盘文件。它们只是在占用空间。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid "Leftovers"
 msgstr "剩余文件"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:74
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:76
 msgid "Search"
 msgstr "搜索"
 

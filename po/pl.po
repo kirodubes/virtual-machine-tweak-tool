@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 18:19+0100\n"
+"POT-Creation-Date: 2026-12-26 18:48+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -617,27 +617,47 @@ msgstr "Zdobądź Premium na Ko-fi"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
 msgid ""
+"All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
+"made with Kiro ISO Builder, and any other."
+msgstr ""
+"Wszystkie pliki ISO w jednym miejscu: Kiro, Twoje wydania KiroTux, te "
+"utworzone za pomocą Kiro ISO Builder i wszystkie pozostałe."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+msgid ""
+"Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
+"with good settings filled in."
+msgstr ""
+"Wybierz jedno, a uruchomi się w nowej maszynie wirtualnej w QEMU lub "
+"VirtualBox, z dobranymi ustawieniami."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid "It knows what each Kiro and KiroTux edition needs."
+msgstr "Wie, czego potrzebuje każde wydanie Kiro i KiroTux."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
 msgstr ""
 "Wszystkie maszyny wirtualne QEMU i VirtualBox na jednej liście, wraz z "
 "miejscem zajmowanym na dysku."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
 msgstr ""
 "Usuń zaznaczone albo wszystkie naraz. Działającą maszynę najpierw wyłączono."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Pliki ISO pozostają, podobnie jak dysk, którego nadal potrzebuje inna "
 "maszyna."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -645,11 +665,11 @@ msgstr ""
 "Znajduje pliki dysków, których nie używa już żadna maszyna wirtualna, i "
 "pokazuje ich foldery, daty oraz rozmiary."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid "Remove the ones you tick, or all of them, in one go."
 msgstr "Usuń zaznaczone albo wszystkie naraz."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
 msgid "Takes storage folders that are gone off the list of virt-manager."
 msgstr ""
 "Usuwa z listy virt-manager foldery pamięci masowej, które już nie istnieją."
@@ -671,6 +691,17 @@ msgid "What this computer has, and where things are."
 msgstr "Dostępne elementy i ich lokalizacja."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid "ISOs"
+msgstr "Pliki ISO"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid ""
+"Your ISO files in one list. Pick one, and it starts in a new virtual machine."
+msgstr ""
+"Wszystkie pliki ISO w jednym miejscu. Wybierz jeden, a uruchomi się w nowej "
+"maszynie wirtualnej."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
 msgid ""
 "All your virtual machines in one list. Remove some, or all of them, in one "
 "go."
@@ -678,22 +709,22 @@ msgstr ""
 "Wszystkie maszyny wirtualne na jednej liście. Usuń kilka albo wszystkie "
 "naraz."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
 msgid "Maintenance"
 msgstr "Konserwacja"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid ""
 "Disk files that no virtual machine uses any more. They only take up space."
 msgstr ""
 "Pliki dysków, których nie używa już żadna maszyna wirtualna. Zajmują tylko "
 "miejsce."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid "Leftovers"
 msgstr "Pozostałości"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:74
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:76
 msgid "Search"
 msgstr "Szukaj"
 

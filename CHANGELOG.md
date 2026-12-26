@@ -69,3 +69,8 @@
 
 - **What Changed:** the pictures show the new menu order of Premium: Maintenance and Leftovers come after VirtualBox.
 - **Files Modified:** `previews/premium/*`, `CHANGELOG.md`
+
+### The new Premium page ISOs
+
+- **What Changed:** one more greyed page: ISOs of Virtual Machine Tweak Tool Premium, with its picture. All pictures show Premium's new menu.
+- **Files Modified:** `vmt_premium.py`, `vmt_shell.py`, `previews/premium/*`, `po/`, `usr/share/locale/`, `CHANGELOG.md`

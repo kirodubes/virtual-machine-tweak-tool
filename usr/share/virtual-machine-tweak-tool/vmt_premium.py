@@ -151,6 +151,11 @@ class PremiumFeaturePage(Gtk.Box):
 def feature_points():
     """What each Premium page adds, in plain words."""
     return {
+        "isos": [
+            _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
+            _("Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, with good settings filled in."),
+            _("It knows what each Kiro and KiroTux edition needs."),
+        ],
         "maintenance": [
             _("Every virtual machine of QEMU and VirtualBox in one list, with the space it takes on your disk."),
             _("Remove the ones you tick, or all of them, in one go. A machine that still runs is switched off first."),
