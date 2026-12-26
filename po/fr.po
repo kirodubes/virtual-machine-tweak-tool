@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 17:16+0100\n"
+"POT-Creation-Date: 2026-12-26 18:19+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -585,24 +585,123 @@ msgstr "Retirer : {pkgs}"
 msgid "Turn off the virtual machine service and its network"
 msgstr "Désactiver le service des machines virtuelles et son réseau"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:20
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:41
+msgid "Premium"
+msgstr "Premium"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:46
+#, python-brace-format
+msgid "A picture of {app}. Click to get it on Ko-fi."
+msgstr "Une image de {app}. Cliquez pour l'obtenir sur Ko-fi."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:64
+msgid "Previous picture"
+msgstr "Image précédente"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:75
+msgid "Next picture"
+msgstr "Image suivante"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:121
+#, python-brace-format
+msgid "This page in {app}:"
+msgstr "Cette page dans {app} :"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:138
+#, python-brace-format
+msgid "This page works in {app}."
+msgstr "Cette page fonctionne dans {app}."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:139
+msgid "This free tool only shows what it adds."
+msgstr "Cet outil gratuit montre seulement ce qu'il ajoute."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:141
+msgid "Get Premium on Ko-fi"
+msgstr "Obtenir Premium sur Ko-fi"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
+msgid ""
+"Every virtual machine of QEMU and VirtualBox in one list, with the space it "
+"takes on your disk."
+msgstr ""
+"Toutes les machines virtuelles QEMU et VirtualBox réunies dans une seule "
+"liste, avec l’espace qu’elles occupent sur votre disque."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+msgid ""
+"Remove the ones you tick, or all of them, in one go. A machine that still "
+"runs is switched off first."
+msgstr ""
+"Supprimez celles que vous cochez, ou toutes à la fois. Toute machine encore "
+"en cours d’exécution est d’abord arrêtée."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid ""
+"Your ISO files stay, and so does a disk that another machine still needs."
+msgstr ""
+"Vos fichiers ISO sont conservés, tout comme les disques encore utilisés par "
+"une autre machine."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+msgid ""
+"Finds the disk files that no virtual machine uses any more, with their "
+"folder, date and size."
+msgstr ""
+"Repère les fichiers disque qui ne sont plus utilisés par aucune machine "
+"virtuelle, ainsi que leur dossier, leur date et leur taille."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+msgid "Remove the ones you tick, or all of them, in one go."
+msgstr "Supprimez celles que vous cochez, ou toutes à la fois."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+msgid "Takes storage folders that are gone off the list of virt-manager."
+msgstr ""
+"Retire de la liste de virt-manager les dossiers de stockage qui n’existent "
+"plus."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:27
 msgid "Fast virtual machines with the virtualization built into Linux."
 msgstr ""
 "Des machines virtuelles rapides grâce à la virtualisation intégrée à Linux."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:22
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:29
 msgid "Virtual machines with Oracle VirtualBox, the same as on Windows."
 msgstr "Des machines virtuelles avec Oracle VirtualBox, comme sur Windows."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
 msgid "Status"
 msgstr "État"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
 msgid "What this computer has, and where things are."
 msgstr "Les éléments disponibles sur cet ordinateur et leur emplacement."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:63
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid ""
+"All your virtual machines in one list. Remove some, or all of them, in one "
+"go."
+msgstr ""
+"Toutes vos machines virtuelles dans une seule liste. Supprimez-en quelques-"
+"unes ou toutes en une fois."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid "Maintenance"
+msgstr "Maintenance"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid ""
+"Disk files that no virtual machine uses any more. They only take up space."
+msgstr ""
+"Fichiers de disque qui ne sont plus utilisés par aucune machine virtuelle. "
+"Ils ne font qu’occuper de l’espace."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Leftovers"
+msgstr "Fichiers inutilisés"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:74
 msgid "Search"
 msgstr "Rechercher"
 

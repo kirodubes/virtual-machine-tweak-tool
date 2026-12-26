@@ -7,8 +7,11 @@ Virtual Machine Tweak Tool (VMT) is a free GTK4 Python app that sets up QEMU + v
 
 ## Rules that hold
 
-- **Free = setup.** Creating, resetting and deleting virtual machines belongs to a later, separate premium app. Never put premium code in this public repo, and no Premium pages here before that app exists.
+- **Free = setup.** Creating, resetting and deleting virtual machines belongs to the separate, private Virtual Machine Tweak Tool Premium. Never put premium code in this public repo.
 - **Hands over to Premium** (same as gaming-tweak-tool): with Premium installed, `usr/bin/virtual-machine-tweak-tool`, and so the menu entry, starts Premium; `--free` opens this app anyway. Both packages install side by side, no conflict.
+- **Every Premium page is here greyed out** (`vmt_premium.py`), after the working pages: what it does, its picture (`previews/premium/<page id>.png`, 640 wide, made by
+  Premium's `tests/premium-shots.sh` with invented machines) and the button to https://ko-fi.com/s/1ce68b65a9. A new Premium page: add it here and redo
+  all pictures in the same round (Erik, 2026-12-26). Words and pictures only.
 - **Must work on plain Arch.** firewalld, nemesis_repo and Kiro packages are detected, never required.
 - **Root only through `vmt-helper`:** four commands without arguments, package lists inside the helper. One button = one command = one password prompt. A new step prints `vmt-step: <key>` and gets its text in `vmt_plans.STEP_TEXTS`.
 - **Remove undoes only what the state file says this app added**, never touches virtual machines or their disks, and refuses while one is running.

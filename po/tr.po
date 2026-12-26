@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 17:16+0100\n"
+"POT-Creation-Date: 2026-12-26 18:19+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -569,23 +569,121 @@ msgstr "Kaldır: {pkgs}"
 msgid "Turn off the virtual machine service and its network"
 msgstr "Sanal makine hizmetini ve ağını kapat"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:20
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:41
+msgid "Premium"
+msgstr "Premium"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:46
+#, python-brace-format
+msgid "A picture of {app}. Click to get it on Ko-fi."
+msgstr "{app} uygulamasından bir görüntü. Ko-fi'den almak için tıklayın."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:64
+msgid "Previous picture"
+msgstr "Önceki resim"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:75
+msgid "Next picture"
+msgstr "Sonraki resim"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:121
+#, python-brace-format
+msgid "This page in {app}:"
+msgstr "{app} içinde bu sayfa:"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:138
+#, python-brace-format
+msgid "This page works in {app}."
+msgstr "Bu sayfa {app} içinde çalışır."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:139
+msgid "This free tool only shows what it adds."
+msgstr "Bu ücretsiz araç yalnızca neler eklediğini gösterir."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:141
+msgid "Get Premium on Ko-fi"
+msgstr "Premium'u Ko-fi'den alın"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
+msgid ""
+"Every virtual machine of QEMU and VirtualBox in one list, with the space it "
+"takes on your disk."
+msgstr ""
+"QEMU ve VirtualBox sanal makinelerinin tümünü ve diskinizde kapladıkları "
+"alanı tek listede görün."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+msgid ""
+"Remove the ones you tick, or all of them, in one go. A machine that still "
+"runs is switched off first."
+msgstr ""
+"İşaretlediklerinizi ya da tümünü tek seferde kaldırın. Hâlâ çalışan bir "
+"makine önce kapatılır."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid ""
+"Your ISO files stay, and so does a disk that another machine still needs."
+msgstr ""
+"ISO dosyalarınız olduğu gibi kalır; başka bir makinenin hâlâ ihtiyaç duyduğu "
+"disk de silinmez."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+msgid ""
+"Finds the disk files that no virtual machine uses any more, with their "
+"folder, date and size."
+msgstr ""
+"Artık hiçbir sanal makinenin kullanmadığı disk dosyalarını klasörleri, "
+"tarihleri ve boyutlarıyla bulur."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+msgid "Remove the ones you tick, or all of them, in one go."
+msgstr "İşaretlediklerinizi ya da tümünü tek seferde kaldırın."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+msgid "Takes storage folders that are gone off the list of virt-manager."
+msgstr ""
+"Artık mevcut olmayan depolama klasörlerini virt-manager listesinden kaldırır."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:27
 msgid "Fast virtual machines with the virtualization built into Linux."
 msgstr "Linux'ta yerleşik sanallaştırmayla hızlı sanal makineler."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:22
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:29
 msgid "Virtual machines with Oracle VirtualBox, the same as on Windows."
 msgstr "Windows'takiyle aynı Oracle VirtualBox ile sanal makineler."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
 msgid "Status"
 msgstr "Durum"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
 msgid "What this computer has, and where things are."
 msgstr "Bu bilgisayarda neler var ve dosyalar nerede."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:63
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid ""
+"All your virtual machines in one list. Remove some, or all of them, in one "
+"go."
+msgstr ""
+"Tüm sanal makineleriniz tek listede. Bazılarını ya da hepsini tek seferde "
+"kaldırın."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid "Maintenance"
+msgstr "Bakım"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid ""
+"Disk files that no virtual machine uses any more. They only take up space."
+msgstr ""
+"Artık hiçbir sanal makinenin kullanmadığı disk dosyaları. Yalnızca yer "
+"kaplıyorlar."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Leftovers"
+msgstr "Artakalanlar"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:74
 msgid "Search"
 msgstr "Ara"
 

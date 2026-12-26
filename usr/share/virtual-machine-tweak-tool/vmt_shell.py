@@ -7,6 +7,7 @@ from gi.repository import Gtk
 
 import vmt_header
 import vmt_pages
+import vmt_premium
 from vmt_i18n import _
 
 SIDEBAR_WIDTH = 190
@@ -16,6 +17,12 @@ START_PAGE = None
 
 def _pages():
     """(id, title, subtitle, English search words, content) in sidebar order."""
+    points = vmt_premium.feature_points()
+
+    def premium(page_id):
+        return lambda: vmt_premium.PremiumFeaturePage(page_id, points[page_id])
+
+    # the working pages first, then what Premium adds, in Premium's own order
     return [
         ("qemu", "QEMU + virt-manager", _("Fast virtual machines with the virtualization built into Linux."),
          "qemu kvm libvirt virt-manager virtual machine network", vmt_pages.qemu_page),
@@ -23,6 +30,10 @@ def _pages():
          "virtualbox oracle vbox virtual machine dkms kernel modules headers", vmt_pages.virtualbox_page),
         ("status", _("Status"), _("What this computer has, and where things are."),
          "status version kernel processor bios logs folders", vmt_pages.StatusPage),
+        ("maintenance", _("Maintenance"), _("All your virtual machines in one list. Remove some, or all of them, in one go."),
+         "maintenance remove delete clean all machines virtualbox qemu disk space premium", premium("maintenance")),
+        ("leftovers", _("Leftovers"), _("Disk files that no virtual machine uses any more. They only take up space."),
+         "leftovers orphans unused disk files space clean vdi qcow2 storage pools folders premium", premium("leftovers")),
     ]
 
 

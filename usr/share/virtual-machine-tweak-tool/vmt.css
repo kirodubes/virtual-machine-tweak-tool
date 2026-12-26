@@ -27,3 +27,6 @@ label.info-label {
 .vmt-info { opacity: 0.45; }
 .vmt-info:hover, .vmt-info:focus-within { opacity: 1; }
 .vmt-info > button { padding: 0 3px; min-height: 0; min-width: 0; }
+.premium-badge { background-color: #e0567a; color: #ffffff; font-weight: bold; padding: 2px 10px; border-radius: 10px; }
+.vmt-slider-dot { color: alpha(currentColor, 0.35); min-width: 0; padding: 0 2px; }
+.vmt-slider-dot-on { color: #e0567a; }

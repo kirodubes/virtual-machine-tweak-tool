@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 17:16+0100\n"
+"POT-Creation-Date: 2026-12-26 18:19+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -572,24 +572,120 @@ msgstr "削除：{pkgs}"
 msgid "Turn off the virtual machine service and its network"
 msgstr "仮想マシンサービスとネットワークを無効にする"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:20
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:41
+msgid "Premium"
+msgstr "Premium"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:46
+#, python-brace-format
+msgid "A picture of {app}. Click to get it on Ko-fi."
+msgstr "{app} の画面です。クリックすると Ko-fi で入手できます。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:64
+msgid "Previous picture"
+msgstr "前の画像"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:75
+msgid "Next picture"
+msgstr "次の画像"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:121
+#, python-brace-format
+msgid "This page in {app}:"
+msgstr "{app} でのこのページ:"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:138
+#, python-brace-format
+msgid "This page works in {app}."
+msgstr "このページは {app} で使えます。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:139
+msgid "This free tool only shows what it adds."
+msgstr "この無料ツールでは、追加される機能を紹介するだけです。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:141
+msgid "Get Premium on Ko-fi"
+msgstr "Ko-fiでPremiumを入手"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
+msgid ""
+"Every virtual machine of QEMU and VirtualBox in one list, with the space it "
+"takes on your disk."
+msgstr ""
+"QEMUとVirtualBoxのすべての仮想マシンを、ディスク使用量とともに一覧表示しま"
+"す。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+msgid ""
+"Remove the ones you tick, or all of them, in one go. A machine that still "
+"runs is switched off first."
+msgstr ""
+"チェックしたもの、またはすべてをまとめて削除します。稼働中の仮想マシンは、先"
+"に電源を切ります。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid ""
+"Your ISO files stay, and so does a disk that another machine still needs."
+msgstr ""
+"ISOファイルは残ります。また、別の仮想マシンが引き続き必要としているディスクも"
+"残ります。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+msgid ""
+"Finds the disk files that no virtual machine uses any more, with their "
+"folder, date and size."
+msgstr ""
+"どの仮想マシンも使用していないディスクファイルを、保存先フォルダー、日付、サ"
+"イズとともに見つけます。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+msgid "Remove the ones you tick, or all of them, in one go."
+msgstr "チェックしたもの、またはすべてをまとめて削除します。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+msgid "Takes storage folders that are gone off the list of virt-manager."
+msgstr "存在しないストレージフォルダーをvirt-managerの一覧から削除します。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:27
 msgid "Fast virtual machines with the virtualization built into Linux."
 msgstr ""
 "Linuxに組み込まれた仮想化機能を使って、高速な仮想マシンを実行できます。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:22
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:29
 msgid "Virtual machines with Oracle VirtualBox, the same as on Windows."
 msgstr "Windowsと同じOracle VirtualBoxで仮想マシンを実行できます。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
 msgid "Status"
 msgstr "ステータス"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:24
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
 msgid "What this computer has, and where things are."
 msgstr "このコンピューターの環境と、それぞれの保存場所を確認できます。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:63
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid ""
+"All your virtual machines in one list. Remove some, or all of them, in one "
+"go."
+msgstr ""
+"仮想マシンをすべて一覧で確認できます。一部またはすべてをまとめて削除できま"
+"す。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
+msgid "Maintenance"
+msgstr "メンテナンス"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid ""
+"Disk files that no virtual machine uses any more. They only take up space."
+msgstr ""
+"どの仮想マシンも使っていないディスクファイルです。容量を使っているだけです。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Leftovers"
+msgstr "不要ファイル"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:74
 msgid "Search"
 msgstr "検索"
 

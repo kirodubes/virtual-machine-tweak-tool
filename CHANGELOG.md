@@ -57,3 +57,10 @@
 - **What Changed:** with Virtual Machine Tweak Tool Premium installed, the command and the menu entry open Premium; `--free` opens this app.
 - **Technical Details:** the same way as gaming-tweak-tool. `vmt_status.active_groups` is public now, Premium uses it.
 - **Files Modified:** `usr/bin/virtual-machine-tweak-tool`, `vmt_status.py`, `CLAUDE.md`, `CHANGELOG.md`
+
+### Shows what Premium adds
+
+- **What Changed:** two new pages below the working ones, greyed out: Maintenance and Leftovers of Virtual Machine Tweak Tool Premium, with what they do, pictures
+  and a button to Ko-fi.
+- **Technical Details:** `vmt_premium.py`, words and pictures only; the pictures show invented machines. Same way as gaming-tweak-tool.
+- **Files Modified:** `vmt_premium.py` (new), `vmt_shell.py`, `vmt.css`, `previews/premium/*` (new), `po/`, `usr/share/locale/`, `CLAUDE.md`, `CHANGELOG.md`
