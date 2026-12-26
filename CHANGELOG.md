@@ -13,3 +13,10 @@
 - **Tested:** on a fresh plain Arch install in a virtual machine, with and without firewalld and with two kernels: set up twice, restart, wrong password,
   Remove refused while a machine runs, Remove (all packages, groups and services back as before, the machine and its disk kept), set up again.
 - **Files Modified:** everything (new)
+
+### User rights show OK right after Set up
+
+- **What Changed:** after Set up, "Your user's rights" shows a check mark, with the note to log out and in again. It showed "!" until the next login,
+  while the page already said "Ready to use".
+- **Technical Details:** `tests/panel_check.py` now also checks that a page refreshes itself after Set up.
+- **Files Modified:** `vmt_pages.py`, `tests/panel_check.py`, `CHANGELOG.md`

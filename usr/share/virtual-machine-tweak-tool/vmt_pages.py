@@ -39,7 +39,8 @@ def _group_row(status, group):
     if group not in status.groups_saved:
         return title, False, _("Your user is not in the group {group} yet").format(group=group), vmt_explain.GROUP
     if group not in status.groups_active:
-        return title, False, _("Set. Log out and in again to use them."), vmt_explain.GROUP
+        # Nothing left to set up: "!" here contradicted "Ready to use" above it
+        return title, True, _("Set. Log out and in again to use them."), vmt_explain.GROUP
     return title, True, _("Your user is in the group {group}").format(group=group), vmt_explain.GROUP
 
 
