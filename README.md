@@ -26,12 +26,32 @@ The app runs as your normal user. It asks for your password only when it changes
 
 ## Install
 
-On Kiro:
+On Kiro and KiroTux:
 
 ```
-sudo pacman -S virtual-machine-tweak-tool
+sudo pacman -Syu virtual-machine-tweak-tool
 ```
+
+On another Arch system, add the nemesis_repo first: [its page](https://github.com/erikdubois/nemesis_repo#readme) shows how, signature check included. Then install it the
+same way.
+
+Start it from your menu, or run `virtual-machine-tweak-tool`.
 
 ## License
 
 GPL-3.0, see [LICENSE](LICENSE).
+
+<!-- KIRO-FUNDING-FOOTER:START — managed by Kiro-HQ/cascade-readme-footer.sh -->
+## Help fund Kiro
+
+Everything I build here stays free and open — always. If Kiro or any of these
+tools have ever saved you time or taught you something, a small monthly
+contribution helps keep the work going. Donations target break-even, nothing
+more — the core always stays free for everyone.
+
+- GitHub Sponsors: https://github.com/sponsors/erikdubois
+- Patreon: https://www.patreon.com/c/kiroproject
+- YouTube memberships: https://www.youtube.com/@ErikDubois/join
+- Ko-fi: https://ko-fi.com/erikdubois
+- PayPal: https://www.paypal.me/erikdubois
+<!-- KIRO-FUNDING-FOOTER:END -->
