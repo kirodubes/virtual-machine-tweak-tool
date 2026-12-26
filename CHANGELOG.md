@@ -75,6 +75,11 @@
 - **What Changed:** one more greyed page: ISOs of Virtual Machine Tweak Tool Premium, with its picture. All pictures show Premium's new menu.
 - **Files Modified:** `vmt_premium.py`, `vmt_shell.py`, `previews/premium/*`, `po/`, `usr/share/locale/`, `CHANGELOG.md`
 
+### Premium page Profiles, greyed
+
+- **What Changed:** the menu shows the new Premium page Profiles (a machine that installs itself), with its picture; the pictures renewed for the new menu.
+- **Files Modified:** `vmt_shell.py`, `vmt_premium.py`, `previews/premium/`, `po/`
+
 ### VirtualBox: no tips over the machine
 
 - **What Changed:** once VirtualBox is ready, its tips (mouse integration, keyboard capture, full screen) are switched off, one time only. Questions before something is lost and

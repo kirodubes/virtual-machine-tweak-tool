@@ -32,6 +32,8 @@ def _pages():
          "status version kernel processor bios logs folders", vmt_pages.StatusPage),
         ("isos", _("ISOs"), _("Your ISO files in one list. Pick one, and it starts in a new virtual machine."),
          "iso isos install create new machine kiro kirotux kib builder folder start premium", premium("isos")),
+        ("profiles", _("Profiles"), _("Sets of choices for a machine that installs itself."),
+         "profiles automatic installation unattended btrfs ext4 xfs user keyboard language autologin premium", premium("profiles")),
         ("machines", _("Machines"), _("Start your virtual machines, open them, shut them down or reset them."),
          "machines start stop run open shut down turn off reset reboot restart resume pause console premium", premium("machines")),
         ("maintenance", _("Maintenance"), _("All your virtual machines in one list. Remove some, or all of them, in one go."),

@@ -157,6 +157,11 @@ def feature_points():
             _("Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, with pause and resume, and checks that the file is complete and undamaged."),
             _("It knows what each Kiro and KiroTux edition needs."),
         ],
+        "profiles": [
+            _("Let a machine install itself: pick a profile, type a password, and it is ready when you come back."),
+            _("Works with Kiro, KiroTux, Arch Linux and Linux Mint, in QEMU and in VirtualBox."),
+            _("Copy a profile to make your own: file system, user, language, keyboard and more."),
+        ],
         "machines": [
             _("Start, open, shut down, reset or resume a virtual machine, with a tab for QEMU and one for VirtualBox."),
             _("Warns you before a start when there is too little free memory, or when a machine of the other program is running."),

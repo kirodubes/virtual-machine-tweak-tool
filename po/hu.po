@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 21:14+0100\n"
+"POT-Creation-Date: 2026-12-26 21:58+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -645,13 +645,37 @@ msgstr "Ismeri az egyes Kiro- és KiroTux-kiadások igényeit."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
+"Let a machine install itself: pick a profile, type a password, and it is "
+"ready when you come back."
+msgstr ""
+"Hagyd, hogy a gép telepítse magát: válassz egy profilt, adj meg egy jelszót, "
+"és mire visszatérsz, már készen is lesz."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+msgid ""
+"Works with Kiro, KiroTux, Arch Linux and Linux Mint, in QEMU and in "
+"VirtualBox."
+msgstr ""
+"Működik a Kiro, a KiroTux, az Arch Linux és a Linux Mint rendszerrel, QEMU-"
+"ban és VirtualBoxban."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+msgid ""
+"Copy a profile to make your own: file system, user, language, keyboard and "
+"more."
+msgstr ""
+"Másolj le egy profilt, és alakítsd a saját igényeidre: fájlrendszer, "
+"felhasználó, nyelv, billentyűzet és még sok más."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+msgid ""
 "Start, open, shut down, reset or resume a virtual machine, with a tab for "
 "QEMU and one for VirtualBox."
 msgstr ""
 "Indíts el, nyiss meg, állíts le, indíts újra vagy folytass virtuális "
 "gépeket; külön lap a QEMU-nak és a VirtualBoxnak."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
 msgid ""
 "Warns you before a start when there is too little free memory, or when a "
 "machine of the other program is running."
@@ -659,7 +683,7 @@ msgstr ""
 "Indítás előtt figyelmeztet, ha kevés a szabad memória, vagy ha a másik "
 "program virtuális gépe fut."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid ""
 "Follows what happens elsewhere: a machine you start in virt-manager or "
 "VirtualBox shows up by itself."
@@ -667,7 +691,7 @@ msgstr ""
 "Figyeli, mi történik máshol: a virt-managerben vagy a VirtualBoxban "
 "elindított gépek automatikusan megjelennek."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -675,7 +699,7 @@ msgstr ""
 "A QEMU és a VirtualBox összes virtuális gépe egyetlen listában, a lemezen "
 "elfoglalt hellyel."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -683,7 +707,7 @@ msgstr ""
 "Egyszerre eltávolíthatod a bejelölt gépeket, akár az összeset is. A még futó "
 "gépet előbb leállítja."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid ""
 "Shut down a running machine with one click, or turn it off when it does not "
 "react."
@@ -691,14 +715,14 @@ msgstr ""
 "Egy kattintással leállíthatsz egy futó virtuális gépet, vagy kikapcsolhatod, "
 "ha nem reagál."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Az ISO-fájljaid megmaradnak, ahogy az a lemez is, amelyre egy másik gépnek "
 "még szüksége van."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:177
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -706,11 +730,11 @@ msgstr ""
 "Megkeresi azokat a lemezfájlokat, amelyeket már egyik virtuális gép sem "
 "használ, és megmutatja a mappájukat, a dátumukat és a méretüket."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:178
 msgid "Remove the ones you tick, or all of them, in one go."
 msgstr "Egyszerre eltávolíthatod a bejelölt gépeket, akár az összeset is."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:179
 msgid "Takes storage folders that are gone off the list of virt-manager."
 msgstr "Eltávolítja a virt-manager listájáról a már nem létező tárolómappákat."
 
@@ -743,15 +767,23 @@ msgstr ""
 "gépben."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Profiles"
+msgstr "Profilok"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+msgid "Sets of choices for a machine that installs itself."
+msgstr "Beállítások egy önmagát telepítő géphez."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid "Machines"
 msgstr "Gépek"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
 msgid "Start your virtual machines, open them, shut them down or reset them."
 msgstr ""
 "Indítsd el, nyisd meg, állítsd le vagy indítsd újra a virtuális gépeidet."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
 msgid ""
 "All your virtual machines in one list. Remove some, or all of them, in one "
 "go."
@@ -759,22 +791,22 @@ msgstr ""
 "Az összes virtuális géped egy listában. Távolíts el néhányat vagy akár "
 "mindet egyszerre."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
 msgid "Maintenance"
 msgstr "Karbantartás"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:41
 msgid ""
 "Disk files that no virtual machine uses any more. They only take up space."
 msgstr ""
 "Lemezfájlok, amelyeket már egyetlen virtuális gép sem használ. Csak a helyet "
 "foglalják."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:41
 msgid "Leftovers"
 msgstr "Maradékok"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:78
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:80
 msgid "Search"
 msgstr "Keresés"
 
