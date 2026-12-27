@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.27
+
+### README: 110 systems to try
+
+- **What Changed:** the README starts with what Virtual Machine Tweak Tool Premium gives you, 110 systems to try without touching your own, with the list, the wiki and Ko-fi. The free app follows under its own heading.
+- **Technical Details:** 110 counts the ISO files to choose, 59 the names behind them.
+- **Files Modified:** `README.md`
+
 ## 2026.12.26
 
 ### First version

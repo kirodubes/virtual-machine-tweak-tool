@@ -1,5 +1,14 @@
 # Virtual Machine Tweak Tool
 
+## 110 SYSTEMS TO TRY WITHOUT TOUCHING YOUR OWN
+
+59 names, such as Debian, Fedora, Ubuntu and Linux Mint, many with a choice of desktop.
+That is **Virtual Machine Tweak Tool Premium**: pick a system, it downloads, it is checked, and it runs in a window on your desktop.
+
+**[See the whole list](https://github.com/kirodubes/kiro-discussions/wiki/Linux-ISO-List)** · **[What Premium does](https://github.com/kirodubes/kiro-discussions/wiki/Virtual-Machine-Tweak-Tool)** · **[Get it on Ko-fi](https://ko-fi.com/s/1ce68b65a9)** (minimum donation)
+
+## The free app: this repository
+
 Virtual Machine Tweak Tool sets up virtual machines on Arch Linux: QEMU with virt-manager, or VirtualBox. It checks what is there, tells you in plain words what is missing, and sets it up with one click and one password.
 
 It is built for Kiro and also works on plain Arch Linux. It needs nothing from Kiro's own repositories.
