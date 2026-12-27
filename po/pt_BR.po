@@ -104,12 +104,8 @@ msgid "Always, for virtual machines."
 msgstr "Sempre, para máquinas virtuais."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:9
-msgid ""
-"Virtual machines do not start, or are very slow. You turn it on in the BIOS "
-"settings of your computer."
-msgstr ""
-"As máquinas virtuais não iniciam ou ficam muito lentas. Ative esse recurso "
-"nas configurações da BIOS do computador."
+msgid "Virtual machines do not start, or are very slow. You turn it on in the BIOS or UEFI settings of your computer."
+msgstr "As máquinas virtuais não iniciam ou ficam muito lentas. Ative esse recurso nas configurações da BIOS ou UEFI do computador."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:12
 msgid ""

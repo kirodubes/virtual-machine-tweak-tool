@@ -102,12 +102,8 @@ msgid "Always, for virtual machines."
 msgstr "仮想マシンを使う場合は、常に必要です。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:9
-msgid ""
-"Virtual machines do not start, or are very slow. You turn it on in the BIOS "
-"settings of your computer."
-msgstr ""
-"仮想マシンが起動しない、または非常に遅い場合に必要です。コンピューターのBIOS"
-"設定で有効にしてください。"
+msgid "Virtual machines do not start, or are very slow. You turn it on in the BIOS or UEFI settings of your computer."
+msgstr "仮想マシンが起動しない、または非常に遅い場合に必要です。コンピューターのBIOSまたはUEFIの設定で有効にしてください。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:12
 msgid ""

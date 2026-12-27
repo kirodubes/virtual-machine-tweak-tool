@@ -105,12 +105,8 @@ msgid "Always, for virtual machines."
 msgstr "Mereu, pentru mașinile virtuale."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:9
-msgid ""
-"Virtual machines do not start, or are very slow. You turn it on in the BIOS "
-"settings of your computer."
-msgstr ""
-"Mașinile virtuale nu pornesc sau sunt foarte lente. Activează opțiunea din "
-"setările BIOS ale computerului."
+msgid "Virtual machines do not start, or are very slow. You turn it on in the BIOS or UEFI settings of your computer."
+msgstr "Mașinile virtuale nu pornesc sau sunt foarte lente. Activează opțiunea din setările BIOS sau UEFI ale computerului."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:12
 msgid ""

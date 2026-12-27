@@ -6,7 +6,7 @@ VIRTUALIZATION = (
     N_("A part of your processor that lets it run a second computer inside this one at almost full speed. "
        "Intel calls it VT-x, AMD calls it SVM or AMD-V."),
     N_("Always, for virtual machines."),
-    N_("Virtual machines do not start, or are very slow. You turn it on in the BIOS settings of your computer."),
+    N_("Virtual machines do not start, or are very slow. You turn it on in the BIOS or UEFI settings of your computer."),
 )
 SERVICE = (
     N_("libvirt, the program in the background that starts and stops your virtual machines."),
