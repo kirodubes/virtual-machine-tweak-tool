@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 06:52+0100\n"
+"POT-Creation-Date: 2026-12-27 07:00+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -775,12 +775,12 @@ msgstr ""
 "Indítsd el, nyisd meg, állítsd le vagy távolítsd el a virtuális gépeidet."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
-msgid "New machine"
-msgstr "Új virtuális gép"
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
 msgid "Pick an ISO file, and it starts in a new virtual machine."
 msgstr "Válassz egy ISO-fájlt, és az egy új virtuális gépben indul el."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
+msgid "Virtual machine"
+msgstr "Virtuális gép"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
 msgid "Clean up"

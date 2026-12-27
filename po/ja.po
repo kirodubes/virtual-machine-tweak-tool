@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 06:52+0100\n"
+"POT-Creation-Date: 2026-12-27 07:00+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -767,12 +767,12 @@ msgid "Start your virtual machines, open them, shut them down or remove them."
 msgstr "仮想マシンの起動、表示、シャットダウン、削除ができます。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
-msgid "New machine"
-msgstr "新規仮想マシン"
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
 msgid "Pick an ISO file, and it starts in a new virtual machine."
 msgstr "ISOファイルを選ぶと、新しい仮想マシンで起動します。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
+msgid "Virtual machine"
+msgstr "仮想マシン"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
 msgid "Clean up"

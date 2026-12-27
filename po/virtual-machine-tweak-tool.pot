@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 06:52+0100\n"
+"POT-Creation-Date: 2026-12-27 07:00+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -701,11 +701,11 @@ msgid "Start your virtual machines, open them, shut them down or remove them."
 msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
-msgid "New machine"
+msgid "Pick an ISO file, and it starts in a new virtual machine."
 msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
-msgid "Pick an ISO file, and it starts in a new virtual machine."
+msgid "Virtual machine"
 msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40

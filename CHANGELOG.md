@@ -116,3 +116,8 @@
 
 - **What Changed:** a profile no longer names Arch Linux in Premium; the picture shows it.
 - **Files Modified:** `previews/premium/new-3.png`, `CHANGELOG.md`
+
+### Premium page Virtual machine
+
+- **What Changed:** the greyed page New machine is called Virtual machine, as in Premium; all Premium pictures renewed.
+- **Files Modified:** `vmt_shell.py`, `previews/premium/`, `po/`, `usr/share/locale/`, `CHANGELOG.md`

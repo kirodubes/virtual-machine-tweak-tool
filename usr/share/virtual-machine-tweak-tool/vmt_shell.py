@@ -35,7 +35,7 @@ def _pages():
          {"": "status version kernel processor bios logs folders"}),
         ("machines", _("Machines"), _("Start your virtual machines, open them, shut them down or remove them."), premium("machines"),
          {"": "machines start stop run open shut down turn off reset reboot restart resume pause console remove delete premium"}),
-        ("new", _("New machine"), _("Pick an ISO file, and it starts in a new virtual machine."), premium("new"),
+        ("new", _("Virtual machine"), _("Pick an ISO file, and it starts in a new virtual machine."), premium("new"),
          {"": "iso isos download install create new machine kiro kirotux kib builder folder start profiles automatic installation unattended btrfs premium"}),
         ("clean", _("Clean up"), _("Free disk space: remove machines you no longer need, and files that were left behind."), premium("clean"),
          {"": "maintenance remove delete clean all machines virtualbox qemu disk space leftovers orphans unused files vdi qcow2 premium"}),
