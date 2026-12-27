@@ -11,6 +11,7 @@ from gi.repository import GLib, Gtk
 
 import vmt_cards
 import vmt_explain
+import vmt_header
 import vmt_plans
 import vmt_status
 import vmt_vbox_messages
@@ -33,7 +34,7 @@ def _processor_rows(status):
     else:
         yield (_("Processor virtualization"), False,
                _("Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."),
-               vmt_explain.VIRTUALIZATION)
+               vmt_explain.VIRTUALIZATION, (_("Show how"), lambda: vmt_header._open_url(None, vmt_header.HELP_BIOS)))
 
 
 def _group_row(status, group):

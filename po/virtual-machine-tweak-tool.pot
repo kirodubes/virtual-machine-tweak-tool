@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 15:06+0100\n"
+"POT-Creation-Date: 2026-12-27 15:54+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -47,44 +47,44 @@ msgstr ""
 msgid "Finishing up…"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:111
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:115
 msgid "Details"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:112
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:122
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:116
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:126
 msgid "Hide"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:122
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:126
 msgid "Show"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:140
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:144
 msgid "This runs, in order:"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:141
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:145
 msgid "Waiting for your password…"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:165
 msgid "Done."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:167
 msgid "Cancelled: nothing was changed."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:165
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:169
 msgid "The password was not accepted: nothing was changed."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:171
 msgid "A virtual machine is still running. Shut it down first, then try again."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_cards.py:173
 msgid "Stopped: see the details below."
 msgstr ""
 
@@ -200,29 +200,29 @@ msgstr ""
 msgid "direct one-off"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:65
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:69
 #, python-brace-format
 msgid "System ({language})"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:68
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:72
 msgid "Language"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:73
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:77
 msgid "Restart now"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:80
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:84
 msgid "Saved. The app shows the new language when it starts again."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:95
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:99
 #, python-brace-format
 msgid "Support {product}"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:111
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:115
 #, python-brace-format
 msgid ""
 "Our tools are built by one person, for the community — and kept free. If "
@@ -230,19 +230,27 @@ msgid ""
 "for being here."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:130
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:134
 msgid "Close"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:150
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:154
+msgid "Help"
+msgstr ""
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:155
+msgid "Opens the help pages in your browser"
+msgstr ""
+
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:157
 msgid "♥ Support"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:151
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:158
 msgid "Support Kiro's development"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:154
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:161
 msgid "Quit"
 msgstr ""
 
@@ -263,249 +271,253 @@ msgstr ""
 msgid "What is this?"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:25
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:26
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:60
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:63
 msgid "On"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:27
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:28
 msgid "On, but Linux does not use it yet. Restart the computer."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:28
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:30
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:34
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:29
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:31
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:35
 msgid "Processor virtualization"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:31
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:32
 msgid ""
 "This system is itself a virtual machine, and its host does not pass "
 "virtualization on."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:35
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
 msgid ""
 "Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:40
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
+msgid "Show how"
+msgstr ""
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:41
 msgid "Your user's rights"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:42
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:43
 #, python-brace-format
 msgid "Your user is not in the group {group} yet"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:45
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:46
 msgid "Set. Log out and in again to use them."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:46
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:47
 #, python-brace-format
 msgid "Your user is in the group {group}"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:51
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:76
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:52
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:77
 #, python-brace-format
 msgid "Missing: {pkgs}"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:52
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:53
 msgid "Installed"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
 msgid "Packages"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:64
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:60
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:65
 msgid "Off"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:60
 msgid "Virtual machine service"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:64
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:65
 msgid "Set. It starts by itself when you open virt-manager."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:65
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:66
 msgid "Network for virtual machines"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
 msgid "Not installed"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
 msgid "VirtualBox"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:75
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:76
 msgid "Kernel headers"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:76
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:77
 msgid "Installed for every kernel"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:79
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:80
 msgid "Loaded"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:81
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:82
 msgid "The kernel was updated. Restart the computer."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:83
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:84
 msgid ""
 "Built, but not loaded. Press Set up. If that does not help, Secure Boot may "
 "block them."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:85
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:86
 msgid "Not there for the kernel you use now"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:86
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:87
 msgid "VirtualBox kernel modules"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:98
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:99
 msgid "VirtualBox is ready: you do not need QEMU as well."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:100
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:101
 msgid ""
 "Best choice for most people. But with your NVIDIA card, desktops that need "
 "3D, such as Hyprland, Niri and Wayfire, can stay black."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:101
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:102
 msgid ""
 "Best choice for most people: fast, and it runs every Kiro and KiroTux "
 "desktop."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:107
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:108
 msgid "QEMU is ready: you do not need VirtualBox as well."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:108
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:109
 msgid ""
 "Good if you already use it. Desktops that need 3D, such as Hyprland, Niri "
 "and Wayfire, show no picture here."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:126
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:127
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:30
 msgid "Set up"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:130
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:131
 msgid "Remove"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:132
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:133
 msgid "Check again"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:139
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:140
 msgid ""
 "Run machines in QEMU or in VirtualBox, not in both at the same time: one of "
 "them can suddenly stop."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:142
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:143
 msgid "Set up also updates your whole system first, as Arch Linux requires."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:158
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:159
 msgid "Checking…"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:174
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:175
 msgid "Not ready yet"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:174
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:175
 msgid "Ready to use"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:185
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:186
 msgid ""
 "Remove takes away only what this app added. Your virtual machines and their "
 "disks stay."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:188
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:189
 msgid "This was installed before you used this app, so Remove leaves it alone."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:219
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:220
 msgid "Open virt-manager"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:226
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:227
 msgid "Open VirtualBox"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:231
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:232
 msgid "64-bit, x86_64: for Intel and AMD. ISO files for ARM do not work here."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:232
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:233
 msgid "Processor"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:234
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
 msgid "This computer"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:236
 msgid "A real computer, not a virtual machine"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:236
 msgid "A virtual machine"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:236
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:237
 msgid "Kernel in use"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:237
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:238
 #, python-brace-format
 msgid "{kernel}. It was updated: restart the computer."
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:239
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:240
 msgid "Installed kernels"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:255
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:256
 msgid "Where things are"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:260
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:261
 msgid "Disks of virt-manager"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:261
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:262
 msgid "Logs of virt-manager's machines"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:262
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:263
 msgid "Machines and logs of VirtualBox"
 msgstr ""
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:263
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:264
 msgid "What this app added"
 msgstr ""
 

@@ -67,8 +67,8 @@ def clear(box):
         box.remove(child)
 
 
-def check_row(title, ok, detail, answers=None):
-    """One check: a mark, the name with its i, and what was found."""
+def check_row(title, ok, detail, answers=None, action=None):
+    """One check: a mark, the name with its i, what was found, and a button when there is an action (text, function)."""
     box = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=12)
     box.add_css_class("vmt-row")
     # A text mark, not an icon: "ok" icons are missing from several icon themes
@@ -86,6 +86,10 @@ def check_row(title, ok, detail, answers=None):
     text.append(title_row)
     text.append(muted(detail))
     box.append(text)
+    if action:
+        button = Gtk.Button(label=action[0], valign=Gtk.Align.CENTER)
+        button.connect("clicked", lambda _widget: action[1]())
+        box.append(button)
     return box
 
 

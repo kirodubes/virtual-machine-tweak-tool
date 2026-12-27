@@ -24,6 +24,10 @@ _FUNDING = [
 ]
 
 
+# The pages of this app on the KiroTux wiki
+HELP = "https://github.com/kirodubes/kiro-discussions/wiki/Virtual-Machine-Tweak-Tool"
+HELP_BIOS = "https://github.com/kirodubes/kiro-discussions/wiki/Turn-on-Virtualization"
+
 # Last resort when neither the default handler nor xdg-open opens a URL (same list as ATT's _KNOWN_BROWSERS).
 _BROWSERS = ("firefox", "chromium", "brave", "librewolf", "vivaldi", "opera", "google-chrome-stable", "falkon",
              "qutebrowser", "epiphany", "thorium-browser")
@@ -147,6 +151,9 @@ def build_header(window):
     title = Gtk.Label(label="Virtual Machine Tweak Tool", xalign=0)
     title.set_name("title")
     title.set_hexpand(True)
+    btn_help = Gtk.Button(label=_("Help"))
+    btn_help.set_tooltip_text(_("Opens the help pages in your browser"))
+    btn_help.connect("clicked", lambda _w: _open_url(window, HELP))
     btn_support = Gtk.Button(label=_("♥ Support"))
     btn_support.set_tooltip_text(_("Support Kiro's development"))
     btn_support.add_css_class("support-button")
@@ -154,7 +161,7 @@ def build_header(window):
     btn_quit = Gtk.Button(label=_("Quit"))
     btn_quit.connect("clicked", lambda _w: window.close())
     language_dropdown, language_note, btn_restart = _language_controls()
-    for w in (title, language_dropdown, btn_restart, btn_support, btn_quit):
+    for w in (title, language_dropdown, btn_restart, btn_help, btn_support, btn_quit):
         header.append(w)
     outer.append(header)
     outer.append(language_note)
