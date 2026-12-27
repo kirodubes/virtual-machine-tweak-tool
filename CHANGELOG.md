@@ -105,3 +105,9 @@
 - **Technical Details:** `vmt_tabs.py` builds a tab when it is first opened; the first tab is the program that is installed. NVIDIA-only computers are told that desktops that need 3D can
   stay black in QEMU. `--page` still takes the old names.
 - **Files Modified:** `vmt_tabs.py` (new), `vmt_shell.py`, `vmt_pages.py`, `vmt_status.py`, `vmt_premium.py`, `previews/premium/`, `po/`, `usr/share/locale/`, `CHANGELOG.md`
+
+### Status names the processor; new Premium pictures
+
+- **What Changed:** Status shows the processor, and that ISO files for ARM do not work on it. The greyed Premium pages show Premium's newest pages: choosing a system to download, sorting,
+  the totals.
+- **Files Modified:** `vmt_status.py`, `vmt_pages.py`, `vmt_premium.py`, `previews/premium/`, `po/`, `usr/share/locale/`, `CHANGELOG.md`

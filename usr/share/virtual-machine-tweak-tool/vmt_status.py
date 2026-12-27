@@ -32,6 +32,7 @@ class Kernel:
 class Status:
     """One snapshot of the system."""
 
+    cpu_name: str = ""
     cpu_virtualization: bool = False
     inside_vm: bool = False
     kvm: bool = False
@@ -99,6 +100,12 @@ def cpu_flags(cpuinfo_text):
     """The flags of the first processor in /proc/cpuinfo."""
     m = re.search(r"^flags\s*:\s*(.*)$", cpuinfo_text, re.M)
     return set(m.group(1).split()) if m else set()
+
+
+def cpu_name(cpuinfo_text):
+    """The name of the processor as its maker writes it, or an empty text."""
+    match = re.search(r"^model name\s*:\s*(.+)$", cpuinfo_text, re.M)
+    return " ".join(match.group(1).split()) if match else ""
 
 
 def parse_packages(pacman_q_text):
@@ -171,6 +178,7 @@ def check():
     flags = cpu_flags(_read("/proc/cpuinfo"))
     enabled = _run("systemctl", "is-enabled", *SOCKETS).split()
     return Status(
+        cpu_name=cpu_name(_read("/proc/cpuinfo")),
         cpu_virtualization=bool(flags & {"vmx", "svm"}),
         inside_vm="hypervisor" in flags,
         kvm=os.path.exists("/dev/kvm"),

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 05:50+0100\n"
+"POT-Creation-Date: 2026-12-27 06:52+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -501,48 +501,58 @@ msgstr "Открыть virt-manager"
 msgid "Open VirtualBox"
 msgstr "Открыть VirtualBox"
 
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:231
+msgid "64-bit, x86_64: for Intel and AMD. ISO files for ARM do not work here."
+msgstr ""
+"64-разрядная версия, x86_64: для Intel и AMD. ISO-файлы для ARM здесь не "
+"работают."
+
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:232
+msgid "Processor"
+msgstr "Процессор"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:234
 msgid "This computer"
 msgstr "Этот компьютер"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:233
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
 msgid "A real computer, not a virtual machine"
 msgstr "Физический компьютер, не виртуальная машина"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:233
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
 msgid "A virtual machine"
 msgstr "Виртуальная машина"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:234
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:236
 msgid "Kernel in use"
 msgstr "Используемое ядро"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:237
 #, python-brace-format
 msgid "{kernel}. It was updated: restart the computer."
 msgstr "{kernel}. Ядро обновлено: перезагрузите компьютер."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:237
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:239
 msgid "Installed kernels"
 msgstr "Установленные ядра"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:253
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:255
 msgid "Where things are"
 msgstr "Расположение файлов"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:258
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:260
 msgid "Disks of virt-manager"
 msgstr "Диски virt-manager"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:259
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:261
 msgid "Logs of virt-manager's machines"
 msgstr "Журналы виртуальных машин virt-manager"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:260
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:262
 msgid "Machines and logs of VirtualBox"
 msgstr "Виртуальные машины и журналы VirtualBox"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:261
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:263
 msgid "What this app added"
 msgstr "Что добавило приложение"
 
@@ -688,20 +698,19 @@ msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
-"Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, "
-"with pause and resume, and checks that the file is complete and undamaged."
+"Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with "
+"the desktop and the version you want, and checks every file."
 msgstr ""
-"Загружает для вас последние версии Kiro, Arch Linux, EndeavourOS и Linux "
-"Mint. Загрузку можно приостанавливать и возобновлять; после загрузки "
-"проверяется целостность файла."
+"Скачивает для вас 59 систем, например Kiro, Debian, Fedora и Ubuntu, с "
+"нужной средой рабочего стола и версией, а также проверяет каждый файл."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
 msgid ""
-"Let a machine install itself: pick a profile, type a password, and it is "
-"ready when you come back."
+"Let a machine install itself: pick a profile, a language and a keyboard, "
+"type a password, and it is ready when you come back."
 msgstr ""
-"Пусть система установится сама: выберите профиль, введите пароль — и по "
-"возвращении всё будет готово."
+"Пусть компьютер установит всё сам: выберите профиль, язык и раскладку "
+"клавиатуры, задайте пароль — и по возвращении всё будет готово."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
 msgid ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 05:50+0100\n"
+"POT-Creation-Date: 2026-12-27 06:52+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -502,48 +502,58 @@ msgstr "virt-manager megnyitása"
 msgid "Open VirtualBox"
 msgstr "VirtualBox megnyitása"
 
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:231
+msgid "64-bit, x86_64: for Intel and AMD. ISO files for ARM do not work here."
+msgstr ""
+"64 bites, x86_64: Intel és AMD processzorokhoz. Az ARM-hez való ISO-fájlok "
+"itt nem működnek."
+
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:232
+msgid "Processor"
+msgstr "Processzor"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:234
 msgid "This computer"
 msgstr "Ez a számítógép"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:233
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
 msgid "A real computer, not a virtual machine"
 msgstr "Valódi számítógép, nem virtuális gép"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:233
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
 msgid "A virtual machine"
 msgstr "Virtuális gép"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:234
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:236
 msgid "Kernel in use"
 msgstr "Használt kernel"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:237
 #, python-brace-format
 msgid "{kernel}. It was updated: restart the computer."
 msgstr "{kernel}. Frissült: indítsd újra a számítógépet."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:237
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:239
 msgid "Installed kernels"
 msgstr "Telepített kernelek"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:253
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:255
 msgid "Where things are"
 msgstr "Mi hol található"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:258
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:260
 msgid "Disks of virt-manager"
 msgstr "A virt-manager lemezei"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:259
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:261
 msgid "Logs of virt-manager's machines"
 msgstr "A virt-manager gépeinek naplói"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:260
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:262
 msgid "Machines and logs of VirtualBox"
 msgstr "A VirtualBox gépei és naplói"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:261
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:263
 msgid "What this app added"
 msgstr "Amit ez az alkalmazás hozzáadott"
 
@@ -690,20 +700,19 @@ msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
-"Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, "
-"with pause and resume, and checks that the file is complete and undamaged."
+"Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with "
+"the desktop and the version you want, and checks every file."
 msgstr ""
-"Letölti neked a legújabb Kiro, Arch Linux, EndeavourOS és Linux Mint "
-"rendszert, lehetővé teszi a letöltés szüneteltetését és folytatását, "
-"valamint ellenőrzi, hogy a fájl teljes és sértetlen-e."
+"Letölt neked 59 rendszert, például Kirot, Debiant, Fedorát és Ubuntut, a "
+"kívánt asztali környezettel és verzióval, és ellenőrzi az összes fájlt."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
 msgid ""
-"Let a machine install itself: pick a profile, type a password, and it is "
-"ready when you come back."
+"Let a machine install itself: pick a profile, a language and a keyboard, "
+"type a password, and it is ready when you come back."
 msgstr ""
-"Hagyd, hogy a gép telepítse magát: válassz egy profilt, adj meg egy jelszót, "
-"és mire visszatérsz, már készen is lesz."
+"Hagyd, hogy a gép magától települjön: válassz profilt, nyelvet és "
+"billentyűzetkiosztást, adj meg egy jelszót, és mire visszajössz, készen lesz."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
 msgid ""

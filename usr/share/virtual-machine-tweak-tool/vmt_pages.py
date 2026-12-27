@@ -228,6 +228,8 @@ def virtualbox_page():
 
 def status_rows(status):
     """(name, ok, detail, answers) for the Status page."""
+    about = _("64-bit, x86_64: for Intel and AMD. ISO files for ARM do not work here.")
+    yield _("Processor"), True, f"{status.cpu_name}\n{about}" if status.cpu_name else about, None
     yield from _processor_rows(status)
     yield (_("This computer"), True,
            _("A virtual machine") if status.inside_vm else _("A real computer, not a virtual machine"), None)
