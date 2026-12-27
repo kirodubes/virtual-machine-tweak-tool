@@ -27,6 +27,7 @@ _FUNDING = [
 # The pages of this app on the KiroTux wiki
 HELP = "https://github.com/kirodubes/kiro-discussions/wiki/Virtual-Machine-Tweak-Tool"
 HELP_BIOS = "https://github.com/kirodubes/kiro-discussions/wiki/Turn-on-Virtualization"
+HELP_ISOS = "https://github.com/kirodubes/kiro-discussions/wiki/Linux-ISO-List"
 
 # Last resort when neither the default handler nor xdg-open opens a URL (same list as ATT's _KNOWN_BROWSERS).
 _BROWSERS = ("firefox", "chromium", "brave", "librewolf", "vivaldi", "opera", "google-chrome-stable", "falkon",

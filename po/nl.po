@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 15:54+0100\n"
+"POT-Creation-Date: 2026-12-27 18:59+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -104,8 +104,12 @@ msgid "Always, for virtual machines."
 msgstr "Altijd voor virtuele machines."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:9
-msgid "Virtual machines do not start, or are very slow. You turn it on in the BIOS or UEFI settings of your computer."
-msgstr "Virtuele machines starten niet of zijn erg traag. Je schakelt dit in via de BIOS- of UEFI-instellingen van je computer."
+msgid ""
+"Virtual machines do not start, or are very slow. You turn it on in the BIOS "
+"or UEFI settings of your computer."
+msgstr ""
+"Virtuele machines starten niet of zijn erg traag. Je schakelt dit in via de "
+"BIOS- of UEFI-instellingen van je computer."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:12
 msgid ""
@@ -217,29 +221,29 @@ msgstr "word lid op YouTube"
 msgid "direct one-off"
 msgstr "rechtstreeks, eenmalig"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:69
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:70
 #, python-brace-format
 msgid "System ({language})"
 msgstr "Systeem ({language})"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:72
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:73
 msgid "Language"
 msgstr "Taal"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:77
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:78
 msgid "Restart now"
 msgstr "Nu herstarten"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:84
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:85
 msgid "Saved. The app shows the new language when it starts again."
 msgstr "Opgeslagen. De app toont de nieuwe taal bij de volgende start."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:99
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:100
 #, python-brace-format
 msgid "Support {product}"
 msgstr "Steun {product}"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:115
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:116
 #, python-brace-format
 msgid ""
 "Our tools are built by one person, for the community — and kept free. If "
@@ -250,27 +254,27 @@ msgstr ""
 "gratis. Als {product} je tijd bespaart, helpt een kleine bijdrage het werk "
 "voort te zetten. Fijn dat je er bent."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:134
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:135
 msgid "Close"
 msgstr "Sluiten"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:154
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:155
 msgid "Help"
 msgstr "Help"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:155
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:156
 msgid "Opens the help pages in your browser"
 msgstr "Opent de helppagina’s in je browser"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:157
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:158
 msgid "♥ Support"
 msgstr "♥ Steun"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:158
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:159
 msgid "Support Kiro's development"
 msgstr "Steun de ontwikkeling van Kiro"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:162
 msgid "Quit"
 msgstr "Afsluiten"
 
@@ -317,8 +321,12 @@ msgstr ""
 "door."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
-msgstr "Uitgeschakeld. Schakel dit in via de BIOS- of UEFI-instellingen: zoek naar VT-x, SVM of Virtualization."
+msgid ""
+"Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or "
+"Virtualization."
+msgstr ""
+"Uitgeschakeld. Schakel dit in via de BIOS- of UEFI-instellingen: zoek naar "
+"VT-x, SVM of Virtualization."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"
@@ -626,42 +634,60 @@ msgstr "Verwijderen: {pkgs}"
 msgid "Turn off the virtual machine service and its network"
 msgstr "De dienst voor virtuele machines en het netwerk uitschakelen"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:41
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:43
 msgid "Premium"
 msgstr "Premium"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:46
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:48
 #, python-brace-format
 msgid "A picture of {app}. Click to get it on Ko-fi."
 msgstr "Een afbeelding van {app}. Klik om het op Ko-fi te halen."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:64
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:66
 msgid "Previous picture"
 msgstr "Vorige afbeelding"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:75
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:77
 msgid "Next picture"
 msgstr "Volgende afbeelding"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:121
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:123
 #, python-brace-format
 msgid "This page in {app}:"
 msgstr "Deze pagina in {app}:"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:138
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:133
+#, python-brace-format
+msgid "{count} systems to try without touching your own"
+msgstr "{count} systemen om te proberen zonder aan je eigen systeem te komen"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:135
+#, python-brace-format
+msgid ""
+"{count} names, such as Debian, Fedora, Ubuntu and Linux Mint, many with a "
+"choice of desktop."
+msgstr ""
+"{count} namen, zoals Debian, Fedora, Ubuntu en Linux Mint, waarvan veel met "
+"een keuze aan desktops."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:137
+msgid "See the list of all ISO files"
+msgstr "Bekijk de lijst met alle ISO-bestanden"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
 #, python-brace-format
 msgid "This page works in {app}."
 msgstr "Deze pagina werkt in {app}."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:139
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
 msgid "This free tool only shows what it adds."
 msgstr "Deze gratis tool laat alleen zien wat het toevoegt."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:141
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:159
 msgid "Get Premium on Ko-fi"
 msgstr "Premium ophalen op Ko-fi"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid ""
 "Start, open, shut down, reset or remove a virtual machine, with a tab for "
 "QEMU and one for VirtualBox."
@@ -669,7 +695,7 @@ msgstr ""
 "Start, open, sluit af, reset of verwijder een virtuele machine, met een "
 "tabblad voor QEMU en een voor VirtualBox."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid ""
 "Warns you before a start when there is too little free memory, or when a "
 "machine of the other program is running."
@@ -677,7 +703,7 @@ msgstr ""
 "Waarschuwt je voordat je een machine start als er te weinig vrij geheugen is "
 "of als er een machine van het andere programma actief is."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:175
 msgid ""
 "Follows what happens elsewhere: a machine you start in virt-manager or "
 "VirtualBox shows up by itself."
@@ -685,7 +711,7 @@ msgstr ""
 "Houdt bij wat er elders gebeurt: een machine die je start in virt-manager of "
 "VirtualBox verschijnt vanzelf."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:176
 msgid ""
 "Save how a machine is and go back to it in seconds, make a copy, give it "
 "more memory or disk, or share a folder with it."
@@ -694,7 +720,7 @@ msgstr ""
 "mee verder, maak een kopie, geef de machine meer geheugen of schijfruimte, "
 "of deel een map ermee."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:179
 msgid ""
 "All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
 "made with Kiro ISO Builder, and any other."
@@ -702,7 +728,7 @@ msgstr ""
 "Al je ISO-bestanden in één lijst: Kiro, je KiroTux-edities, de ISO's die je "
 "met Kiro ISO Builder hebt gemaakt en alle andere."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:180
 msgid ""
 "Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
 "with good settings filled in."
@@ -710,15 +736,12 @@ msgstr ""
 "Kies er een en die start in een nieuwe virtuele machine, in QEMU of "
 "VirtualBox, met de juiste instellingen."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
-msgid ""
-"Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with "
-"the desktop and the version you want, and checks every file."
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:181
+msgid "Downloads the system you choose from the list, and checks every file."
 msgstr ""
-"Downloadt 59 systemen voor je, zoals Kiro, Debian, Fedora en Ubuntu, met de "
-"desktopomgeving en versie van je keuze, en controleert elk bestand."
+"Downloadt het systeem dat je uit de lijst kiest en controleert elk bestand."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:184
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
@@ -726,7 +749,7 @@ msgstr ""
 "Laat een machine zichzelf installeren: kies een profiel, taal en "
 "toetsenbord, voer een wachtwoord in en als je terugkomt, is alles klaar."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:185
 msgid ""
 "For Kiro, KiroTux, Arch Linux with 20 desktops, Linux Mint, Fedora, "
 "AlmaLinux, Rocky Linux and Windows 11, also with Linux beside Windows."
@@ -734,7 +757,7 @@ msgstr ""
 "Voor Kiro, KiroTux, Arch Linux met 20 bureaubladomgevingen, Linux Mint, "
 "Fedora, AlmaLinux, Rocky Linux en Windows 11, ook met Linux naast Windows."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:186
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -742,7 +765,7 @@ msgstr ""
 "Kopieer een profiel om er zelf een te maken: bestandssysteem, gebruiker, "
 "taal, toetsenbord en meer."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:189
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -750,7 +773,7 @@ msgstr ""
 "Alle virtuele machines van QEMU en VirtualBox in één lijst, met hoeveel "
 "schijfruimte ze innemen."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:190
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -758,14 +781,14 @@ msgstr ""
 "Verwijder de machines die je aanvinkt, of ze allemaal in één keer. Een "
 "machine die nog draait, wordt eerst uitgezet."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:191
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Je ISO-bestanden blijven staan, net als een schijf die een andere machine "
 "nog nodig heeft."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:192
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -841,3 +864,10 @@ msgstr "QEMU met virt-manager of VirtualBox in één keer instellen"
 #: po/virtual-machine-tweak-tool.desktop.in:10
 msgid "virtual machine;qemu;kvm;virt-manager;virtualbox;libvirt;"
 msgstr "virtuele machine;qemu;kvm;virt-manager;virtualbox;libvirt;"
+
+#~ msgid ""
+#~ "Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, "
+#~ "with the desktop and the version you want, and checks every file."
+#~ msgstr ""
+#~ "Downloadt 59 systemen voor je, zoals Kiro, Debian, Fedora en Ubuntu, met "
+#~ "de desktopomgeving en versie van je keuze, en controleert elk bestand."

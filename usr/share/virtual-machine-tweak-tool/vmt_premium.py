@@ -12,6 +12,8 @@ from vmt_i18n import _
 
 PREMIUM_NAME = "Virtual Machine Tweak Tool Premium"
 PREMIUM_URL = "https://ko-fi.com/s/1ce68b65a9"
+# What Premium's Download tab offers: ISO files to choose from, and the names behind them. A test in Premium compares them with its list.
+SYSTEMS, NAMES = 110, 59
 # A screenshot of each Premium page (Premium's page id), PNG at 1:1 so the text stays sharp; made by Premium's
 # tests/premium-shots.sh. Pictures only, no Premium code.
 PREMIUM_PICTURES = Path(__file__).resolve().parent / "previews" / "premium"
@@ -125,11 +127,27 @@ def premium_picture(name):
     return box
 
 
+def systems_headline():
+    """How many systems Premium offers, with the whole list on the wiki."""
+    box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
+    title = Gtk.Label(label=_("{count} systems to try without touching your own").format(count=SYSTEMS), xalign=0, wrap=True)
+    title.add_css_class("vmt-summary")
+    names = Gtk.Label(label=_("{count} names, such as Debian, Fedora, Ubuntu and Linux Mint, many with a choice of desktop.").format(count=NAMES),
+                      xalign=0, wrap=True, max_width_chars=90)
+    look = Gtk.Button(label=_("See the list of all ISO files"), halign=Gtk.Align.START)
+    look.connect("clicked", lambda widget: vmt_header._open_url(widget, vmt_header.HELP_ISOS))
+    for widget in (title, names, look):
+        box.append(widget)
+    return box
+
+
 class PremiumFeaturePage(Gtk.Box):
     """A Premium page described in words, greyed out, with its picture and the Ko-fi button; reads nothing."""
 
     def __init__(self, page_id, points):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
+        if page_id == "new":
+            self.append(systems_headline())
         items = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6, sensitive=False)
         for point in points:
             items.append(Gtk.Label(label="•  " + point, xalign=0, wrap=True, max_width_chars=90))
@@ -160,7 +178,7 @@ def feature_points():
         "new": [
             _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
             _("Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, with good settings filled in."),
-            _("Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with the desktop and the version you want, and checks every file."),
+            _("Downloads the system you choose from the list, and checks every file."),
         ],
         "profiles": [
             _("Let a machine install itself: pick a profile, a language and a keyboard, type a password, and it is ready when you come back."),

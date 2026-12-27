@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 15:54+0100\n"
+"POT-Creation-Date: 2026-12-27 18:59+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -104,8 +104,12 @@ msgid "Always, for virtual machines."
 msgstr "Immer, für virtuelle Maschinen."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:9
-msgid "Virtual machines do not start, or are very slow. You turn it on in the BIOS or UEFI settings of your computer."
-msgstr "Virtuelle Maschinen starten nicht oder sind sehr langsam. Du kannst die Funktion in den BIOS- oder UEFI-Einstellungen deines Computers einschalten."
+msgid ""
+"Virtual machines do not start, or are very slow. You turn it on in the BIOS "
+"or UEFI settings of your computer."
+msgstr ""
+"Virtuelle Maschinen starten nicht oder sind sehr langsam. Du kannst die "
+"Funktion in den BIOS- oder UEFI-Einstellungen deines Computers einschalten."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_explain.py:12
 msgid ""
@@ -218,29 +222,29 @@ msgstr "werde Mitglied auf YouTube"
 msgid "direct one-off"
 msgstr "direkt, einmalig"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:69
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:70
 #, python-brace-format
 msgid "System ({language})"
 msgstr "System ({language})"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:72
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:73
 msgid "Language"
 msgstr "Sprache"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:77
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:78
 msgid "Restart now"
 msgstr "Jetzt neu starten"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:84
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:85
 msgid "Saved. The app shows the new language when it starts again."
 msgstr "Gespeichert. Die App zeigt die neue Sprache beim nächsten Start."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:99
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:100
 #, python-brace-format
 msgid "Support {product}"
 msgstr "{product} unterstützen"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:115
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:116
 #, python-brace-format
 msgid ""
 "Our tools are built by one person, for the community — and kept free. If "
@@ -251,27 +255,27 @@ msgstr ""
 "bleiben kostenlos. Wenn {product} dir Zeit spart, hilft eine kleine "
 "Unterstützung dabei, die Arbeit fortzusetzen. Danke, dass du dabei bist."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:134
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:135
 msgid "Close"
 msgstr "Schließen"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:154
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:155
 msgid "Help"
 msgstr "Hilfe"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:155
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:156
 msgid "Opens the help pages in your browser"
 msgstr "Öffnet die Hilfeseiten in deinem Browser"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:157
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:158
 msgid "♥ Support"
 msgstr "♥ Unterstützen"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:158
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:159
 msgid "Support Kiro's development"
 msgstr "Die Entwicklung von Kiro unterstützen"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_header.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_header.py:162
 msgid "Quit"
 msgstr "Beenden"
 
@@ -318,8 +322,12 @@ msgstr ""
 "Virtualisierung nicht weiter."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
-msgstr "Aus. Schalte sie in den BIOS- oder UEFI-Einstellungen ein. Suche nach VT-x, SVM oder Virtualisierung."
+msgid ""
+"Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or "
+"Virtualization."
+msgstr ""
+"Aus. Schalte sie in den BIOS- oder UEFI-Einstellungen ein. Suche nach VT-x, "
+"SVM oder Virtualisierung."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"
@@ -630,42 +638,60 @@ msgstr "Entfernen: {pkgs}"
 msgid "Turn off the virtual machine service and its network"
 msgstr "Den Dienst für virtuelle Maschinen und sein Netzwerk ausschalten"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:41
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:43
 msgid "Premium"
 msgstr "Premium"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:46
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:48
 #, python-brace-format
 msgid "A picture of {app}. Click to get it on Ko-fi."
 msgstr "Ein Bild von {app}. Klick, um es auf Ko-fi zu holen."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:64
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:66
 msgid "Previous picture"
 msgstr "Vorheriges Bild"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:75
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:77
 msgid "Next picture"
 msgstr "Nächstes Bild"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:121
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:123
 #, python-brace-format
 msgid "This page in {app}:"
 msgstr "Diese Seite in {app}:"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:138
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:133
+#, python-brace-format
+msgid "{count} systems to try without touching your own"
+msgstr "{count} Systeme zum Ausprobieren, ohne dein eigenes anzurühren"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:135
+#, python-brace-format
+msgid ""
+"{count} names, such as Debian, Fedora, Ubuntu and Linux Mint, many with a "
+"choice of desktop."
+msgstr ""
+"{count} Namen wie Debian, Fedora, Ubuntu und Linux Mint, viele davon mit "
+"mehreren Desktops zur Auswahl."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:137
+msgid "See the list of all ISO files"
+msgstr "Liste aller ISO-Dateien ansehen"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
 #, python-brace-format
 msgid "This page works in {app}."
 msgstr "Diese Seite funktioniert in {app}."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:139
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
 msgid "This free tool only shows what it adds."
 msgstr "Dieses kostenlose Werkzeug zeigt nur, was es hinzufügt."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:141
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:159
 msgid "Get Premium on Ko-fi"
 msgstr "Premium auf Ko-fi holen"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid ""
 "Start, open, shut down, reset or remove a virtual machine, with a tab for "
 "QEMU and one for VirtualBox."
@@ -673,7 +699,7 @@ msgstr ""
 "Virtuelle Maschinen starten, öffnen, herunterfahren, zurücksetzen oder "
 "entfernen – mit einem Tab für QEMU und einem für VirtualBox."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid ""
 "Warns you before a start when there is too little free memory, or when a "
 "machine of the other program is running."
@@ -681,7 +707,7 @@ msgstr ""
 "Warnt dich vor dem Start, wenn zu wenig Arbeitsspeicher frei ist oder eine "
 "virtuelle Maschine des jeweils anderen Programms läuft."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:175
 msgid ""
 "Follows what happens elsewhere: a machine you start in virt-manager or "
 "VirtualBox shows up by itself."
@@ -689,7 +715,7 @@ msgstr ""
 "Behalte im Blick, was anderswo passiert: Eine virtuelle Maschine, die du in "
 "virt-manager oder VirtualBox startest, wird automatisch angezeigt."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:176
 msgid ""
 "Save how a machine is and go back to it in seconds, make a copy, give it "
 "more memory or disk, or share a folder with it."
@@ -698,7 +724,7 @@ msgstr ""
 "Sekunden dorthin zurück, erstelle eine Kopie, gib ihr mehr Arbeitsspeicher "
 "oder Speicherplatz oder teile einen Ordner mit ihr."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:179
 msgid ""
 "All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
 "made with Kiro ISO Builder, and any other."
@@ -706,7 +732,7 @@ msgstr ""
 "Alle deine ISO-Dateien an einem Ort: Kiro, deine KiroTux-Ausgaben, die du "
 "mit Kiro ISO Builder erstellt hast, und alle anderen."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:180
 msgid ""
 "Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
 "with good settings filled in."
@@ -714,16 +740,12 @@ msgstr ""
 "Wähl eine aus und sie startet mit passenden Einstellungen in einer neuen "
 "virtuellen Maschine – in QEMU oder VirtualBox."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
-msgid ""
-"Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with "
-"the desktop and the version you want, and checks every file."
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:181
+msgid "Downloads the system you choose from the list, and checks every file."
 msgstr ""
-"Lädt 59 Systeme für dich herunter, zum Beispiel Kiro, Debian, Fedora und "
-"Ubuntu – mit dem gewünschten Desktop und der gewünschten Version – und prüft "
-"jede Datei."
+"Lädt das System herunter, das du aus der Liste wählst, und prüft jede Datei."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:184
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
@@ -732,7 +754,7 @@ msgstr ""
 "Sprache und ein Tastaturlayout aus, gib ein Passwort ein – und wenn du "
 "zurückkommst, ist alles bereit."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:185
 msgid ""
 "For Kiro, KiroTux, Arch Linux with 20 desktops, Linux Mint, Fedora, "
 "AlmaLinux, Rocky Linux and Windows 11, also with Linux beside Windows."
@@ -740,7 +762,7 @@ msgstr ""
 "Für Kiro, KiroTux, Arch Linux mit 20 Desktops, Linux Mint, Fedora, "
 "AlmaLinux, Rocky Linux und Windows 11, auch mit Linux neben Windows."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:186
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -748,7 +770,7 @@ msgstr ""
 "Kopiere ein Profil, um dein eigenes zu erstellen: Dateisystem, Benutzer, "
 "Sprache, Tastatur und mehr."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:189
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -756,7 +778,7 @@ msgstr ""
 "Alle virtuellen Maschinen von QEMU und VirtualBox in einer Liste – mit dem "
 "jeweils belegten Speicherplatz."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:190
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -764,14 +786,14 @@ msgstr ""
 "Ausgewählte oder alle auf einmal entfernen. Laufende Maschinen werden vorher "
 "ausgeschaltet."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:191
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Deine ISO-Dateien bleiben erhalten, ebenso Festplatten, die eine andere "
 "Maschine noch braucht."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:192
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -853,3 +875,11 @@ msgstr "QEMU mit virt-manager oder VirtualBox mit einem Schritt einrichten"
 #: po/virtual-machine-tweak-tool.desktop.in:10
 msgid "virtual machine;qemu;kvm;virt-manager;virtualbox;libvirt;"
 msgstr "virtuelle Maschine;qemu;kvm;virt-manager;virtualbox;libvirt;"
+
+#~ msgid ""
+#~ "Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, "
+#~ "with the desktop and the version you want, and checks every file."
+#~ msgstr ""
+#~ "Lädt 59 Systeme für dich herunter, zum Beispiel Kiro, Debian, Fedora und "
+#~ "Ubuntu – mit dem gewünschten Desktop und der gewünschten Version – und "
+#~ "prüft jede Datei."

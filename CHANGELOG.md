@@ -2,6 +2,13 @@
 
 ## 2026.12.27
 
+### The page about ISO files starts with 110 systems
+
+- **What Changed:** the greyed page about ISO files opens with "110 systems to try without touching your own", the 59 names behind them, and a button to the whole list on the wiki. New picture of the Download tab.
+- **Technical Details:** `SYSTEMS, NAMES` in `vmt_premium.py`; a test in Premium compares them with its own list. New `HELP_ISOS` in `vmt_header.py`. 13 languages.
+- **Tested:** the page in English and German on a virtual screen, the button opens the list; 28 tests.
+- **Files Modified:** `vmt_premium.py`, `vmt_header.py`, `previews/premium/new-2.png`, `po/`, `usr/share/locale/`
+
 ### README: 110 systems to try
 
 - **What Changed:** the README starts with what Virtual Machine Tweak Tool Premium gives you, 110 systems to try without touching your own, with the list, the wiki and Ko-fi. The free app follows under its own heading.
