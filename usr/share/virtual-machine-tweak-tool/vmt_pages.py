@@ -223,7 +223,7 @@ def virtualbox_page():
     """The VirtualBox page."""
     return StackPage(virtualbox_rows, lambda s: s.vbox_ready and s.cpu_virtualization, vmt_plans.setup_virtualbox,
                      vmt_plans.remove_virtualbox, lambda s: "virtualbox" in s.packages, "VirtualBox",
-                     _("Open VirtualBox"), virtualbox_advice, vmt_vbox_messages.tips_off_once)
+                     _("Open VirtualBox"), virtualbox_advice, vmt_vbox_messages.off_once)
 
 
 def status_rows(status):

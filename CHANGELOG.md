@@ -121,3 +121,11 @@
 
 - **What Changed:** the greyed page New machine is called ISO files and Profiles has its own page, as in Premium; all Premium pictures renewed.
 - **Files Modified:** `vmt_shell.py`, `previews/premium/`, `po/`, `usr/share/locale/`, `CHANGELOG.md`
+
+### VirtualBox: all its messages off by default
+
+- **What Changed:** besides the tips, the questions and the warnings of VirtualBox are now off by default too (Erik). It happens once, and only when the user never chose anything in VirtualBox.
+  In VirtualBox, Help, Reset All Warnings brings them back.
+- **Technical Details:** the known names are written, never "all": a message that a later VirtualBox brings still shows. `tips_off_once` is now `off_once`.
+- **Files Modified:** `vmt_vbox_messages.py`, `vmt_pages.py`, `tests/`
+

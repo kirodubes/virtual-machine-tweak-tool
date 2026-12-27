@@ -27,27 +27,27 @@ class MessageTests(unittest.TestCase):
             return ""
         return f"Value: {self.value}\n" if self.value else "No value set!\n"
 
-    def test_tips_off_but_questions_on(self):
-        messages.tips_off_once()
-        self.assertEqual(messages.shown(), {"tips": False, "screen": False, "questions": True, "warnings": True})
-        self.assertIn("remindAboutMouseIntegration", self.value)
-        self.assertNotIn("confirmPowerOffMachine", self.value)
+    def test_everything_known_is_off(self):
+        messages.off_once()
+        self.assertEqual(messages.shown(), dict.fromkeys(messages.GROUPS, False))
+        self.assertIn("confirmPowerOffMachine", self.value)
+        self.assertNotIn("all", self.value.split(","))
 
     def test_only_once(self):
-        messages.tips_off_once()
+        messages.off_once()
         self.value = ""  # Reset All Warnings in VirtualBox
-        messages.tips_off_once()
+        messages.off_once()
         self.assertEqual(self.value, "")
 
     def test_own_choice_stays(self):
         self.value = "all"
-        messages.tips_off_once()
+        messages.off_once()
         self.assertEqual(self.value, "all")
         self.assertEqual(set(messages.shown().values()), {False})
 
     def test_not_remembered_when_virtualbox_is_silent(self):
         with mock.patch.object(messages, "_run", side_effect=OSError("x")):
-            messages.tips_off_once()
+            messages.off_once()
         self.assertEqual(self.prefs, {})
 
     def test_choose_keeps_unknown_names(self):

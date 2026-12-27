@@ -1,7 +1,7 @@
 """The messages VirtualBox shows beside and over a machine: which ones are off. No GTK here. The same in both apps.
 
-VirtualBox keeps a list of names in GUI/SuppressMessages; "all" switches off everything, also the questions before something is
-lost. So the app never writes "all": tips go off by default, questions and warnings stay on.
+VirtualBox keeps a list of names in GUI/SuppressMessages; all known names go in it by default (Erik,
+2026-12-27). Never "all": then a message that a later VirtualBox brings would be off as well.
 """
 
 import os
@@ -23,7 +23,6 @@ GROUPS = {
     "warnings": ("warnAboutInaccessibleMedia", "warnAboutStateChange", "warnAboutUnaccessibleUSB", "warnAboutWrongUSBMounted",
                  "cannotEnumerateHostUSBDevices"),
 }
-OFF_BY_DEFAULT = ("tips", "screen")
 
 
 def _run(*argv):
@@ -56,14 +55,14 @@ def choose(wanted):
     _run("setextradata", "global", KEY, *([",".join(hidden)] if hidden else []))
 
 
-def tips_off_once():
-    """Switch the tips off, one time only and only when the user never chose anything in VirtualBox."""
+def off_once():
+    """Switch the messages off, one time only and only when the user never chose anything in VirtualBox."""
     if vmt_config.load_prefs().get(_DONE) or not shutil.which("VBoxManage"):
         return
     try:
         if not _hidden():
-            choose({group: group not in OFF_BY_DEFAULT for group in GROUPS})
+            choose(dict.fromkeys(GROUPS, False))
     except (OSError, subprocess.TimeoutExpired):
-        # next time then: these are only tips
+        # next time then: a machine starts just as well with them
         return
     vmt_config.update_prefs({_DONE: True})
