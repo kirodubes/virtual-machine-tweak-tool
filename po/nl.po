@@ -321,11 +321,8 @@ msgstr ""
 "door."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
-msgstr ""
-"Uitgeschakeld. Schakel dit in via de BIOS-instellingen: zoek naar VT-x, SVM "
-"of Virtualization."
+msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
+msgstr "Uitgeschakeld. Schakel dit in via de BIOS- of UEFI-instellingen: zoek naar VT-x, SVM of Virtualization."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"

@@ -139,6 +139,7 @@
 
 - **What Changed:** a Help button in the top bar opens the app's page on the KiroTux wiki. When virtualization is off, Show how beside that check opens a page that explains how to turn it on in the
   BIOS, with Erik's videos (Erik: many users struggle with that setting).
+- **BIOS or UEFI:** the check now says "Turn it on in the BIOS or UEFI settings", as the wiki page does (Erik), in every language.
 - **Technical Details:** the addresses are `HELP` and `HELP_BIOS` in `vmt_header.py`; `check_row()` takes an optional button. 3 new texts, translated with Copilot and checked. Top bar measured in 14
   languages: only Premium in Russian needs more than 900 (923), so its window opens a little wider.
 - **Files Modified:** `vmt_header.py`, `vmt_cards.py`, `vmt_pages.py`, `po/`, `previews/premium/` (new pictures)

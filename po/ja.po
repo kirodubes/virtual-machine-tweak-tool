@@ -315,11 +315,8 @@ msgstr ""
 "このシステムは仮想マシンで、ホストから仮想化機能が引き継がれていません。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
-msgstr ""
-"無効です。BIOS設定で有効にしてください。「VT-x」「SVM」または"
-"「Virtualization」を探してください。"
+msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
+msgstr "無効です。BIOSまたはUEFIの設定で有効にしてください。「VT-x」「SVM」または「Virtualization」を探してください。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"

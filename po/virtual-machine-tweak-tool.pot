@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 15:54+0100\n"
+"POT-Creation-Date: 2026-12-27 16:06+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -295,7 +295,8 @@ msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
 msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
+"Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or "
+"Virtualization."
 msgstr ""
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37

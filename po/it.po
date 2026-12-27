@@ -320,11 +320,8 @@ msgstr ""
 "disponibile la virtualizzazione."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
-msgstr ""
-"Disattivata. Attivala nelle impostazioni del BIOS: cerca VT-x, SVM o "
-"Virtualization."
+msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
+msgstr "Disattivata. Attivala nelle impostazioni del BIOS o UEFI: cerca VT-x, SVM o Virtualization."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"

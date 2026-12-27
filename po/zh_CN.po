@@ -299,9 +299,8 @@ msgid ""
 msgstr "这台系统本身就是虚拟机，且宿主机没有传递虚拟化功能。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
-msgstr "已关闭。请在 BIOS 设置中开启：查找 VT-x、SVM 或 Virtualization。"
+msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
+msgstr "已关闭。请在 BIOS 或 UEFI 设置中开启：查找 VT-x、SVM 或 Virtualization。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"

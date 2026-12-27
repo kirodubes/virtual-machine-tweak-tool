@@ -313,11 +313,8 @@ msgstr ""
 "aktarmıyor."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
-msgstr ""
-"Kapalı. BIOS ayarlarından açın: VT-x, SVM veya Virtualization seçeneğini "
-"arayın."
+msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
+msgstr "Kapalı. BIOS veya UEFI ayarlarından açın: VT-x, SVM veya Virtualization seçeneğini arayın."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"

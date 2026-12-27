@@ -321,10 +321,8 @@ msgstr ""
 "передаёт ему поддержку виртуализации."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
-msgstr ""
-"Выключено. Включите в настройках BIOS: найдите VT-x, SVM или Virtualization."
+msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
+msgstr "Выключено. Включите в настройках BIOS или UEFI: найдите VT-x, SVM или Virtualization."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"

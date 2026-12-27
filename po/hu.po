@@ -321,11 +321,8 @@ msgstr ""
 "benne a virtualizációt."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:36
-msgid ""
-"Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
-msgstr ""
-"Ki van kapcsolva. Kapcsold be a BIOS-beállításokban: keresd a VT-x, SVM vagy "
-"Virtualization lehetőséget."
+msgid "Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."
+msgstr "Ki van kapcsolva. Kapcsold be a BIOS- vagy UEFI-beállításokban: keresd a VT-x, SVM vagy Virtualization lehetőséget."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:37
 msgid "Show how"

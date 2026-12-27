@@ -33,7 +33,7 @@ def _processor_rows(status):
                vmt_explain.VIRTUALIZATION)
     else:
         yield (_("Processor virtualization"), False,
-               _("Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."),
+               _("Off. Turn it on in the BIOS or UEFI settings: look for VT-x, SVM or Virtualization."),
                vmt_explain.VIRTUALIZATION, (_("Show how"), lambda: vmt_header._open_url(None, vmt_header.HELP_BIOS)))
 
 
