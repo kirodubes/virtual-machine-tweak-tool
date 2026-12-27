@@ -12,6 +12,7 @@
 ### README: 110 systems to try
 
 - **What Changed:** the README starts with what Virtual Machine Tweak Tool Premium gives you, 110 systems to try without touching your own, with the list, the wiki and Ko-fi. The free app follows under its own heading.
+- **Video:** KIRO 259 as a large picture that opens YouTube; the picture is on the wiki.
 - **Technical Details:** 110 counts the ISO files to choose, 59 the names behind them.
 - **Files Modified:** `README.md`
 
