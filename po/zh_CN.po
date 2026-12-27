@@ -666,37 +666,37 @@ msgstr ""
 "为你下载 59 种系统，例如 Kiro、Debian、Fedora 和 Ubuntu，并按你选择的桌面环境"
 "和版本下载，同时检查每个文件。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
 msgstr "让虚拟机自动完成安装：选择配置、语言和键盘，输入密码，回来时就能使用。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
 msgstr "复制配置方案，创建自己的方案：文件系统、用户、语言、键盘等。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
 msgstr ""
 "在一个列表中查看 QEMU 和 VirtualBox 的所有虚拟机，以及它们占用的磁盘空间。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
 msgstr "一次性删除勾选的虚拟机，或全部删除。仍在运行的虚拟机会先关闭。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr "ISO 文件会保留；其他虚拟机仍需要的磁盘也会保留。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -731,16 +731,24 @@ msgid "Pick an ISO file, and it starts in a new virtual machine."
 msgstr "选择一个 ISO 文件，它就会在新虚拟机中启动。"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+msgid "Profiles"
+msgstr "配置方案"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+msgid "Sets of choices for a machine that installs itself."
+msgstr "自动安装虚拟机的选项集。"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:42
 msgid "Clean up"
 msgstr "清理"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:42
 msgid ""
 "Free disk space: remove machines you no longer need, and files that were "
 "left behind."
 msgstr "释放磁盘空间：移除不再需要的虚拟机和遗留文件。"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:84
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:86
 msgid "Search"
 msgstr "搜索"
 

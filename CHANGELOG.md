@@ -119,5 +119,5 @@
 
 ### Premium page ISO files
 
-- **What Changed:** the greyed page New machine is called ISO files, as in Premium; all Premium pictures renewed.
+- **What Changed:** the greyed page New machine is called ISO files and Profiles has its own page, as in Premium; all Premium pictures renewed.
 - **Files Modified:** `vmt_shell.py`, `previews/premium/`, `po/`, `usr/share/locale/`, `CHANGELOG.md`

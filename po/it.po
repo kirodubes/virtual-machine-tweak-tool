@@ -703,7 +703,7 @@ msgstr ""
 "Scarica 59 sistemi per te, come Kiro, Debian, Fedora e Ubuntu, con il "
 "desktop e la versione che vuoi, e verifica ogni file."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
@@ -711,7 +711,7 @@ msgstr ""
 "Fai installare la macchina da sola: scegli un profilo, una lingua e una "
 "tastiera, inserisci una password e la troverai pronta al tuo ritorno."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -719,7 +719,7 @@ msgstr ""
 "Copia un profilo per crearne uno tuo: sistema di file, utente, lingua, "
 "tastiera e altro."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -727,7 +727,7 @@ msgstr ""
 "Tutte le macchine virtuali di QEMU e VirtualBox in un'unica lista, con lo "
 "spazio che occupano sul disco."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -735,14 +735,14 @@ msgstr ""
 "Rimuovi quelle selezionate o tutte in una volta. Le macchine ancora in "
 "esecuzione vengono prima spente."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "I tuoi file ISO restano, così come i dischi ancora necessari a un'altra "
 "macchina."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -780,10 +780,18 @@ msgid "Pick an ISO file, and it starts in a new virtual machine."
 msgstr "Scegli un file ISO e verrà avviato in una nuova macchina virtuale."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+msgid "Profiles"
+msgstr "Profili"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+msgid "Sets of choices for a machine that installs itself."
+msgstr "Set di opzioni per una macchina che si installa da sola."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:42
 msgid "Clean up"
 msgstr "Pulizia"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:42
 msgid ""
 "Free disk space: remove machines you no longer need, and files that were "
 "left behind."
@@ -791,7 +799,7 @@ msgstr ""
 "Libera spazio su disco: rimuovi le macchine che non ti servono più e i file "
 "rimasti."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:84
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:86
 msgid "Search"
 msgstr "Cerca"
 

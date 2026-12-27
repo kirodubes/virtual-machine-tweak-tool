@@ -713,7 +713,7 @@ msgstr ""
 "Télécharge pour vous 59 systèmes, comme Kiro, Debian, Fedora et Ubuntu, avec "
 "le bureau et la version de votre choix, et vérifie chaque fichier."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
@@ -722,7 +722,7 @@ msgstr ""
 "langue et un clavier, saisissez un mot de passe, et tout sera prêt à votre "
 "retour."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -730,7 +730,7 @@ msgstr ""
 "Copiez un profil pour créer le vôtre : système de fichiers, utilisateur, "
 "langue, clavier et plus encore."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -738,7 +738,7 @@ msgstr ""
 "Toutes les machines virtuelles QEMU et VirtualBox réunies dans une seule "
 "liste, avec l’espace qu’elles occupent sur votre disque."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -746,14 +746,14 @@ msgstr ""
 "Supprimez celles que vous cochez, ou toutes à la fois. Toute machine encore "
 "en cours d’exécution est d’abord arrêtée."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Vos fichiers ISO sont conservés, tout comme les disques encore utilisés par "
 "une autre machine."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -794,10 +794,20 @@ msgstr ""
 "Choisissez un fichier ISO : il se lance dans une nouvelle machine virtuelle."
 
 #: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+msgid "Profiles"
+msgstr "Profils"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+msgid "Sets of choices for a machine that installs itself."
+msgstr ""
+"Ensembles d’options pour une machine virtuelle qui s’installe "
+"automatiquement."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:42
 msgid "Clean up"
 msgstr "Nettoyer"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:42
 msgid ""
 "Free disk space: remove machines you no longer need, and files that were "
 "left behind."
@@ -805,7 +815,7 @@ msgstr ""
 "Libérez de l’espace disque : supprimez les machines virtuelles dont vous "
 "n’avez plus besoin et les fichiers restés sur le disque."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:84
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:86
 msgid "Search"
 msgstr "Rechercher"
 

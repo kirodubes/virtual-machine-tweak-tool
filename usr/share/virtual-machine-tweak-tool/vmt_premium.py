@@ -160,6 +160,8 @@ def feature_points():
             _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
             _("Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, with good settings filled in."),
             _("Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with the desktop and the version you want, and checks every file."),
+        ],
+        "profiles": [
             _("Let a machine install itself: pick a profile, a language and a keyboard, type a password, and it is ready when you come back."),
             _("Copy a profile to make your own: file system, user, language, keyboard and more."),
         ],

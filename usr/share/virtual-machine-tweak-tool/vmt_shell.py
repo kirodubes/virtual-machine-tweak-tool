@@ -15,7 +15,7 @@ SIDEBAR_WIDTH = 190
 # Place the window opens on (--page <place>); Set up when unset or unknown
 START_PAGE = None
 # the pages of before 26.12-12, for --page
-OLD_NAMES = {"qemu": "setup/qemu", "virtualbox": "setup/virtualbox", "isos": "new", "profiles": "new", "maintenance": "clean", "leftovers": "clean"}
+OLD_NAMES = {"qemu": "setup/qemu", "virtualbox": "setup/virtualbox", "isos": "new", "maintenance": "clean", "leftovers": "clean"}
 
 
 def _pages():
@@ -36,7 +36,9 @@ def _pages():
         ("machines", _("Machines"), _("Start your virtual machines, open them, shut them down or remove them."), premium("machines"),
          {"": "machines start stop run open shut down turn off reset reboot restart resume pause console remove delete premium"}),
         ("new", _("ISO files"), _("Pick an ISO file, and it starts in a new virtual machine."), premium("new"),
-         {"": "iso isos download install create new machine kiro kirotux kib builder folder start profiles automatic installation unattended btrfs premium"}),
+         {"": "iso isos download install create new machine kiro kirotux kib builder folder start premium"}),
+        ("profiles", _("Profiles"), _("Sets of choices for a machine that installs itself."), premium("profiles"),
+         {"": "profiles automatic installation unattended btrfs ext4 xfs user keyboard language autologin premium"}),
         ("clean", _("Clean up"), _("Free disk space: remove machines you no longer need, and files that were left behind."), premium("clean"),
          {"": "maintenance remove delete clean all machines virtualbox qemu disk space leftovers orphans unused files vdi qcow2 premium"}),
     ]
