@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 21:58+0100\n"
+"POT-Creation-Date: 2026-12-27 05:50+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -288,23 +288,23 @@ msgstr "Când ai nevoie de el?"
 msgid "What is this?"
 msgstr "Ce este asta?"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:24
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:61
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:25
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:62
 msgid "On"
 msgstr "Pornit"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:26
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:27
 msgid "On, but Linux does not use it yet. Restart the computer."
 msgstr "Activată, dar Linux încă nu o folosește. Repornește computerul."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:27
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:29
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:33
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:28
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:30
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:34
 msgid "Processor virtualization"
 msgstr "Virtualizarea procesorului"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:30
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:31
 msgid ""
 "This system is itself a virtual machine, and its host does not pass "
 "virtualization on."
@@ -312,87 +312,87 @@ msgstr ""
 "Acest sistem este el însuși o mașină virtuală, iar gazda nu îi oferă acces "
 "la virtualizare."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:34
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:35
 msgid ""
 "Off. Turn it on in the BIOS settings: look for VT-x, SVM or Virtualization."
 msgstr ""
 "Dezactivată. Activeaz-o din setările BIOS: caută VT-x, SVM sau "
 "Virtualization."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:39
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:40
 msgid "Your user's rights"
 msgstr "Drepturile utilizatorului tău"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:41
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:42
 #, python-brace-format
 msgid "Your user is not in the group {group} yet"
 msgstr "Utilizatorul tău nu face încă parte din grupul {group}"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:44
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:45
 msgid "Set. Log out and in again to use them."
 msgstr "Gata. Deconectează-te și conectează-te din nou ca să le folosești."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:45
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:46
 #, python-brace-format
 msgid "Your user is in the group {group}"
 msgstr "Utilizatorul tău face parte din grupul {group}"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:50
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:75
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:51
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:76
 #, python-brace-format
 msgid "Missing: {pkgs}"
 msgstr "Lipsesc: {pkgs}"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:51
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:52
 msgid "Installed"
 msgstr "Instalat"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:57
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
 msgid "Packages"
 msgstr "Pachete"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:63
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:64
 msgid "Off"
 msgstr "Dezactivat"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:58
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:59
 msgid "Virtual machine service"
 msgstr "Serviciul pentru mașini virtuale"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:63
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:64
 msgid "Set. It starts by itself when you open virt-manager."
 msgstr "Gata. Pornește automat când deschizi virt-manager."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:64
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:65
 msgid "Network for virtual machines"
 msgstr "Rețea pentru mașini virtuale"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:72
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
 msgid "Not installed"
 msgstr "Neinstalat"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:72
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:73
 msgid "VirtualBox"
 msgstr "VirtualBox"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:74
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:75
 msgid "Kernel headers"
 msgstr "Antete pentru kernel"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:75
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:76
 msgid "Installed for every kernel"
 msgstr "Instalate pentru fiecare kernel"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:78
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:79
 msgid "Loaded"
 msgstr "Încărcate"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:80
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:81
 msgid "The kernel was updated. Restart the computer."
 msgstr "Kernelul a fost actualizat. Repornește computerul."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:82
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:83
 msgid ""
 "Built, but not loaded. Press Set up. If that does not help, Secure Boot may "
 "block them."
@@ -400,27 +400,61 @@ msgstr ""
 "Construite, dar neîncărcate. Apasă Configurează. Dacă nu ajută, Secure Boot "
 "le poate bloca."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:84
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:85
 msgid "Not there for the kernel you use now"
 msgstr "Lipsesc pentru kernelul folosit acum"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:85
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:86
 msgid "VirtualBox kernel modules"
 msgstr "Modulele kernelului VirtualBox"
 
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:98
+msgid "VirtualBox is ready: you do not need QEMU as well."
+msgstr "VirtualBox este gata: nu ai nevoie și de QEMU."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:100
+msgid ""
+"Best choice for most people. But with your NVIDIA card, desktops that need "
+"3D, such as Hyprland, Niri and Wayfire, can stay black."
+msgstr ""
+"Cea mai bună alegere pentru majoritatea. Dar cu placa ta NVIDIA, mediile "
+"desktop care au nevoie de 3D, precum Hyprland, Niri și Wayfire, pot afișa "
+"doar un ecran negru."
+
 #: usr/share/virtual-machine-tweak-tool/vmt_pages.py:101
+msgid ""
+"Best choice for most people: fast, and it runs every Kiro and KiroTux "
+"desktop."
+msgstr ""
+"Cea mai bună alegere pentru majoritatea: rapidă și compatibilă cu toate "
+"mediile desktop Kiro și KiroTux."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:107
+msgid "QEMU is ready: you do not need VirtualBox as well."
+msgstr "QEMU este gata: nu ai nevoie și de VirtualBox."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:108
+msgid ""
+"Good if you already use it. Desktops that need 3D, such as Hyprland, Niri "
+"and Wayfire, show no picture here."
+msgstr ""
+"O alegere bună dacă îl folosești deja. Aici, mediile desktop care au nevoie "
+"de 3D, precum Hyprland, Niri și Wayfire, nu afișează nimic."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:126
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:30
 msgid "Set up"
 msgstr "Configurează"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:105
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:130
 msgid "Remove"
 msgstr "Elimină"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:107
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:132
 msgid "Check again"
 msgstr "Verifică din nou"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:114
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:139
 msgid ""
 "Run machines in QEMU or in VirtualBox, not in both at the same time: one of "
 "them can suddenly stop."
@@ -428,24 +462,24 @@ msgstr ""
 "Rulează mașinile virtuale în QEMU sau în VirtualBox, nu în ambele simultan: "
 "unul dintre programe se poate opri brusc."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:118
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:142
 msgid "Set up also updates your whole system first, as Arch Linux requires."
 msgstr ""
 "Configurarea actualizează mai întâi întregul sistem, așa cum cere Arch Linux."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:133
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:158
 msgid "Checking…"
 msgstr "Se verifică…"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:148
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:174
 msgid "Not ready yet"
 msgstr "Încă nu e gata"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:148
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:174
 msgid "Ready to use"
 msgstr "Gata de folosit"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:158
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:185
 msgid ""
 "Remove takes away only what this app added. Your virtual machines and their "
 "disks stay."
@@ -453,62 +487,62 @@ msgstr ""
 "Elimină doar ce a adăugat această aplicație. Mașinile virtuale și discurile "
 "lor rămân."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:188
 msgid "This was installed before you used this app, so Remove leaves it alone."
 msgstr ""
 "Acest lucru a fost instalat înainte să folosești aplicația, așa că Elimină "
 "nu îl șterge."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:191
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:219
 msgid "Open virt-manager"
 msgstr "Deschide virt-manager"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:198
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:226
 msgid "Open VirtualBox"
 msgstr "Deschide VirtualBox"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:204
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:232
 msgid "This computer"
 msgstr "Acest computer"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:205
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:233
 msgid "A real computer, not a virtual machine"
 msgstr "Un computer fizic, nu o mașină virtuală"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:205
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:233
 msgid "A virtual machine"
 msgstr "O mașină virtuală"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:206
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:234
 msgid "Kernel in use"
 msgstr "Kernelul folosit"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:207
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:235
 #, python-brace-format
 msgid "{kernel}. It was updated: restart the computer."
 msgstr "{kernel}. A fost actualizat: repornește computerul."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:209
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:237
 msgid "Installed kernels"
 msgstr "Kerneluri instalate"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:224
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:253
 msgid "Where things are"
 msgstr "Unde se află"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:229
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:258
 msgid "Disks of virt-manager"
 msgstr "Discurile din virt-manager"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:230
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:259
 msgid "Logs of virt-manager's machines"
 msgstr "Jurnalele mașinilor din virt-manager"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:231
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:260
 msgid "Machines and logs of VirtualBox"
 msgstr "Mașinile și jurnalele din VirtualBox"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:232
+#: usr/share/virtual-machine-tweak-tool/vmt_pages.py:261
 msgid "What this app added"
 msgstr "Ce a adăugat această aplicație"
 
@@ -614,13 +648,37 @@ msgstr "Obține Premium pe Ko-fi"
 
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:155
 msgid ""
+"Start, open, shut down, reset or remove a virtual machine, with a tab for "
+"QEMU and one for VirtualBox."
+msgstr ""
+"Pornește, deschide, oprește, resetează sau elimină o mașină virtuală, cu o "
+"filă pentru QEMU și una pentru VirtualBox."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+msgid ""
+"Warns you before a start when there is too little free memory, or when a "
+"machine of the other program is running."
+msgstr ""
+"Te avertizează înainte de pornire dacă ai prea puțină memorie liberă sau "
+"dacă rulează o mașină virtuală în celălalt program."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+msgid ""
+"Follows what happens elsewhere: a machine you start in virt-manager or "
+"VirtualBox shows up by itself."
+msgstr ""
+"Urmărește ce se întâmplă în alte părți: o mașină virtuală pe care o pornești "
+"în virt-manager sau VirtualBox apare automat."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+msgid ""
 "All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
 "made with Kiro ISO Builder, and any other."
 msgstr ""
 "Toate fișierele tale ISO într-o singură listă: Kiro, edițiile tale KiroTux, "
 "cele create cu Kiro ISO Builder și orice altele."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:156
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
 "with good settings filled in."
@@ -628,7 +686,7 @@ msgstr ""
 "Alege unul și pornește într-o mașină virtuală nouă, în QEMU sau VirtualBox, "
 "cu setări potrivite deja completate."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:157
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, "
 "with pause and resume, and checks that the file is complete and undamaged."
@@ -637,11 +695,7 @@ msgstr ""
 "și Linux Mint, îți permite să întrerupi și să reiei descărcarea și verifică "
 "dacă fișierul este complet și intact."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
-msgid "It knows what each Kiro and KiroTux edition needs."
-msgstr "Știe de ce are nevoie fiecare ediție Kiro și KiroTux."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
 msgid ""
 "Let a machine install itself: pick a profile, type a password, and it is "
 "ready when you come back."
@@ -649,15 +703,7 @@ msgstr ""
 "Lasă o mașină virtuală să se instaleze singură: alege un profil, introdu o "
 "parolă și va fi gata când te întorci."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
-msgid ""
-"Works with Kiro, KiroTux, Arch Linux and Linux Mint, in QEMU and in "
-"VirtualBox."
-msgstr ""
-"Funcționează cu Kiro, KiroTux, Arch Linux și Linux Mint, în QEMU și în "
-"VirtualBox."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:164
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -665,31 +711,7 @@ msgstr ""
 "Copiază un profil ca să-l personalizezi: sistemul de fișiere, utilizatorul, "
 "limba, tastatura și multe altele."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
-msgid ""
-"Start, open, shut down, reset or resume a virtual machine, with a tab for "
-"QEMU and one for VirtualBox."
-msgstr ""
-"Pornește, deschide, oprește, resetează sau reia o mașină virtuală, cu o filă "
-"pentru QEMU și una pentru VirtualBox."
-
 #: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
-msgid ""
-"Warns you before a start when there is too little free memory, or when a "
-"machine of the other program is running."
-msgstr ""
-"Te avertizează înainte de pornire dacă ai prea puțină memorie liberă sau "
-"dacă rulează o mașină virtuală în celălalt program."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
-msgid ""
-"Follows what happens elsewhere: a machine you start in virt-manager or "
-"VirtualBox shows up by itself."
-msgstr ""
-"Urmărește ce se întâmplă în alte părți: o mașină virtuală pe care o pornești "
-"în virt-manager sau VirtualBox apare automat."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -697,7 +719,7 @@ msgstr ""
 "Toate mașinile virtuale QEMU și VirtualBox într-o singură listă, împreună cu "
 "spațiul ocupat pe disc."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -705,21 +727,13 @@ msgstr ""
 "Șterge-le pe cele bifate sau pe toate dintr-o dată. O mașină care încă "
 "rulează este oprită mai întâi."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
-msgid ""
-"Shut down a running machine with one click, or turn it off when it does not "
-"react."
-msgstr ""
-"Oprește o mașină virtuală pornită dintr-un singur clic sau forțează oprirea "
-"dacă nu răspunde."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Fișierele ISO rămân, la fel și discul de care mai are nevoie o altă mașină."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:177
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."
@@ -727,83 +741,48 @@ msgstr ""
 "Găsește fișierele de disc pe care nu le mai folosește nicio mașină virtuală, "
 "împreună cu folderul, data și dimensiunea lor."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:178
-msgid "Remove the ones you tick, or all of them, in one go."
-msgstr "Șterge-le pe cele bifate sau pe toate dintr-o dată."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:179
-msgid "Takes storage folders that are gone off the list of virt-manager."
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:30
+msgid "The programs that run your virtual machines. One of the two is enough."
 msgstr ""
-"Elimină din lista virt-manager folderele de stocare care nu mai există."
+"Programele care rulează mașinile virtuale. E suficient unul dintre ele."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:27
-msgid "Fast virtual machines with the virtualization built into Linux."
-msgstr "Mașini virtuale rapide, cu virtualizarea inclusă în Linux."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:29
-msgid "Virtual machines with Oracle VirtualBox, the same as on Windows."
-msgstr "Mașini virtuale cu Oracle VirtualBox, la fel ca pe Windows."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:34
 msgid "Status"
 msgstr "Stare"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:31
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:34
 msgid "What this computer has, and where things are."
 msgstr "Ce oferă acest computer și unde se află lucrurile."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
-msgid "ISOs"
-msgstr "Fișiere ISO"
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:33
-msgid ""
-"Your ISO files in one list. Pick one, and it starts in a new virtual machine."
-msgstr ""
-"Toate fișierele tale ISO, într-o singură listă. Alege unul și va porni într-"
-"o mașină virtuală nouă."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
-msgid "Profiles"
-msgstr "Profiluri"
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:35
-msgid "Sets of choices for a machine that installs itself."
-msgstr ""
-"Opțiuni predefinite pentru o mașină virtuală care se instalează singură."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:36
 msgid "Machines"
 msgstr "Mașini virtuale"
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:37
-msgid "Start your virtual machines, open them, shut them down or reset them."
-msgstr "Pornește mașinile virtuale, deschide-le, oprește-le sau resetează-le."
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:36
+msgid "Start your virtual machines, open them, shut them down or remove them."
+msgstr "Pornește mașinile virtuale, deschide-le, oprește-le sau elimină-le."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
+msgid "New machine"
+msgstr "Mașină nouă"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:38
+msgid "Pick an ISO file, and it starts in a new virtual machine."
+msgstr "Alege un fișier ISO, iar acesta va porni într-o mașină virtuală nouă."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
+msgid "Clean up"
+msgstr "Curățare"
+
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:40
 msgid ""
-"All your virtual machines in one list. Remove some, or all of them, in one "
-"go."
+"Free disk space: remove machines you no longer need, and files that were "
+"left behind."
 msgstr ""
-"Toate mașinile tale virtuale într-o singură listă. Elimină unele sau pe "
-"toate dintr-o dată."
+"Eliberează spațiu pe disc: elimină mașinile virtuale de care nu mai ai "
+"nevoie și fișierele rămase."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:39
-msgid "Maintenance"
-msgstr "Întreținere"
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:41
-msgid ""
-"Disk files that no virtual machine uses any more. They only take up space."
-msgstr ""
-"Fișiere de disc pe care nu le mai folosește nicio mașină virtuală. Ocupă "
-"doar spațiu."
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:41
-msgid "Leftovers"
-msgstr "Fișiere rămase"
-
-#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:80
+#: usr/share/virtual-machine-tweak-tool/vmt_shell.py:84
 msgid "Search"
 msgstr "Căutare"
 

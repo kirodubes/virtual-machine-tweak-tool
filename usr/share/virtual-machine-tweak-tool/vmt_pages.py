@@ -1,5 +1,6 @@
 """The three pages: QEMU + virt-manager, VirtualBox and Status."""
 
+import shutil
 import subprocess
 import threading
 
@@ -86,14 +87,38 @@ def virtualbox_rows(status):
     yield _group_row(status, "vboxusers")
 
 
+def first_program():
+    """The tab to begin with: the program that is there, QEMU when there is none or both."""
+    return "virtualbox" if shutil.which("VBoxManage") and not shutil.which("virsh") else "qemu"
+
+
+def qemu_advice(status):
+    """Is this the program for this user?"""
+    if status.vbox_ready and "virt-manager" not in status.packages:
+        return _("VirtualBox is ready: you do not need QEMU as well.")
+    if status.only_nvidia:
+        return _("Best choice for most people. But with your NVIDIA card, desktops that need 3D, such as Hyprland, Niri and Wayfire, can stay black.")
+    return _("Best choice for most people: fast, and it runs every Kiro and KiroTux desktop.")
+
+
+def virtualbox_advice(status):
+    """Is this the program for this user?"""
+    if status.qemu_ready and "virtualbox" not in status.packages:
+        return _("QEMU is ready: you do not need VirtualBox as well.")
+    return _("Good if you already use it. Desktops that need 3D, such as Hyprland, Niri and Wayfire, show no picture here.")
+
+
 class StackPage(Gtk.Box):
     """One way to run virtual machines: its checks, and Set up, Open and Remove."""
 
-    def __init__(self, rows, ready, setup, remove, installed, command, open_label, when_ready=None):
+    def __init__(self, rows, ready, setup, remove, installed, command, open_label, advice, when_ready=None):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         self._rows, self._ready, self._plans = rows, ready, (setup, remove)
         self._installed, self._command, self._when_ready = installed, command, when_ready
-        self._status = None
+        # Premium shows more on this page once the program is there
+        self.on_shown = lambda: None
+        self._status, self._advise = None, advice
+        self._advice = vmt_cards.muted("")
         self._summary = Gtk.Label(xalign=0, wrap=True)
         self._summary.add_css_class("vmt-summary")
         self._list = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
@@ -114,8 +139,8 @@ class StackPage(Gtk.Box):
             _("Run machines in QEMU or in VirtualBox, not in both at the same time: one of them can suddenly stop."))
         self._panel = vmt_cards.RunPanel(self._on_done)
         _panels.append(self._panel)
-        for widget in (self._summary, self._list, buttons,
-                       vmt_cards.muted(_("Set up also updates your whole system first, as Arch Linux requires.")),
+        self._setup_note = vmt_cards.muted(_("Set up also updates your whole system first, as Arch Linux requires."))
+        for widget in (self._advice, self._summary, self._list, buttons, self._setup_note,
                        self._both_note, self._remove_note, self._panel):
             self.append(widget)
         self._both_note.set_visible(False)
@@ -144,6 +169,7 @@ class StackPage(Gtk.Box):
         vmt_cards.clear(self._list)
         for row in self._rows(status):
             self._list.append(vmt_cards.check_row(*row))
+        self._advice.set_text(self._advise(status))
         ready = self._ready(status)
         self._summary.set_text(_("Ready to use") if ready else _("Not ready yet"))
         self._summary.remove_css_class("vmt-missing" if ready else "vmt-ok")
@@ -152,6 +178,7 @@ class StackPage(Gtk.Box):
         main, other = (self._open, self._setup) if ready else (self._setup, self._open)
         main.add_css_class("suggested-action")
         other.remove_css_class("suggested-action")
+        self._setup_note.set_visible(not ready)
         removable = self._plans[1](status) is not None
         if removable:
             self._remove_note.set_text(
@@ -167,6 +194,7 @@ class StackPage(Gtk.Box):
         self._setup.set_sensitive(not busy and not ready)
         self._open.set_sensitive(self._installed(status))
         self._remove.set_sensitive(not busy and removable)
+        self.on_shown()
         return False
 
     def _run(self, make_plan):
@@ -188,14 +216,14 @@ class StackPage(Gtk.Box):
 def qemu_page():
     """The QEMU + virt-manager page."""
     return StackPage(qemu_rows, lambda s: s.qemu_ready and s.kvm, vmt_plans.setup_qemu, vmt_plans.remove_qemu,
-                     lambda s: "virt-manager" in s.packages, "virt-manager", _("Open virt-manager"))
+                     lambda s: "virt-manager" in s.packages, "virt-manager", _("Open virt-manager"), qemu_advice)
 
 
 def virtualbox_page():
     """The VirtualBox page."""
     return StackPage(virtualbox_rows, lambda s: s.vbox_ready and s.cpu_virtualization, vmt_plans.setup_virtualbox,
                      vmt_plans.remove_virtualbox, lambda s: "virtualbox" in s.packages, "VirtualBox",
-                     _("Open VirtualBox"), vmt_vbox_messages.tips_off_once)
+                     _("Open VirtualBox"), virtualbox_advice, vmt_vbox_messages.tips_off_once)
 
 
 def status_rows(status):
@@ -214,9 +242,10 @@ def status_rows(status):
 
 
 class StatusPage(Gtk.Box):
-    """The computer, the versions, and where things are."""
+    """The computer, the versions, and where things are. more() gives extra rows on top and may take a second."""
 
-    def __init__(self):
+    def __init__(self, more=None):
+        self._more, self._extra = more, []
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=12)
         self._list = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
         self.append(self._list)
@@ -239,10 +268,18 @@ class StatusPage(Gtk.Box):
 
     def refresh(self):
         """Run the checks off the GTK thread, then redraw."""
-        threading.Thread(target=lambda: vmt_cards.to_window(self._show, vmt_status.check()), daemon=True).start()
+        threading.Thread(target=self._look, daemon=True).start()
 
-    def _show(self, status):
+    def _look(self):
+        status = vmt_status.check()
+        vmt_cards.to_window(self._show, status, None)
+        if self._more:
+            vmt_cards.to_window(self._show, status, self._more())
+
+    def _show(self, status, extra):
+        # until the new answer is there, the last one stays
+        self._extra = self._extra if extra is None else extra
         vmt_cards.clear(self._list)
-        for row in status_rows(status):
+        for row in (*self._extra, *status_rows(status)):
             self._list.append(vmt_cards.check_row(*row))
         return False

@@ -151,31 +151,22 @@ class PremiumFeaturePage(Gtk.Box):
 def feature_points():
     """What each Premium page adds, in plain words."""
     return {
-        "isos": [
-            _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
-            _("Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, with good settings filled in."),
-            _("Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, with pause and resume, and checks that the file is complete and undamaged."),
-            _("It knows what each Kiro and KiroTux edition needs."),
-        ],
-        "profiles": [
-            _("Let a machine install itself: pick a profile, type a password, and it is ready when you come back."),
-            _("Works with Kiro, KiroTux, Arch Linux and Linux Mint, in QEMU and in VirtualBox."),
-            _("Copy a profile to make your own: file system, user, language, keyboard and more."),
-        ],
         "machines": [
-            _("Start, open, shut down, reset or resume a virtual machine, with a tab for QEMU and one for VirtualBox."),
+            _("Start, open, shut down, reset or remove a virtual machine, with a tab for QEMU and one for VirtualBox."),
             _("Warns you before a start when there is too little free memory, or when a machine of the other program is running."),
             _("Follows what happens elsewhere: a machine you start in virt-manager or VirtualBox shows up by itself."),
         ],
-        "maintenance": [
+        "new": [
+            _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
+            _("Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, with good settings filled in."),
+            _("Downloads the newest Kiro, Arch Linux, EndeavourOS and Linux Mint for you, with pause and resume, and checks that the file is complete and undamaged."),
+            _("Let a machine install itself: pick a profile, type a password, and it is ready when you come back."),
+            _("Copy a profile to make your own: file system, user, language, keyboard and more."),
+        ],
+        "clean": [
             _("Every virtual machine of QEMU and VirtualBox in one list, with the space it takes on your disk."),
             _("Remove the ones you tick, or all of them, in one go. A machine that still runs is switched off first."),
-            _("Shut down a running machine with one click, or turn it off when it does not react."),
             _("Your ISO files stay, and so does a disk that another machine still needs."),
-        ],
-        "leftovers": [
             _("Finds the disk files that no virtual machine uses any more, with their folder, date and size."),
-            _("Remove the ones you tick, or all of them, in one go."),
-            _("Takes storage folders that are gone off the list of virt-manager."),
         ],
     }

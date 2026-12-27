@@ -44,6 +44,7 @@ class Status:
     groups_saved: set = field(default_factory=set)
     groups_active: set = field(default_factory=set)
     vbox_loaded: bool = False
+    only_nvidia: bool = False
     state: set = field(default_factory=set)
 
     @property
@@ -135,6 +136,12 @@ def _run(*argv):
         return ""
 
 
+def only_nvidia(folder=Path("/sys/class/drm")):
+    """True when every graphics card is NVIDIA's: QEMU's 3D does not start on its driver."""
+    vendors = {_read(node / "device/vendor").strip() for node in folder.glob("render*")} - {""}
+    return vendors == {"0x10de"}
+
+
 def _read(path):
     try:
         return Path(path).read_text()
@@ -176,5 +183,6 @@ def check():
         groups_saved=_saved_groups(),
         groups_active=active_groups(),
         vbox_loaded=re.search(r"^vboxdrv ", _read("/proc/modules"), re.M) is not None,
+        only_nvidia=only_nvidia(),
         state=read_state(),
     )
