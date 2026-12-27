@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 07:04+0100\n"
+"POT-Creation-Date: 2026-12-27 15:06+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -680,7 +680,15 @@ msgstr ""
 "Urmărește ce se întâmplă în alte părți: o mașină virtuală pe care o pornești "
 "în virt-manager sau VirtualBox apare automat."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
+msgid ""
+"Save how a machine is and go back to it in seconds, make a copy, give it "
+"more memory or disk, or share a folder with it."
+msgstr ""
+"Salvează starea unei mașini virtuale și revino la ea în câteva secunde, fă o "
+"copie, mărește memoria sau discul ori partajează un dosar cu ea."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
 "made with Kiro ISO Builder, and any other."
@@ -688,7 +696,7 @@ msgstr ""
 "Toate fișierele tale ISO într-o singură listă: Kiro, edițiile tale KiroTux, "
 "cele create cu Kiro ISO Builder și orice altele."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
 "with good settings filled in."
@@ -696,7 +704,7 @@ msgstr ""
 "Alege unul și pornește într-o mașină virtuală nouă, în QEMU sau VirtualBox, "
 "cu setări potrivite deja completate."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
 msgid ""
 "Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with "
 "the desktop and the version you want, and checks every file."
@@ -704,7 +712,7 @@ msgstr ""
 "Descarcă pentru tine 59 de sisteme, precum Kiro, Debian, Fedora și Ubuntu, "
 "cu mediul desktop și versiunea dorite, și verifică fiecare fișier."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
@@ -712,7 +720,15 @@ msgstr ""
 "Lasă calculatorul să se instaleze singur: alege un profil, o limbă și o "
 "tastatură, introdu o parolă, iar când revii, totul e gata."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+msgid ""
+"For Kiro, KiroTux, Arch Linux with 20 desktops, Linux Mint, Fedora, "
+"AlmaLinux, Rocky Linux and Windows 11, also with Linux beside Windows."
+msgstr ""
+"Pentru Kiro, KiroTux, Arch Linux cu 20 de medii desktop, Linux Mint, Fedora, "
+"AlmaLinux, Rocky Linux și Windows 11, inclusiv cu Linux alături de Windows."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -720,7 +736,7 @@ msgstr ""
 "Copiază un profil ca să-l personalizezi: sistemul de fișiere, utilizatorul, "
 "limba, tastatura și multe altele."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -728,7 +744,7 @@ msgstr ""
 "Toate mașinile virtuale QEMU și VirtualBox într-o singură listă, împreună cu "
 "spațiul ocupat pe disc."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -736,13 +752,13 @@ msgstr ""
 "Șterge-le pe cele bifate sau pe toate dintr-o dată. O mașină care încă "
 "rulează este oprită mai întâi."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Fișierele ISO rămân, la fel și discul de care mai are nevoie o altă mașină."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."

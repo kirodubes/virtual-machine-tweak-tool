@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 07:04+0100\n"
+"POT-Creation-Date: 2026-12-27 15:06+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -680,7 +680,16 @@ msgstr ""
 "Houdt bij wat er elders gebeurt: een machine die je start in virt-manager of "
 "VirtualBox verschijnt vanzelf."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
+msgid ""
+"Save how a machine is and go back to it in seconds, make a copy, give it "
+"more memory or disk, or share a folder with it."
+msgstr ""
+"Bewaar de huidige staat van een machine en ga er binnen enkele seconden weer "
+"mee verder, maak een kopie, geef de machine meer geheugen of schijfruimte, "
+"of deel een map ermee."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
 "made with Kiro ISO Builder, and any other."
@@ -688,7 +697,7 @@ msgstr ""
 "Al je ISO-bestanden in één lijst: Kiro, je KiroTux-edities, de ISO's die je "
 "met Kiro ISO Builder hebt gemaakt en alle andere."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
 "with good settings filled in."
@@ -696,7 +705,7 @@ msgstr ""
 "Kies er een en die start in een nieuwe virtuele machine, in QEMU of "
 "VirtualBox, met de juiste instellingen."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
 msgid ""
 "Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with "
 "the desktop and the version you want, and checks every file."
@@ -704,7 +713,7 @@ msgstr ""
 "Downloadt 59 systemen voor je, zoals Kiro, Debian, Fedora en Ubuntu, met de "
 "desktopomgeving en versie van je keuze, en controleert elk bestand."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
@@ -712,7 +721,15 @@ msgstr ""
 "Laat een machine zichzelf installeren: kies een profiel, taal en "
 "toetsenbord, voer een wachtwoord in en als je terugkomt, is alles klaar."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+msgid ""
+"For Kiro, KiroTux, Arch Linux with 20 desktops, Linux Mint, Fedora, "
+"AlmaLinux, Rocky Linux and Windows 11, also with Linux beside Windows."
+msgstr ""
+"Voor Kiro, KiroTux, Arch Linux met 20 bureaubladomgevingen, Linux Mint, "
+"Fedora, AlmaLinux, Rocky Linux en Windows 11, ook met Linux naast Windows."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -720,7 +737,7 @@ msgstr ""
 "Kopieer een profiel om er zelf een te maken: bestandssysteem, gebruiker, "
 "taal, toetsenbord en meer."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -728,7 +745,7 @@ msgstr ""
 "Alle virtuele machines van QEMU en VirtualBox in één lijst, met hoeveel "
 "schijfruimte ze innemen."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -736,14 +753,14 @@ msgstr ""
 "Verwijder de machines die je aanvinkt, of ze allemaal in één keer. Een "
 "machine die nog draait, wordt eerst uitgezet."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Je ISO-bestanden blijven staan, net als een schijf die een andere machine "
 "nog nodig heeft."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 07:04+0100\n"
+"POT-Creation-Date: 2026-12-27 15:06+0100\n"
 "PO-Revision-Date: 2026-12-26 16:23+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -682,7 +682,16 @@ msgstr ""
 "Figyeli, mi történik máshol: a virt-managerben vagy a VirtualBoxban "
 "elindított gépek automatikusan megjelennek."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:160
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:158
+msgid ""
+"Save how a machine is and go back to it in seconds, make a copy, give it "
+"more memory or disk, or share a folder with it."
+msgstr ""
+"Mentsd el a virtuális gép állapotát, és másodpercek alatt térj vissza hozzá, "
+"készíts róla másolatot, bővítsd a memóriáját vagy a lemezterületét, vagy "
+"ossz meg vele egy mappát."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
 msgid ""
 "All your ISO files in one list: Kiro, your KiroTux editions, the ones you "
 "made with Kiro ISO Builder, and any other."
@@ -690,7 +699,7 @@ msgstr ""
 "Az összes ISO-fájlod egy listában: Kiro, a KiroTux-kiadásaid, a Kiro ISO "
 "Builderrel készítettek és minden más."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:161
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
 msgid ""
 "Pick one, and it starts in a new virtual machine, in QEMU or in VirtualBox, "
 "with good settings filled in."
@@ -698,7 +707,7 @@ msgstr ""
 "Válassz egyet, és egy új virtuális gépben indul el, QEMU vagy VirtualBox "
 "használatával, megfelelő beállításokkal."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:162
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:163
 msgid ""
 "Downloads 59 systems for you, such as Kiro, Debian, Fedora and Ubuntu, with "
 "the desktop and the version you want, and checks every file."
@@ -706,7 +715,7 @@ msgstr ""
 "Letölt neked 59 rendszert, például Kirot, Debiant, Fedorát és Ubuntut, a "
 "kívánt asztali környezettel és verzióval, és ellenőrzi az összes fájlt."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:165
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
 msgid ""
 "Let a machine install itself: pick a profile, a language and a keyboard, "
 "type a password, and it is ready when you come back."
@@ -714,7 +723,16 @@ msgstr ""
 "Hagyd, hogy a gép magától települjön: válassz profilt, nyelvet és "
 "billentyűzetkiosztást, adj meg egy jelszót, és mire visszajössz, készen lesz."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:166
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:167
+msgid ""
+"For Kiro, KiroTux, Arch Linux with 20 desktops, Linux Mint, Fedora, "
+"AlmaLinux, Rocky Linux and Windows 11, also with Linux beside Windows."
+msgstr ""
+"Kirohoz, KiroTuxhoz, Arch Linuxhoz 20 asztali környezettel, Linux Minthoz, "
+"Fedorához, AlmaLinuxhoz, Rocky Linuxhoz és Windows 11-hez, Windows mellett "
+"futó Linuxszal is."
+
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:168
 msgid ""
 "Copy a profile to make your own: file system, user, language, keyboard and "
 "more."
@@ -722,7 +740,7 @@ msgstr ""
 "Másolj le egy profilt, és alakítsd a saját igényeidre: fájlrendszer, "
 "felhasználó, nyelv, billentyűzet és még sok más."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:169
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
 msgid ""
 "Every virtual machine of QEMU and VirtualBox in one list, with the space it "
 "takes on your disk."
@@ -730,7 +748,7 @@ msgstr ""
 "A QEMU és a VirtualBox összes virtuális gépe egyetlen listában, a lemezen "
 "elfoglalt hellyel."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:170
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
 msgid ""
 "Remove the ones you tick, or all of them, in one go. A machine that still "
 "runs is switched off first."
@@ -738,14 +756,14 @@ msgstr ""
 "Egyszerre eltávolíthatod a bejelölt gépeket, akár az összeset is. A még futó "
 "gépet előbb leállítja."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:171
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:173
 msgid ""
 "Your ISO files stay, and so does a disk that another machine still needs."
 msgstr ""
 "Az ISO-fájljaid megmaradnak, ahogy az a lemez is, amelyre egy másik gépnek "
 "még szüksége van."
 
-#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:172
+#: usr/share/virtual-machine-tweak-tool/vmt_premium.py:174
 msgid ""
 "Finds the disk files that no virtual machine uses any more, with their "
 "folder, date and size."

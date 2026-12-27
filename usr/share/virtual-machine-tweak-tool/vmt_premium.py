@@ -155,6 +155,7 @@ def feature_points():
             _("Start, open, shut down, reset or remove a virtual machine, with a tab for QEMU and one for VirtualBox."),
             _("Warns you before a start when there is too little free memory, or when a machine of the other program is running."),
             _("Follows what happens elsewhere: a machine you start in virt-manager or VirtualBox shows up by itself."),
+            _("Save how a machine is and go back to it in seconds, make a copy, give it more memory or disk, or share a folder with it."),
         ],
         "new": [
             _("All your ISO files in one list: Kiro, your KiroTux editions, the ones you made with Kiro ISO Builder, and any other."),
@@ -163,6 +164,7 @@ def feature_points():
         ],
         "profiles": [
             _("Let a machine install itself: pick a profile, a language and a keyboard, type a password, and it is ready when you come back."),
+            _("For Kiro, KiroTux, Arch Linux with 20 desktops, Linux Mint, Fedora, AlmaLinux, Rocky Linux and Windows 11, also with Linux beside Windows."),
             _("Copy a profile to make your own: file system, user, language, keyboard and more."),
         ],
         "clean": [

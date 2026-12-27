@@ -129,3 +129,8 @@
 - **Technical Details:** the known names are written, never "all": a message that a later VirtualBox brings still shows. `tips_off_once` is now `off_once`.
 - **Files Modified:** `vmt_vbox_messages.py`, `vmt_pages.py`, `tests/`
 
+### New pictures of the Premium pages
+
+- **What Changed:** all pictures of Premium are new, and its pages Machines and Profiles name what it gained: going back to an earlier moment, copies, more memory or disk, a shared folder, and which
+  systems install themselves.
+- **Files Modified:** `vmt_premium.py`, `previews/premium/`, `po/`
