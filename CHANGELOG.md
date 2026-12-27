@@ -111,3 +111,8 @@
 - **What Changed:** Status shows the processor, and that ISO files for ARM do not work on it. The greyed Premium pages show Premium's newest pages: choosing a system to download, sorting,
   the totals.
 - **Files Modified:** `vmt_status.py`, `vmt_pages.py`, `vmt_premium.py`, `previews/premium/`, `po/`, `usr/share/locale/`, `CHANGELOG.md`
+
+### New picture of the Premium page Profiles
+
+- **What Changed:** a profile no longer names Arch Linux in Premium; the picture shows it.
+- **Files Modified:** `previews/premium/new-3.png`, `CHANGELOG.md`
